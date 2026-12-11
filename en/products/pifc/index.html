@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PIFC (eFUK): control that happens in the process | Egzakta</title>
+<meta name="description" content="eFUK maps your financial control framework directly into workflows: approval authority, budget limits and mandatory checks apply at the point of every decision, and the annual report comes from live data.">
+<link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../assets/css/style.css">
+<link rel="stylesheet" href="../../../assets/css/pages.css">
+</head>
+<!-- Shared parts (menu, footer, console) are copied into every page; change them in all pages together.
+     Product template: docs/product-pages.md. Copy: egzakta.com/en/eFuk (wins). Structure from the Lovable relaunch.
+     From Lovable (option C): who it is not for, examples of who it is for, the annual-report demo offer, related links.
+     Left out: "more than twenty public institutions", the AOFI workstream line (kept only as a related link) and "60-minute".
+     The screen is live HTML with illustrative request codes, not results.
+     Visual pass 10 Dec 2026 (light bands removed later that day; photos now dissolve into the background): the screen stands on a photo (p-stage, scene/chart-pen); "How eFUK works" and the annual-report demo offer are light bands. -->
+<body class="pg pg-product" data-home="../../../index.html">
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="../../../index.html" aria-label="Egzakta home">
+      <svg viewBox="0 0 425.24 83.51" fill="currentColor" aria-hidden="true"><polygon points="83.51 0 45.93 0 45.93 16.7 83.51 16.7 83.51 33.41 16.7 33.41 16.7 16.7 37.58 16.7 37.58 0 0 0 0 83.51 75.16 83.51 75.16 66.81 16.7 66.81 16.7 50.11 83.51 50.11 83.51 83.51 100.21 83.51 100.21 0 83.51 0"/><path d="M138.46,44.94v6.37h25.5v6.37h-31.880v-31.87h31.88v6.37h-25.5v6.37h25.5v6.38h-25.5Z"/><path d="M209.42,57.69h-25.5c-4.25,0-6.380-2.12-6.38-6.37v-19.13c0-4.25,2.12-6.37,6.38-6.37h25.5v6.37h-25.5v19.13h19.12v-6.37h-6.37v-6.38h12.75v19.13Z"/><path d="M254.06,57.69h-31.88l19.13-25.5h-19.13v-6.37h31.88l-19.13,25.5h19.13v6.37Z"/><path d="M275.29,54.51l-1.2,3.19h-7.27l12.75-31.87h6.37l12.75,31.87h-7.47l-1.2-3.19h-14.74ZM287.64,48.13l-4.88-12.75-4.98,12.75h9.86Z"/><path d="M311.46,57.69v-31.87h6.37v12.75l16.24-12.75h9.26l-19.13,16.34,19.13,15.54h-9.36l-16.14-12.75v12.75h-6.37Z"/><path d="M353.79,25.82h31.88v6.37h-12.75v25.5h-6.37v-25.5h-12.75v-6.37Z"/><path d="M401.83,54.51l-1.2,3.19h-7.27l12.75-31.87h6.37l12.75,31.87h-7.47l-1.2-3.19h-14.74ZM414.18,48.13l-4.88-12.75-4.98,12.75h9.86Z"/></svg>
+    </a>
+    <div class="links"><a href="../../../index.html#consulting">What we do</a><a href="../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/industries">Industries</a><a href="/en/insights">Insights</a><a href="/en/about">About</a></div>
+    <div class="nav-acts">
+      <button class="ask" data-open type="button" aria-label="Ask Egzakta"><span class="dot"></span><span class="t">Ask Egzakta</span><span class="kbd">Ctrl K</span></button>
+      <a class="btn btn-p btn-s" href="../../../en/contact/index.html">Book a conversation</a>
+    </div>
+    <button class="burger" id="burger" type="button" aria-label="Open menu">≡</button>
+  </div>
+</nav>
+
+<main id="top">
+<section class="band p-top" aria-labelledby="h1">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../../../index.html">Home</a>/<a href="/en/products">Products</a>/<span aria-current="page">PIFC (eFUK)</span></nav>
+    <div class="p-hero">
+      <div>
+        <h1 id="h1"><span class="p-name">PIFC (eFUK)</span>Control that happens in the process, not after it.</h1>
+        <p class="lead">eFUK maps your control framework directly into workflows. Approval authority, budget limits and mandatory checks apply automatically at the point of every decision, not as a review after the fact. When the annual report to the Ministry is due, the data is already there.</p>
+        <div class="acts"><a class="btn btn-p" href="../../../en/contact/index.html">Schedule an eFUK demo <span class="arrow">→</span></a><a class="btn btn-g" href="#demo">See your annual report</a></div>
+      </div>
+      <div class="p-stage" data-par><img class="pb-img" src="../../../assets/img/photos/scene/chart-pen.webp" alt="">
+      <div class="app" role="img" aria-label="eFUK decision queue: spending requests, budget commitments and contract approvals with the control applied, who the decision is waiting on and its status, and the record of the selected request">
+        <div aria-hidden="true">
+          <div class="app-bar"><b>eFUK</b><span>Decisions · Controls</span><span class="live"><span class="dot"></span>Controls on</span></div>
+          <div class="al-head"><span>DECISION</span><span>CONTROL</span><span>WAITING ON</span><span>STATUS</span></div>
+          <div class="al-row on"><b>SR-0412</b><span>Spending request<i>Within budget limit</i></span><span>Approval authority</span><span class="stage s1">Approval</span></div>
+          <div class="al-row"><b>CA-0188</b><span>Contract approval<i>Mandatory check</i></span><span>Financial controller</span><span class="stage">Check</span></div>
+          <div class="al-row"><b>BC-0097</b><span>Budget commitment<i>Over budget limit</i></span><span>Head of finance</span><span class="stage s3">Exception</span></div>
+          <div class="al-row"><b>SR-0405</b><span>Spending request<i>All checks passed</i></span><span>No one</span><span class="stage">Recorded</span></div>
+          <div class="al-detail">
+            <b>SR-0412 · Spending request</b>
+            <ol class="al-steps"><li>Request</li><li>Budget check</li><li class="now">Approval</li><li>Recorded</li></ol>
+            <ul class="al-log"><li><time>09:05</time>Request submitted by the organisational unit</li><li><time>09:05</time>Budget limit checked automatically: within limit</li><li><time>09:06</time>Sent to the approval authority</li></ul>
+          </div>
+        </div>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-policy">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-policy">The policies exist. The system that makes them work does not.</h2>
+      <p class="lead">Most organisations have financial policies; what they lack is a system that makes those policies operational. Before eFUK, that meant Word documents, email chains and annual reports assembled by chasing down replies. Slow, error-prone, and invisible to anyone managing risk in real time.</p></div>
+    <div class="signals s6 stagger">
+      <div><b>Word documents</b><small>policies on paper</small></div>
+      <div><b>Email chains</b><small>approvals by reply</small></div>
+      <div><b>Annual report</b><small>assembled by chasing replies</small></div>
+    </div>
+    <svg class="merge" viewBox="0 0 1000 64" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5" vector-effect="non-scaling-stroke"><path d="M167 0 C167 40, 500 24, 500 64"/><path d="M500 0 L500 64"/><path d="M833 0 C833 40, 500 24, 500 64"/></g></svg>
+    <div class="watch"><b>eFUK</b><span>maps your control framework directly into workflows. No emails, no gaps, no one who did not respond in time.</span></div>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-how">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-how">How eFUK works</h2></div>
+    <ol class="pipeline p3 stagger">
+      <li><small>01</small><h3>Policy and procedure digitalisation</h3><p>The financial control framework is mapped into the system, including approval authorities, budget limits and mandatory checks.</p></li>
+      <li><small>02</small><h3>Controls embedded in the process</h3><p>Every financial decision, from spending requests and budget commitments to contract approvals, runs through a controlled workflow that automatically applies the defined rules.</p></li>
+      <li><small>03</small><h3>Reporting and audit readiness</h3><p>Management has real-time visibility into financial commitments and control compliance, while auditors have access to a complete and structured record.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-get">
+  <div class="wrap connect">
+    <div><h2 id="h-get">What you get</h2>
+      <p>The Risk Register gives every unit in the organisation a structured way to identify, assess and document risks against concrete, time-bound objectives. When the annual report to the Ministry is due, it is generated from data already in the system.</p></div>
+    <ul class="tick-list">
+      <li>Financial policies enforced at the moment of decision</li>
+      <li>Risk Register with documented objectives, assessments and controls</li>
+      <li>Full audit trail on every commitment, approval and exception</li>
+      <li>Annual mandatory reporting to government authorities, generated from live data, not assembled from inboxes</li>
+      <li>Covers all organisational units, processes, programmes and projects</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-fit">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-fit">Who eFUK is for</h2></div>
+    <div class="fit p-fit">
+      <div class="yes"><h3>Built for</h3><ul>
+        <li>public institutions subject to PIFC regulations, such as ministries, agencies, public funds and local governments</li>
+        <li>any organisation where financial governance needs to move from policy documents into daily operations</li></ul></div>
+      <div class="no"><h3>Not the right fit when</h3><ul>
+        <li>you need a one-off compliance document rather than a control system people use every day</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" id="demo" aria-labelledby="h-demo">
+  <div class="wrap">
+    <div class="offer">
+      <div><h2 id="h-demo">See your last annual report, generated from the system.</h2>
+        <p>Bring last year's annual financial management and control report. We show you how the same report would come out of eFUK, built from the approvals, risks and controls recorded during the year instead of collected at year end. The demonstration runs on one of your own processes, with our consultant and the product lead.</p></div>
+      <a class="btn btn-p" href="../../../en/contact/index.html">Schedule a demo <span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<div class="band pstrip" aria-hidden="true">
+  <div class="wrap pb-frame" data-par><img class="pb-img" src="../../../assets/img/photos/office/team-computers-wide.webp" alt="" loading="lazy"></div>
+</div>
+
+<section class="band sec" aria-labelledby="h-rel">
+  <div class="wrap connect">
+    <div><h2 id="h-rel">Related products and industries</h2>
+      <p>eFUK is part of Solutions and runs on TubeIQ BPM. Risk register is also available on its own, for institutions that need only the register and the integrity plan.</p></div>
+    <div class="layer-links">
+      <a href="../../../en/what-we-do/solutions/index.html"><small>LAYER 2</small>Solutions<span class="arrow">→</span></a>
+      <a href="/en/products/tubeiq-bpm"><small>PLATFORM</small>TubeIQ BPM<span class="arrow">→</span></a>
+      <a href="/en/products/edocumentus"><small>PLATFORM</small>eDocumentus<span class="arrow">→</span></a>
+      <a href="/en/products/risk-register"><small>PRODUCT</small>Risk register<span class="arrow">→</span></a>
+      <a href="/en/products/e-sessions"><small>PRODUCT</small>e-Sessions<span class="arrow">→</span></a>
+      <a href="/en/industries/public-sector"><small>INDUSTRY</small>Public sector<span class="arrow">→</span></a>
+      <a href="/en/industries/healthcare"><small>INDUSTRY</small>Healthcare<span class="arrow">→</span></a>
+      <a href="/en/customers/aofi"><small>CASE STUDY</small>AOFI<span class="arrow">→</span></a>
+      <a href="/en/offers/ai-readiness-assessment"><small>START HERE</small>AI readiness assessment<span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="contact">
+  <div class="wrap close">
+    <div><h2>See eFUK in your organisation.</h2></div>
+    <div style="justify-self:end"><a class="btn btn-g" href="../../../en/contact/index.html">Schedule a demo <span class="arrow">→</span></a></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="band site-foot" style="padding-block:56px 40px">
+  <div class="wrap">
+    <div class="foot-cols">
+      <div><b>What we do</b><a href="../../../en/what-we-do/consulting/index.html">Consulting</a><a href="../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/what-we-do/ai-lab">AI Lab</a><a href="../../../en/what-we-do/infrastructure/index.html">AI Infrastructure</a></div>
+      <div><b>Company</b><a href="../../../en/about/index.html">About Egzakta</a><a href="../../../en/trust/index.html">Trust centre</a><a href="/en/careers">Careers</a><a href="../../../en/contact/index.html">Contact</a></div>
+      <div><b>Offices</b><span>Belgrade · Novi Sad · Ljubljana · Amsterdam · Dubai</span></div>
+      <div><b>Egzakta d.o.o.</b><span>Concept design, December 2026. Console answers are written from the site's own content.</span></div>
+    </div>
+    <div class="foot-iso">
+      <span class="mono">ISO certified</span>
+      <span class="iso-chip">42001</span><span class="iso-chip">27001</span><span class="iso-chip">27701</span><span class="iso-chip">22301</span><span class="iso-chip">20000-1</span><span class="iso-chip">9001</span><a href="/en/trust/certifications">+6 more →</a>
+    </div>
+  </div>
+</footer>
+
+<div class="con" id="con" hidden role="dialog" aria-modal="true" aria-label="Ask Egzakta">
+  <div class="box">
+    <form id="qf"><span class="dot"></span><input id="qi" autocomplete="off" placeholder="Ask about Egzakta, KVARK, your data…" aria-label="Your question"><span class="kbd">Esc</span></form>
+    <div class="sug" id="sug"></div>
+    <div class="ans" id="ans" hidden></div>
+    <div class="note">Concept: answers come from egzakta.com content. A live version would run on KVARK.</div>
+  </div>
+</div>
+
+<div class="sheet" id="sheet" hidden>
+  <button class="burger" id="closeSheet" type="button" aria-label="Close menu" style="display:block">✕</button>
+  <a href="../../../index.html#consulting">What we do</a><a href="../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/industries">Industries</a><a href="/en/insights">Insights</a><a href="/en/about">About</a>
+  <a class="btn btn-p" href="../../../en/contact/index.html">Book a conversation <span class="arrow">→</span></a>
+</div>
+
+<script src="../../../assets/js/main.js" defer></script>
+</body>
+</html>

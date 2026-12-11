@@ -1,0 +1,266 @@
+/* The four layer pages (Consulting, Solutions, AI Lab, AI Infrastructure), 11 Dec 2026 (Filip): the hero is the room you walk
+   into through that layer's door on the doors page (index-vrata.html). The same CSS 3D room as in vrata.css (walls, floor, ceiling,
+   the far door with the layer's emblem), here as part of the page: the page's own hero text, and beside it "In this room", the
+   page's five parts (Our services, How we work, Proof, Right fit, How it connects). Each part carries a matching tag above its
+   heading (.room-tag). The AI half of Consulting adds small AI pictures (.ai-*).
+   Loaded after pages.css by these four pages only; room.js moves the view with the pointer and plays the AI pictures. */
+:root{--RD:1600px;--ease-out:cubic-bezier(.16,1,.3,1)}
+/* each layer's light colour --l1 and deep colour --l2, the same as its room on the doors page */
+.pg-consulting{--l1:#C6B683;--l2:#3A5DAE}
+.pg-solutions{--l1:#8aa3d1;--l2:#3A5DAE}
+.pg-kvark{--l1:#31C4BF;--l2:#4339AC}
+.pg-infrastructure{--l1:#31c4bf;--l2:#002f6c}
+
+/* ---------- the room: one screen under the menu, its floor fading into the page below ---------- */
+.room-hero{position:relative;isolation:isolate;overflow:hidden;display:grid;align-items:center;min-height:calc(100svh - 73px);
+  padding:clamp(28px,5svh,64px) max(5vw,16px,env(safe-area-inset-left,0px)) clamp(64px,10svh,112px)}
+.room-hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:clamp(64px,12svh,150px);z-index:-1;pointer-events:none;background:linear-gradient(180deg,transparent,#132544)}
+.room-hero .shell{position:absolute;inset:0;z-index:-2;overflow:hidden;perspective:900px;perspective-origin:50% 48%}
+.cube{position:absolute;inset:0;transform-style:preserve-3d}
+.cube>i{position:absolute;display:block}
+/* the far wall and its smaller door; .cube>.w-back has to outrank .cube>i, or the door would hang from the top of the wall */
+.cube>.w-back{inset:0;transform:translateZ(calc(var(--RD) * -1));transform-style:preserve-3d;display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr);place-items:end center;
+  background:radial-gradient(46% 60% at 50% 80%,color-mix(in srgb,var(--l2) 55%,#002f6c),#031127 82%)}
+.far-door{position:relative;display:block;height:62%;aspect-ratio:1/1.9;transform-style:preserve-3d;transform:translateZ(1px)}
+.far-door::before{content:"";position:absolute;inset:-14px -14px 0;border:2px solid color-mix(in srgb,var(--l1) 55%,transparent);border-bottom:0;border-radius:12px 12px 0 0;opacity:var(--fd,1)}
+/* --fd dims the far door where the text covers the far wall (one column) */
+.far-glow{position:absolute;inset:0;display:block;opacity:calc(.4 * var(--fd,1));transition:opacity .45s ease-out;
+  background:radial-gradient(90% 70% at 50% 62%,color-mix(in srgb,var(--l1) 70%,#fff) 0%,var(--l1) 30%,var(--l2) 72%,color-mix(in srgb,var(--l2) 40%,#002f6c) 100%)}
+.far-leaf{position:absolute;inset:3px;display:grid;place-items:center;border:2px solid rgba(214,236,255,.28);border-radius:4px;
+  background:linear-gradient(180deg,rgba(4,18,40,.9),rgba(8,30,62,.68) 60%,rgba(4,18,40,.86));transform-origin:left center;transform:rotateY(0deg);opacity:var(--fd,1);transition:transform .6s var(--ease-out),opacity .3s}
+/* pointing at a part of the room lights only the far door's logo (door-logos.css); the door itself stays as it is (Filip, 11 Dec 2026) */
+.w-left,.w-right{top:0;width:var(--RD);height:100%;
+  background:linear-gradient(90deg,rgba(49,196,191,.06) 1px,transparent 1px) 0 0/120px 100%,linear-gradient(0deg,rgba(49,196,191,.05) 1px,transparent 1px) 0 50%/100% 90px}
+.w-left{left:0;transform-origin:left center;transform:rotateY(90deg);background-color:#03112a;
+  -webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,.35),#000 70%);mask-image:linear-gradient(90deg,rgba(0,0,0,.35),#000 70%)}
+.w-right{right:0;transform-origin:right center;transform:rotateY(-90deg);background-color:#03112a;
+  -webkit-mask-image:linear-gradient(270deg,rgba(0,0,0,.35),#000 70%);mask-image:linear-gradient(270deg,rgba(0,0,0,.35),#000 70%)}
+.w-floor{left:0;bottom:0;width:100%;height:var(--RD);transform-origin:center bottom;transform:rotateX(90deg);background-color:#041733;
+  background-image:linear-gradient(90deg,rgba(49,196,191,.1) 1px,transparent 1px),linear-gradient(0deg,rgba(49,196,191,.08) 1px,transparent 1px),radial-gradient(50% 40% at 50% 8%,color-mix(in srgb,var(--l1) 22%,transparent),transparent 75%);
+  background-size:96px 96px,96px 96px,100% 100%;background-position:50% 0,50% 0,0 0}
+/* ceiling with two light lines running to the far wall */
+.w-ceil{left:0;top:0;width:100%;height:var(--RD);transform-origin:center top;transform:rotateX(-90deg);background-color:#03112a;
+  background-size:100% 100%,96px 96px,96px 96px;background-position:0 0,50% 0,50% 0;
+  background-image:linear-gradient(90deg,transparent calc(30% - 1px),color-mix(in srgb,var(--l1) 30%,transparent) calc(30% - 1px),color-mix(in srgb,var(--l1) 30%,transparent) calc(30% + 1px),transparent calc(30% + 1px),transparent calc(70% - 1px),color-mix(in srgb,var(--l1) 30%,transparent) calc(70% - 1px),color-mix(in srgb,var(--l1) 30%,transparent) calc(70% + 1px),transparent calc(70% + 1px)),linear-gradient(90deg,rgba(49,196,191,.045) 1px,transparent 1px),linear-gradient(0deg,rgba(49,196,191,.04) 1px,transparent 1px)}
+
+/* ---------- the text in the room: two columns with an open middle, so the far door stays in view between them ---------- */
+.room-in{width:100%;max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,580px) minmax(0,480px);justify-content:space-between;column-gap:clamp(32px,6vw,96px);row-gap:clamp(24px,4svh,40px);align-items:center}
+.room-main .crumbs{margin-bottom:24px}
+.room-no{display:flex;align-items:center;gap:10px;margin:0 0 18px;font:600 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--l1)}
+.room-no i,.room-tag i{width:9px;height:15px;border:1.5px solid currentColor;border-bottom:0;border-radius:2px 2px 0 0}
+.room-main h1{margin:0 0 22px;text-wrap:balance}
+.room-main .lead{max-width:50ch}
+.room-main .mini-case{margin-top:26px}
+.room-main .acts{margin-top:30px}
+.room-list{padding:clamp(18px,2.4vw,30px) clamp(24px,2.8vw,34px);border-radius:16px;border:1px solid var(--line);background:rgba(19,37,68,.62);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.rl-h{margin:0 0 10px;font:600 13px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--l1)}
+.exhibits{list-style:none;margin:0;padding:0}
+.exhibits a{display:grid;grid-template-columns:26px minmax(0,1fr) auto;column-gap:14px;row-gap:4px;padding:14px 12px;margin:0 -12px;border-radius:12px;color:var(--ink);text-decoration:none;
+  transition:translate .25s var(--ease-out),scale .25s var(--ease-out),background-color .2s}
+.exhibits li+li a{border-top:1px solid var(--line);border-radius:0 0 12px 12px}
+.exhibits small{grid-row:1/span 2;padding-top:4px;font:500 12px/1.2 var(--mono);color:var(--l1)}
+.exhibits b{grid-column:2;font-size:17px;font-weight:600;letter-spacing:-.01em}
+.exhibits span{grid-column:2;color:var(--mute);font-size:15px;line-height:1.45}
+.exhibits .arrow{grid-column:3;grid-row:1/span 2;align-self:center;font-style:normal;color:var(--l1);transition:transform .25s var(--ease-out)}
+.exhibits a:hover,.exhibits a:focus-visible{background:color-mix(in srgb,var(--l1) 9%,transparent);translate:0 -2px;scale:1.015;border-top-color:transparent}
+.exhibits a:hover .arrow{transform:translateY(3px)}
+
+/* a headline of a whole sentence (Solutions, AI Lab) is set smaller than a one-word one */
+.room-main h1.long{font-size:clamp(36px,4vw,56px);max-width:17ch}
+/* a row across the room under its two columns (Solutions: the problem and the "Data quality" figure) */
+.room-foot{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;padding-top:clamp(20px,3svh,30px);border-top:1px solid var(--line)}
+.room-foot>p{margin:0;max-width:64ch;color:var(--mute);font-size:16px}
+.room-foot .callout{margin-top:0;background:rgba(19,37,68,.62);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.room-hero .room-foot.it{animation-name:it-arrive-flat}
+/* AI Infrastructure: the hero's four figures as one row across the room */
+.room-foot.nums{grid-template-columns:minmax(0,1fr);border-top:0;padding-top:0}
+.room-foot .numgrid{padding:0;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--line);border-color:var(--line)}
+.room-foot .numgrid div{background:rgba(19,37,68,.78);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:clamp(16px,2svh,24px) 22px}
+.room-foot .numgrid b{font-size:clamp(32px,3.2vw,48px)}
+/* Solutions: the twenty products built on TubeIQ, four across and five down (Filip) */
+.tiles.t4x5{grid-template-columns:repeat(4,minmax(0,1fr))}
+/* arriving: the room comes toward you, its text settles in from depth (also under the logo transition, which lifts off the page) */
+@media(prefers-reduced-motion:no-preference){
+  .room-hero .cube{animation:room-arrive 1.1s var(--ease-out) both}
+  .room-hero .it{animation:it-arrive .72s var(--ease-out) both;animation-delay:calc(var(--i,0) * 55ms + 140ms)}
+  .room-hero .room-list.it{animation-name:it-arrive-flat} /* a blur and the glass panel's backdrop blur do not mix */
+}
+@keyframes room-arrive{from{transform:translateZ(-760px)}}
+@keyframes it-arrive{from{opacity:0;transform:translateY(14px) scale(.96);filter:blur(6px)}}
+@keyframes it-arrive-flat{from{opacity:0;transform:translateY(14px) scale(.97)}}
+
+@media(max-width:900px){.tiles.t4x5,.room-foot .numgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* ---------- the page's parts: a tag above each heading, matching "In this room" ---------- */
+.room-tag{display:flex;align-items:center;gap:10px;margin:0 0 18px;font:600 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--l1)}
+main section[id]{scroll-margin-top:72px}
+
+@media(max-width:1000px){
+  .room-hero{min-height:0;align-items:start}
+  .room-foot{grid-template-columns:minmax(0,1fr)}
+  .room-in{grid-template-columns:minmax(0,1fr);align-items:start}
+  /* one column: the text covers the far wall, so the door and the ceiling lights step back */
+  .room-hero .w-back{--fd:.25}
+  .room-hero .w-ceil{opacity:.5}
+}
+@media(max-width:600px){
+  .room-hero .w-ceil{opacity:.18}
+  .tiles.t4x5{grid-template-columns:minmax(0,1fr)}
+  .exhibits b{font-size:16px}
+  .exhibits span{font-size:14px}
+}
+
+/* ---------- the AI half of Consulting (Filip: from AI consulting on, something AI): a faint field of data points behind it,
+   and pictures that play once when they come into view and again when pointed at (room.js adds .ai-live).
+   No mask or transform on .ai-zone: a photo window inside it keeps its picture fixed to the screen (style.css). ---------- */
+.ai-zone{--zone:#06122f;position:relative;isolation:isolate}
+.ai-zone::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(circle,rgba(49,196,191,.15) 1px,transparent 1.6px) 50% 0/26px 26px,var(--zone);
+  -webkit-mask-image:linear-gradient(180deg,transparent,#000 320px,#000 calc(100% - 320px),transparent);mask-image:linear-gradient(180deg,transparent,#000 320px,#000 calc(100% - 320px),transparent)}
+
+/* Filip, 11 Dec 2026: the AI half sits on a slightly bluer shade (--zone), faded in and out at its ends by the mask above;
+   a photo window inside it fades into that shade instead of the page colour */
+.ai-zone .pstrip .pb-frame::after{background:linear-gradient(180deg,var(--zone) 0%,transparent 32%,transparent 68%,var(--zone) 100%)}
+.ai-zone .band:is(.pstrip,.pband)::before,.ai-zone .band:is(.pstrip,.pband)::after{background:var(--zone)}
+
+/* five components: a rail above the cards; a light runs along it and each card lights as the light passes */
+.ai-flow{position:relative;padding-top:30px}
+.ai-flow::before{content:"";position:absolute;left:12px;right:12px;top:7px;height:1px;background:rgba(49,196,191,.55)}
+.ai-flow::after{content:"";position:absolute;left:8px;top:3px;width:9px;height:9px;border-radius:2px;background:#fff;box-shadow:0 0 14px 4px rgba(49,196,191,.65);opacity:0}
+.ai-flow li{position:relative;transition:border-color .3s,background-color .3s}
+.ai-flow li::before{content:"";position:absolute;left:16px;top:-27px;width:7px;height:7px;border-radius:1px;border:1px solid rgba(49,196,191,.6);background:#132544}
+.ai-flow li:hover{border-color:rgba(49,196,191,.55)}
+.ai-live.ai-flow::after{animation:flow-run 3.8s cubic-bezier(.45,0,.55,1) both}
+.ai-live.ai-flow li{animation:flow-lit .9s ease-out both;animation-delay:calc(.25s + var(--k) * .76s)}
+.ai-live.ai-flow li::before{animation:flow-node .9s ease-out both;animation-delay:calc(.25s + var(--k) * .76s)}
+@keyframes flow-run{0%{left:8px;opacity:0}8%{opacity:1}92%{opacity:1}100%{left:calc(100% - 17px);opacity:0}}
+@keyframes flow-lit{0%{border-color:var(--line)}30%{border-color:rgba(49,196,191,.8);background-color:rgba(49,196,191,.1)}100%{border-color:rgba(49,196,191,.32);background-color:rgba(49,196,191,.035)}}
+@keyframes flow-node{30%{background:#fff;box-shadow:0 0 12px 3px rgba(49,196,191,.7)}100%{background:var(--cyan);box-shadow:0 0 8px rgba(49,196,191,.5)}}
+
+/* IT Health Check: nine dimensions as a ring, swept once; the first dimension (free) stays lit in the layer's colour */
+.ai-ring{position:relative;width:min(100%,300px);margin:clamp(28px,4vw,48px) 0 0}
+.ai-ring .ring-box{position:relative;aspect-ratio:1}
+.ai-ring svg{display:block;width:100%;height:100%}
+.ai-ring .seg{fill:none;stroke:rgba(49,196,191,.2);stroke-width:13;stroke-linecap:butt}
+.ai-ring .seg.free{stroke:var(--l1)}
+.ai-ring .sweep{position:absolute;inset:0;border-radius:50%;opacity:0;pointer-events:none;
+  background:conic-gradient(from 0deg,transparent 0deg 300deg,rgba(49,196,191,.4) 358deg,#fff 360deg);
+  -webkit-mask-image:radial-gradient(circle closest-side,transparent 0 73%,#000 74% 86%,transparent 87%);mask-image:radial-gradient(circle closest-side,transparent 0 73%,#000 74% 86%,transparent 87%)}
+.ai-ring .ring-c{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;text-align:center}
+.ai-ring .ring-c b{font-size:clamp(34px,3.2vw,44px);font-weight:500;letter-spacing:-.03em;line-height:1;color:var(--cyan);padding-right:.05em}
+.ai-ring .ring-c span{margin-top:6px;color:var(--mute);font-size:14px}
+.ai-ring .ring-c small{margin-top:8px;font:600 11px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--cyan)}
+.ai-ring .ring-key{display:flex;align-items:center;gap:10px;margin-top:14px;font:600 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.ai-ring .ring-key i{width:14px;height:4px;border-radius:2px;background:var(--l1)}
+.ai-live.ai-ring .sweep{animation:ring-sweep 3.6s cubic-bezier(.45,0,.55,1) both}
+.ai-live.ai-ring .seg:not(.free){animation:ring-lit .8s ease-out both;animation-delay:calc(var(--k) * .4s + .2s)}
+@keyframes ring-sweep{0%{opacity:0;rotate:0deg}6%{opacity:1}94%{opacity:1}100%{opacity:0;rotate:360deg}}
+@keyframes ring-lit{30%{stroke:rgba(49,196,191,.9)}100%{stroke:rgba(49,196,191,.42)}}
+
+/* right fit: each point is a node on a path, lit where we fit and hollow where we do not */
+.ai-zone .fit ul{position:relative}
+.ai-zone .fit ul::before{content:"";position:absolute;left:3.5px;top:.8em;bottom:.8em;width:1px;background:linear-gradient(180deg,rgba(49,196,191,.6),rgba(49,196,191,.1))}
+.ai-zone .fit .no ul::before{background:repeating-linear-gradient(180deg,rgba(255,138,138,.45) 0 4px,transparent 4px 8px)}
+.ai-zone .fit li::before{content:"";position:relative;width:8px;height:8px;margin-top:.5em;border-radius:2px;background:var(--cyan);box-shadow:0 0 10px rgba(49,196,191,.55)}
+.ai-zone .fit .no li::before{content:"";background:#132544;border:1.5px solid #ff8a8a;box-shadow:none}
+
+/* how it connects: the route from this layer to the next ones; a light runs down it */
+.ai-route{position:relative;padding-left:30px}
+.ai-route::before{content:"";position:absolute;left:9px;top:28px;bottom:28px;width:1px;background:rgba(49,196,191,.5)}
+.ai-route::after{content:"";position:absolute;left:5px;top:24px;width:9px;height:9px;border-radius:2px;background:#fff;box-shadow:0 0 14px 4px rgba(49,196,191,.65);opacity:0}
+.ai-route>*{position:relative}
+.ai-route>*::before{content:"";position:absolute;left:-25px;top:50%;width:7px;height:7px;margin-top:-4px;border-radius:1px;border:1px solid rgba(49,196,191,.6);background:#132544}
+.ai-route .here{display:flex;align-items:center;gap:14px;padding:16px 18px;border:1px solid color-mix(in srgb,var(--l1) 45%,transparent);border-radius:14px;background:color-mix(in srgb,var(--l1) 7%,transparent)}
+.ai-route .here::before{background:var(--l1);border-color:var(--l1)}
+.ai-route .here small{font:500 11px/1 var(--mono);color:var(--l1);min-width:92px}
+.ai-route .here em{margin-left:auto;font:600 11px/1 var(--mono);font-style:normal;letter-spacing:.12em;text-transform:uppercase;color:var(--l1)}
+.ai-live.ai-route::after{animation:route-run 2.8s cubic-bezier(.45,0,.55,1) both}
+.ai-live.ai-route>a::before{animation:flow-node .8s ease-out both;animation-delay:calc(var(--k) * .78s + .35s)}
+@keyframes route-run{0%{top:24px;opacity:0}10%{opacity:1}90%{opacity:1}100%{top:calc(100% - 33px);opacity:0}}
+
+/* most strategies stop at the handover: the plan's line breaks into points where it is handed over (room.js draws it) */
+.ai-handover{display:block;width:100%;height:150px;margin-top:clamp(28px,4vw,44px)}
+
+@media(max-width:900px){
+  .ai-flow{padding-top:0}
+  .ai-flow::before,.ai-flow::after,.ai-flow li::before{display:none}
+}
+/* without motion every picture shows its end state */
+@media(prefers-reduced-motion:reduce){
+  .ai-flow li{border-color:rgba(49,196,191,.32);background:rgba(49,196,191,.035)}
+  .ai-flow li::before,.ai-route>a::before{background:var(--cyan)}
+  .ai-ring .seg:not(.free){stroke:rgba(49,196,191,.42)}
+}
+
+.ai-ring .ring-c b{font-weight:300}
+
+/* ---------- KVARK (Filip, 11 Dec 2026): the perimeter animation beside the text, "In this room" as a row under both ---------- */
+:root{--eg-navy:#132544;--eg-turq:#31c4bf;--eg-gold:#c6b683;--eg-indigo:#4339ac}
+.room-in.media{grid-template-columns:minmax(0,440px) minmax(0,1fr);grid-template-areas:"main fig" "list list";justify-content:stretch;column-gap:clamp(32px,4.5vw,72px);row-gap:clamp(24px,4svh,40px)}
+.media .room-main{grid-area:main}
+.media .room-main h1.long{font-size:clamp(34px,3.4vw,50px)}
+.media .room-fig{grid-area:fig;min-width:0;margin:0}
+.media .room-list{grid-area:list}
+.media .exhibits{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));column-gap:28px}
+.media .exhibits li+li a{border-top:0;border-radius:12px}
+.media .exhibits a{height:100%;box-sizing:border-box;align-content:start}
+/* KVARK perimeter animation (kvark-perimeter.js): a 1920 x 1080 scene scaled to the box, in the site's dark colours */
+.kp{position:relative;display:flex;flex-direction:column}
+.kp-box{position:relative;width:100%;aspect-ratio:16 / 9;overflow:hidden;border-radius:16px;border:1px solid var(--line);background:#081631}
+.kp-stage{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0}
+.kp-scene{position:absolute;inset:0;overflow:hidden;background:#081631;color:#eef3fb;font-family:"Mark Pro","Outfit",system-ui,sans-serif}
+.kp-cam{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0}
+.kp-svg{position:absolute;inset:0;overflow:visible}
+.kp-top{pointer-events:none}
+.kp-abs{position:absolute}
+.kp-pill{display:flex;align-items:center;gap:10px;width:fit-content;padding:8px 18px 8px 14px;border-radius:4px;border:1px solid rgba(49,196,191,.4);background:var(--eg-navy);color:#fff;font:500 18px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.kp-sub{font-size:23px;color:#a9b8d0}
+.kp-card{position:absolute;box-sizing:border-box;padding:28px 28px 24px;border-radius:16px;border:1px solid #2a4470;background:#10244a}
+.kp-card.dashed{border:1.5px dashed #3a557f;background:rgba(16,36,74,.55)}
+.kp-ring{position:absolute;inset:-1px;border-radius:inherit;border:2px solid var(--eg-turq);box-shadow:0 0 0 6px rgba(49,196,191,.14);opacity:0;pointer-events:none}
+.kp-dot{position:absolute;right:18px;top:18px;width:9px;height:9px;border-radius:2px}
+.kp-tile{position:relative;display:grid;place-items:center;width:56px;height:56px;border-radius:14px;overflow:hidden;background:rgba(49,196,191,.1);box-shadow:inset 0 0 0 1px rgba(49,196,191,.3)}
+.kp-tile-hl{position:absolute;inset:0;background:var(--eg-turq);opacity:0}
+.kp-tile.dim{background:rgba(125,143,174,.1);box-shadow:inset 0 0 0 1px rgba(125,143,174,.3)}
+.kp-title{font-weight:600;line-height:1.15;letter-spacing:-.01em;color:#eef3fb}
+.kp-desc{margin-top:10px;font-size:21px;line-height:1.4;color:#a9b8d0}
+.kp-eg{margin-top:12px;font:400 16px/1.3 var(--mono);color:#31c4bf}
+.kp-source{display:flex;align-items:center;gap:10px;padding:10px 18px;border-radius:4px;border:1px solid rgba(198,182,131,.55);background:var(--eg-navy);color:#fff;font:400 16px/1 var(--mono);box-shadow:0 10px 24px rgba(0,0,0,.35);transform-origin:0 50%}
+.kp-source span:first-child{color:var(--eg-gold)}
+.kp-core{width:440px;min-height:320px;box-sizing:border-box;padding:30px 34px;border-radius:16px;background:radial-gradient(120% 90% at 100% 0%,#5b52d4 0%,var(--eg-indigo) 38%,#1c1d5c 100%)}
+.kp-core-head{display:flex;align-items:center;justify-content:space-between}
+.kp-core-name{font-size:38px;font-weight:600;letter-spacing:.04em;color:#fff}
+.kp-onprem{display:flex;align-items:center;gap:8px;padding:5px 12px;border-radius:4px;border:1px solid rgba(49,196,191,.5);color:var(--eg-turq);font:500 14px/1 var(--mono);letter-spacing:.08em}
+.kp-onprem i{width:7px;height:7px;border-radius:4px;background:var(--eg-turq)}
+.kp-bullets{display:flex;flex-direction:column;gap:16px;margin-top:24px}
+.kp-bullet{display:flex;align-items:center;gap:16px}
+.kp-check{display:grid;place-items:center;flex:none;width:30px;height:30px;border-radius:9px;box-shadow:inset 0 0 0 1px rgba(49,196,191,.4)}
+.kp-btext{font-size:26px;color:#fff}
+.kp-chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;font:400 16px/1 var(--mono)}
+.kp-chip{display:flex;align-items:center;gap:7px;padding:7px 14px;border-radius:4px;border:1px solid #2a4470;background:#0b1c3b;color:#7d8fae}
+.kp-chip i{width:7px;height:7px;border-radius:4px;background:#3a557f}
+.kp-chip.on{border-color:rgba(49,196,191,.5);background:rgba(49,196,191,.12);color:#eef3fb}
+.kp-chip.on i{background:var(--eg-turq)}
+.kp-chip.locked{border-style:dashed;background:transparent}
+.kp-chip.locked.on{border-color:rgba(255,138,138,.55);background:rgba(255,138,138,.08);color:#ff8a8a}
+.kp-chip.locked.on span{text-decoration:line-through}
+.kp-logs{display:flex;flex-direction:column;gap:5px;margin-top:14px;font:400 16px/1.4 var(--mono)}
+.kp-log{display:flex;gap:14px}
+.kp-log .t{color:#7d8fae}.kp-log .a{width:170px;color:#eef3fb}.kp-log .d{color:#a9b8d0}
+.kp-rule{height:1px;background:#2a4470}
+.kp-foot{display:flex;flex-wrap:wrap;align-items:baseline;gap:26px}
+.kp-nothing{font-size:30px;font-weight:600;color:#fff}
+.kp-internet{font-size:22px;color:#a9b8d0}
+.kp-outside{font:500 19px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#7d8fae}
+.kp-nc{padding:5px 12px;border-radius:4px;border:1px solid rgba(255,138,138,.4);background:rgba(255,138,138,.1);color:#ff8a8a;font:500 14px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase}
+.kp-caption{position:absolute;left:0;top:0;z-index:5;display:flex;align-items:center;gap:28px;box-sizing:border-box;width:1920px;height:140px;padding:0 80px;background:linear-gradient(#081631 75%,rgba(8,22,49,0))}
+.kp-count{width:90px;color:var(--eg-turq);font:400 22px/1 var(--mono);letter-spacing:.04em}
+.kp-ctext{font-size:40px;font-weight:500;letter-spacing:-.01em;color:#fff}
+.kp .kp-pause{position:static;align-self:flex-end;margin-top:10px}
+@media(max-width:1100px){
+  .room-in.media{grid-template-columns:minmax(0,1fr);grid-template-areas:"main" "fig" "list";align-items:start}
+}
+@media(max-width:700px){
+  .media .exhibits{grid-template-columns:minmax(0,1fr)}
+  .media .exhibits li+li a{border-top:1px solid var(--line);border-radius:0 0 12px 12px}
+}

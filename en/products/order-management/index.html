@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Order Management: from service request to activation | Egzakta</title>
+<meta name="description" content="Order Management connects sales, eligibility verification, field operations and billing for telecom operators in a single controlled workflow, with SLA tracking and escalation built in.">
+<link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../assets/css/style.css">
+<link rel="stylesheet" href="../../../assets/css/pages.css">
+</head>
+<!-- Shared parts (menu, footer, console) are copied into every page; change them in all pages together.
+     Product template: docs/product-pages.md. Copy: egzakta.com/en/order-management (wins; Lovable has the same text).
+     Lovable's "Delivered at national telecom scale, in two phases" is not on egzakta.com and is left out (option C);
+     Lovable has no "not for" here, so the fit block shows only who it is built for.
+     From Lovable: related links. The screen is live HTML with illustrative order codes, not results.
+     Visual pass 10 Dec 2026 (light bands removed later that day; photos now dissolve into the background): the screen stands on a photo (p-stage, scene/telecom-tower); "How Order Management works" and "Related" are light bands. -->
+<body class="pg pg-product" data-home="../../../index.html">
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="../../../index.html" aria-label="Egzakta home">
+      <svg viewBox="0 0 425.24 83.51" fill="currentColor" aria-hidden="true"><polygon points="83.51 0 45.93 0 45.93 16.7 83.51 16.7 83.51 33.41 16.7 33.41 16.7 16.7 37.58 16.7 37.58 0 0 0 0 83.51 75.16 83.51 75.16 66.81 16.7 66.81 16.7 50.11 83.51 50.11 83.51 83.51 100.21 83.51 100.21 0 83.51 0"/><path d="M138.46,44.94v6.37h25.5v6.37h-31.880v-31.87h31.88v6.37h-25.5v6.37h25.5v6.38h-25.5Z"/><path d="M209.42,57.69h-25.5c-4.25,0-6.380-2.12-6.38-6.37v-19.13c0-4.25,2.12-6.37,6.38-6.37h25.5v6.37h-25.5v19.13h19.12v-6.37h-6.37v-6.38h12.75v19.13Z"/><path d="M254.06,57.69h-31.88l19.13-25.5h-19.13v-6.37h31.88l-19.13,25.5h19.13v6.37Z"/><path d="M275.29,54.51l-1.2,3.19h-7.27l12.75-31.87h6.37l12.75,31.87h-7.47l-1.2-3.19h-14.74ZM287.64,48.13l-4.88-12.75-4.98,12.75h9.86Z"/><path d="M311.46,57.69v-31.87h6.37v12.75l16.24-12.75h9.26l-19.13,16.34,19.13,15.54h-9.36l-16.14-12.75v12.75h-6.37Z"/><path d="M353.79,25.82h31.88v6.37h-12.75v25.5h-6.37v-25.5h-12.75v-6.37Z"/><path d="M401.83,54.51l-1.2,3.19h-7.27l12.75-31.87h6.37l12.75,31.87h-7.47l-1.2-3.19h-14.74ZM414.18,48.13l-4.88-12.75-4.98,12.75h9.86Z"/></svg>
+    </a>
+    <div class="links"><a href="../../../index.html#consulting">What we do</a><a href="../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/industries">Industries</a><a href="/en/insights">Insights</a><a href="/en/about">About</a></div>
+    <div class="nav-acts">
+      <button class="ask" data-open type="button" aria-label="Ask Egzakta"><span class="dot"></span><span class="t">Ask Egzakta</span><span class="kbd">Ctrl K</span></button>
+      <a class="btn btn-p btn-s" href="../../../en/contact/index.html">Book a conversation</a>
+    </div>
+    <button class="burger" id="burger" type="button" aria-label="Open menu">≡</button>
+  </div>
+</nav>
+
+<main id="top">
+<section class="band p-top" aria-labelledby="h1">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../../../index.html">Home</a>/<a href="/en/products">Products</a>/<span aria-current="page">Order Management</span></nav>
+    <div class="p-hero">
+      <div>
+        <h1 id="h1"><span class="p-name">Order Management</span>From service request to activation: no manual handoffs, no delays.</h1>
+        <p class="lead">Order Management connects sales, eligibility verification, field operations and billing into a single controlled workflow. The order is created once, in sales or through the client portal, with complete service and client data. From there, routing is automatic, and each step has defined ownership and a deadline.</p>
+        <div class="acts"><a class="btn btn-p" href="../../../en/contact/index.html">Schedule an Order Management demo <span class="arrow">→</span></a><a class="btn btn-g" href="#h-how">How it works</a></div>
+      </div>
+      <div class="p-stage" data-par><img class="pb-img" src="../../../assets/img/photos/scene/telecom-tower.webp" alt="">
+      <div class="app" role="img" aria-label="Order Management fulfilment queue: service orders with the channel, who owns the current step and the stage, and the history of the selected order">
+        <div aria-hidden="true">
+          <div class="app-bar"><b>Order Management</b><span>Service orders · Fulfilment</span><span class="live"><span class="dot"></span>SLA tracking</span></div>
+          <div class="al-head"><span>ORDER</span><span>SERVICE</span><span>OWNER</span><span>STAGE</span></div>
+          <div class="al-row on"><b>O-48213</b><span>Fibre internet<i>Client portal</i></span><span>Field team</span><span class="stage s1">Field work</span></div>
+          <div class="al-row"><b>O-48207</b><span>TV package<i>Point of sale</i></span><span>Eligibility team</span><span class="stage">Eligibility</span></div>
+          <div class="al-row"><b>O-48195</b><span>Business line<i>SLA deadline approaching</i></span><span>Operations lead</span><span class="stage s3">Escalated</span></div>
+          <div class="al-row"><b>O-48170</b><span>Fixed line<i>Field completion confirmed</i></span><span>Billing</span><span class="stage">Billing</span></div>
+          <div class="al-detail">
+            <b>O-48213 · Fibre internet</b>
+            <ol class="al-steps s5"><li>Order entry</li><li>Eligibility</li><li>Scheduling</li><li class="now">Field work</li><li>Billing</li></ol>
+            <ul class="al-log"><li><time>09:02</time>Order created through the client portal</li><li><time>09:03</time>Eligibility check passed, routed to scheduling</li><li><time>11:30</time>Visit scheduled, field team assigned</li></ul>
+          </div>
+        </div>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-between">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-between">The biggest failures happen between steps.</h2>
+      <p class="lead">A service order that starts in sales passes through eligibility checks, field operations and billing, across different systems, different teams and different understandings of when the job is done. When those transitions are not defined and enforced by a system, orders stall, SLA deadlines are breached, and clients wait without a status update on the service they have already committed to.</p></div>
+    <div class="signals stagger">
+      <div><b>Sales</b><small>own system, own team</small></div>
+      <div><b>Eligibility checks</b><small>own system, own team</small></div>
+      <div><b>Field operations</b><small>own system, own team</small></div>
+      <div><b>Billing</b><small>own system, own team</small></div>
+    </div>
+    <svg class="merge" viewBox="0 0 1000 64" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5" vector-effect="non-scaling-stroke"><path d="M122 0 C122 40, 500 24, 500 64"/><path d="M374 0 C374 40, 500 24, 500 64"/><path d="M626 0 C626 40, 500 24, 500 64"/><path d="M878 0 C878 40, 500 24, 500 64"/></g></svg>
+    <div class="watch"><b>Order Management</b><span>connects them into a single controlled workflow, with SLA tracking and escalation built in.</span></div>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-how">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-how">How Order Management works</h2></div>
+    <ol class="pipeline p3 stagger">
+      <li><small>01</small><h3>Order entry</h3><p>Sales or the client portal creates an order with complete service and client details.</p></li>
+      <li><small>02</small><h3>Automated fulfilment routing</h3><p>The order is automatically routed through condition verification, scheduling and field operations, with clearly defined ownership and deadlines at every step.</p></li>
+      <li><small>03</small><h3>Delivery confirmation and billing</h3><p>Field completion automatically triggers billing and client notification, with a complete record of all steps for SLA tracking and dispute resolution.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-get">
+  <div class="wrap connect">
+    <div><h2 id="h-get">What you get</h2>
+      <p>SLA tracking and escalation are built into the process itself, not monitored separately. The record of every step is there for dispute resolution before anyone needs to ask for it.</p></div>
+    <ul class="tick-list">
+      <li>Single order record created at point of sale or through the client portal</li>
+      <li>Automatic routing through eligibility check, scheduling and field operations</li>
+      <li>Defined ownership and deadlines at every step</li>
+      <li>Billing and client notification triggered automatically on field completion</li>
+      <li>Real-time order status visibility for operations teams and management</li>
+      <li>SLA tracking and escalation built into the workflow</li>
+      <li>AI-assisted SLA breach prediction and anomaly detection through KVARK integration</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-fit">
+  <div class="wrap connect">
+    <div><h2 id="h-fit">Who Order Management is for</h2></div>
+    <div class="fit p-fit" style="grid-template-columns:minmax(0,1fr)">
+      <div class="yes"><h3>Built for</h3><ul>
+        <li>fixed and convergent telecom operators</li>
+        <li>operators where order fulfilment speed, SLA compliance and consistent execution across regions directly affect client retention and operational cost</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<div class="band pstrip" aria-hidden="true">
+  <div class="wrap pb-frame" data-par><img class="pb-img" src="../../../assets/img/photos/office/two-women-computer.webp" alt="" loading="lazy"></div>
+</div>
+
+<section class="band sec" aria-labelledby="h-rel">
+  <div class="wrap connect">
+    <div><h2 id="h-rel">Related products and industries</h2>
+      <p>Order Management is part of Solutions. KVARK adds AI-assisted SLA breach prediction and anomaly detection on top of the workflow.</p></div>
+    <div class="layer-links">
+      <a href="../../../en/what-we-do/solutions/index.html"><small>LAYER 2</small>Solutions<span class="arrow">→</span></a>
+      <a href="../../../en/what-we-do/kvark/index.html"><small>PLATFORM</small>KVARK platform<span class="arrow">→</span></a>
+      <a href="/en/products/tubeiq-bpm"><small>PLATFORM</small>TubeIQ BPM<span class="arrow">→</span></a>
+      <a href="/en/industries/telecom"><small>INDUSTRY</small>Telecommunications &amp; media<span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="contact">
+  <div class="wrap close">
+    <div><h2>See how Order Management applies to your fulfilment environment.</h2><p style="margin-top:16px;max-width:56ch">Tell us what has to change. We show Order Management on one of your own fulfilment flows.</p></div>
+    <div style="justify-self:end"><a class="btn btn-g" href="../../../en/contact/index.html">Schedule a demo <span class="arrow">→</span></a></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="band site-foot" style="padding-block:56px 40px">
+  <div class="wrap">
+    <div class="foot-cols">
+      <div><b>What we do</b><a href="../../../en/what-we-do/consulting/index.html">Consulting</a><a href="../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/what-we-do/ai-lab">AI Lab</a><a href="../../../en/what-we-do/infrastructure/index.html">AI Infrastructure</a></div>
+      <div><b>Company</b><a href="../../../en/about/index.html">About Egzakta</a><a href="../../../en/trust/index.html">Trust centre</a><a href="/en/careers">Careers</a><a href="../../../en/contact/index.html">Contact</a></div>
+      <div><b>Offices</b><span>Belgrade · Novi Sad · Ljubljana · Amsterdam · Dubai</span></div>
+      <div><b>Egzakta d.o.o.</b><span>Concept design, December 2026. Console answers are written from the site's own content.</span></div>
+    </div>
+    <div class="foot-iso">
+      <span class="mono">ISO certified</span>
+      <span class="iso-chip">42001</span><span class="iso-chip">27001</span><span class="iso-chip">27701</span><span class="iso-chip">22301</span><span class="iso-chip">20000-1</span><span class="iso-chip">9001</span><a href="/en/trust/certifications">+6 more →</a>
+    </div>
+  </div>
+</footer>
+
+<div class="con" id="con" hidden role="dialog" aria-modal="true" aria-label="Ask Egzakta">
+  <div class="box">
+    <form id="qf"><span class="dot"></span><input id="qi" autocomplete="off" placeholder="Ask about Egzakta, KVARK, your data…" aria-label="Your question"><span class="kbd">Esc</span></form>
+    <div class="sug" id="sug"></div>
+    <div class="ans" id="ans" hidden></div>
+    <div class="note">Concept: answers come from egzakta.com content. A live version would run on KVARK.</div>
+  </div>
+</div>
+
+<div class="sheet" id="sheet" hidden>
+  <button class="burger" id="closeSheet" type="button" aria-label="Close menu" style="display:block">✕</button>
+  <a href="../../../index.html#consulting">What we do</a><a href="../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/industries">Industries</a><a href="/en/insights">Insights</a><a href="/en/about">About</a>
+  <a class="btn btn-p" href="../../../en/contact/index.html">Book a conversation <span class="arrow">→</span></a>
+</div>
+
+<script src="../../../assets/js/main.js" defer></script>
+</body>
+</html>

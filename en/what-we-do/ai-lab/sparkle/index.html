@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kvark Sparkle: same answers, less waiting | Egzakta</title>
+<meta name="description" content="Our 27B reasoning model: no detected accuracy difference from its base model on five standard benchmarks, with 34 to 67% fewer thinking tokens. It runs on a single GPU in your data centre.">
+<link rel="icon" href="../../../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../../assets/css/style.css">
+<link rel="stylesheet" href="../../../../assets/css/pages.css">
+</head>
+<!-- Shared parts (menu, footer, console) are copied into every page; change them in all pages together.
+     Copy and figures: the Lovable relaunch (/en/what-we-do/ai-lab/sparkle); egzakta.com has no Kvark Sparkle page.
+     The results table is drawn as bars (median thinking tokens, base = full bar); every number is Lovable's.
+     Added: links to the other AI Lab pages (navigation only, no new claims).
+     Visual pass 10 Dec 2026 (light bands removed later that day; photos now dissolve into the background): photo strip after the hero (scene/keyboard-light.webp, mood only); "How it is built and where it runs" as a light band. -->
+<body class="pg pg-sparkle" data-home="../../../../index.html">
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="../../../../index.html" aria-label="Egzakta home">
+      <svg viewBox="0 0 425.24 83.51" fill="currentColor" aria-hidden="true"><polygon points="83.51 0 45.93 0 45.93 16.7 83.51 16.7 83.51 33.41 16.7 33.41 16.7 16.7 37.58 16.7 37.58 0 0 0 0 83.51 75.16 83.51 75.16 66.81 16.7 66.81 16.7 50.11 83.51 50.11 83.51 83.51 100.21 83.51 100.21 0 83.51 0"/><path d="M138.46,44.94v6.37h25.5v6.37h-31.880v-31.87h31.88v6.37h-25.5v6.37h25.5v6.38h-25.5Z"/><path d="M209.42,57.69h-25.5c-4.25,0-6.380-2.12-6.38-6.37v-19.13c0-4.25,2.12-6.37,6.38-6.37h25.5v6.37h-25.5v19.13h19.12v-6.37h-6.37v-6.38h12.75v19.13Z"/><path d="M254.06,57.69h-31.88l19.13-25.5h-19.13v-6.37h31.88l-19.13,25.5h19.13v6.37Z"/><path d="M275.29,54.51l-1.2,3.19h-7.27l12.75-31.87h6.37l12.75,31.87h-7.47l-1.2-3.19h-14.74ZM287.64,48.13l-4.88-12.75-4.98,12.75h9.86Z"/><path d="M311.46,57.69v-31.87h6.37v12.75l16.24-12.75h9.26l-19.13,16.34,19.13,15.54h-9.36l-16.14-12.75v12.75h-6.37Z"/><path d="M353.79,25.82h31.88v6.37h-12.75v25.5h-6.37v-25.5h-12.75v-6.37Z"/><path d="M401.83,54.51l-1.2,3.19h-7.27l12.75-31.87h6.37l12.75,31.87h-7.47l-1.2-3.19h-14.74ZM414.18,48.13l-4.88-12.75-4.98,12.75h9.86Z"/></svg>
+    </a>
+    <div class="links"><a href="../../../../index.html#consulting" aria-current="page">What we do</a><a href="../../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/industries">Industries</a><a href="/en/insights">Insights</a><a href="/en/about">About</a></div>
+    <div class="nav-acts">
+      <button class="ask" data-open type="button" aria-label="Ask Egzakta"><span class="dot"></span><span class="t">Ask Egzakta</span><span class="kbd">Ctrl K</span></button>
+      <a class="btn btn-p btn-s" href="../../../../en/contact/index.html">Book a conversation</a>
+    </div>
+    <button class="burger" id="burger" type="button" aria-label="Open menu">≡</button>
+  </div>
+</nav>
+
+<main id="top">
+<section class="band" aria-labelledby="h1">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../../../../index.html">Home</a>/<a href="../../../../index.html#consulting">What we do</a>/<a href="/en/what-we-do/ai-lab">AI Lab</a>/<span aria-current="page">Kvark Sparkle</span></nav>
+    <div class="prod-hero">
+      <span class="kicker">AI LAB · LAYER 3</span>
+      <h1 id="h1">Kvark Sparkle: same answers, less waiting</h1>
+      <p class="lead">Our 27B reasoning model, built on Qwen3.8-27B. On five standard benchmarks it showed no detected accuracy difference from its base model, while using 34 to 67% fewer thinking tokens. It runs on a single GPU in your data centre.</p>
+    </div>
+  </div>
+</section>
+
+<div class="band pstrip" aria-hidden="true">
+  <div class="wrap pb-frame" data-par><img class="pb-img" src="../../../../assets/img/photos/scene/keyboard-light.webp" alt=""></div>
+</div>
+
+<section class="band sec" aria-labelledby="h-think" style="padding-top:0">
+  <div class="wrap ed-split">
+    <div>
+      <h2 id="h-think">Thinks as long as the question needs</h2>
+      <p class="lead">About 90 tokens for simple arithmetic, a few thousand for a hard science question, and fewer runaway generations.</p>
+    </div>
+    <div class="ed-stat"><b>34 to 67%</b><p>fewer thinking tokens than the base model on five standard benchmarks, with no detected accuracy difference.</p></div>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-res" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-res">Results</h2><p>Median thinking tokens per answer, base model against Kvark Sparkle, with the accuracy of each.</p></div>
+    <div class="two-lists stagger">
+      <div><h3>GPQA Diamond</h3><p class="note-src" style="margin:0 0 18px">ACCURACY 89.4 BASE · 89.3 KVARK SPARKLE · 60% FEWER TOKENS</p>
+        <div class="db" role="img" aria-label="GPQA Diamond, median thinking tokens: base 7,854, Kvark Sparkle 3,122">
+          <div class="rk"><span>Base model</span><i style="width:100%"></i><b>7,854</b></div>
+          <div class="ws"><span>Kvark Sparkle</span><i style="width:39.8%"></i><b>3,122</b></div></div></div>
+      <div><h3>AIME</h3><p class="note-src" style="margin:0 0 18px">ACCURACY 94.0 BASE · 93.3 KVARK SPARKLE · 62% FEWER TOKENS</p>
+        <div class="db" role="img" aria-label="AIME, median thinking tokens: base 14,318, Kvark Sparkle 5,502">
+          <div class="rk"><span>Base model</span><i style="width:100%"></i><b>14,318</b></div>
+          <div class="ws"><span>Kvark Sparkle</span><i style="width:38.4%"></i><b>5,502</b></div></div></div>
+      <div><h3>LiveCodeBench</h3><p class="note-src" style="margin:0 0 18px">ACCURACY 77.3 BASE · 82.7 KVARK SPARKLE · 67% FEWER TOKENS</p>
+        <div class="db" role="img" aria-label="LiveCodeBench, median thinking tokens: base 19,950, Kvark Sparkle 6,664">
+          <div class="rk"><span>Base model</span><i style="width:100%"></i><b>19,950</b></div>
+          <div class="ws"><span>Kvark Sparkle</span><i style="width:33.4%"></i><b>6,664</b></div></div></div>
+      <div><h3>IFEval (strict, prompt)</h3><p class="note-src" style="margin:0 0 18px">ACCURACY 92.4 BASE · 91.3 KVARK SPARKLE · 34% FEWER TOKENS</p>
+        <div class="db" role="img" aria-label="IFEval, median thinking tokens: base 714, Kvark Sparkle 470">
+          <div class="rk"><span>Base model</span><i style="width:100%"></i><b>714</b></div>
+          <div class="ws"><span>Kvark Sparkle</span><i style="width:65.8%"></i><b>470</b></div></div></div>
+      <div><h3>MMLU-Pro (980-item subset)</h3><p class="note-src" style="margin:0 0 18px">ACCURACY 84.0 BASE · 83.3 KVARK SPARKLE · 41% FEWER TOKENS</p>
+        <div class="db" role="img" aria-label="MMLU-Pro, median thinking tokens: base 727, Kvark Sparkle 429">
+          <div class="rk"><span>Base model</span><i style="width:100%"></i><b>727</b></div>
+          <div class="ws"><span>Kvark Sparkle</span><i style="width:59%"></i><b>429</b></div></div></div>
+      <div><h3>How we compared</h3><p style="color:var(--mute)">We compared both models on identical items, with 95% bootstrap confidence intervals, and no difference is statistically significant.</p>
+        <p class="note-src">vLLM, FP8 weights and KV cache, thinking on, up to 64k generated tokens.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-built" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-built">How it is built and where it runs</h2></div>
+    <div class="means stagger">
+      <div><b>TRAINING</b><span>Trained on its own best reasoning</span><p>Self-generated data, reinforcement learning with a length penalty, a knowledge-preserving fine-tune, a model soup and a short GSPO polish. Public data only; client documents never enter the weights.</p></div>
+      <div><b>DEPLOYMENT</b><span>Built for KVARK on your servers</span><p>One H200 with about 128k context, or a 24 GB GPU with 4-bit builds. KVARK stays model-agnostic; Kvark Sparkle is the model it is tuned for.</p></div>
+    </div>
+    <p class="note-src" style="margin-top:22px">Kvark Sparkle is built on Qwen3.8-27B (Apache 2.0). Egzakta is not affiliated with Alibaba or the Qwen team.</p>
+  </div>
+</section>
+
+<div class="band pstrip" aria-hidden="true">
+  <div class="wrap pb-frame" data-par><img class="pb-img" src="../../../../assets/img/photos/office/woman-tablet.webp" alt="" loading="lazy"></div>
+</div>
+
+<section class="band sec" aria-labelledby="h-more" style="padding-top:0">
+  <div class="wrap connect">
+    <div><h2 id="h-more">More from AI Lab</h2></div>
+    <div class="layer-links">
+      <a href="../../../../en/what-we-do/kvark/index.html"><small>PLATFORM</small>KVARK platform<span class="arrow">→</span></a>
+      <a href="/en/what-we-do/ai-lab/gluo-mem"><small>MEMORY</small>Kvark Gluo Mem<span class="arrow">→</span></a>
+      <a href="../../../../en/what-we-do/infrastructure/index.html"><small>LAYER 4</small>AI Infrastructure<span class="arrow">→</span></a>
+      <a href="/en/what-we-do/ai-lab"><small>AI LAB</small>All of AI Lab<span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="contact" style="padding-top:0">
+  <div class="wrap close">
+    <div><h2>Tell us what has to change.</h2><p style="margin-top:16px;max-width:52ch">A partner replies within one business day.</p></div>
+    <div style="justify-self:end"><a class="btn btn-g" href="../../../../en/contact/index.html">Book a conversation <span class="arrow">→</span></a></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="band site-foot" style="padding-block:56px 40px">
+  <div class="wrap">
+    <div class="foot-cols">
+      <div><b>What we do</b><a href="../../../../en/what-we-do/consulting/index.html">Consulting</a><a href="../../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/what-we-do/ai-lab">AI Lab</a><a href="../../../../en/what-we-do/infrastructure/index.html">AI Infrastructure</a></div>
+      <div><b>Company</b><a href="../../../../en/about/index.html">About Egzakta</a><a href="../../../../en/trust/index.html">Trust centre</a><a href="/en/careers">Careers</a><a href="../../../../en/contact/index.html">Contact</a></div>
+      <div><b>Offices</b><span>Belgrade · Novi Sad · Ljubljana · Amsterdam · Dubai</span></div>
+      <div><b>Egzakta d.o.o.</b><span>Concept design, December 2026. Console answers are written from the site's own content.</span></div>
+    </div>
+    <div class="foot-iso">
+      <span class="mono">ISO certified</span>
+      <span class="iso-chip">42001</span><span class="iso-chip">27001</span><span class="iso-chip">27701</span><span class="iso-chip">22301</span><span class="iso-chip">20000-1</span><span class="iso-chip">9001</span><a href="/en/trust/certifications">+6 more →</a>
+    </div>
+  </div>
+</footer>
+
+<div class="con" id="con" hidden role="dialog" aria-modal="true" aria-label="Ask Egzakta">
+  <div class="box">
+    <form id="qf"><span class="dot"></span><input id="qi" autocomplete="off" placeholder="Ask about Egzakta, KVARK, your data…" aria-label="Your question"><span class="kbd">Esc</span></form>
+    <div class="sug" id="sug"></div>
+    <div class="ans" id="ans" hidden></div>
+    <div class="note">Concept: answers come from egzakta.com content. A live version would run on KVARK.</div>
+  </div>
+</div>
+
+<div class="sheet" id="sheet" hidden>
+  <button class="burger" id="closeSheet" type="button" aria-label="Close menu" style="display:block">✕</button>
+  <a href="../../../../index.html#consulting">What we do</a><a href="../../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/industries">Industries</a><a href="/en/insights">Insights</a><a href="/en/about">About</a>
+  <a class="btn btn-p" href="../../../../en/contact/index.html">Book a conversation <span class="arrow">→</span></a>
+</div>
+
+<script src="../../../../assets/js/main.js" defer></script>
+</body>
+</html>

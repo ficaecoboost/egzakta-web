@@ -1,0 +1,384 @@
+NOVI EGZAKTA.COM - KOJE SU STRANICE NAPRAVLJENE, IZVORI I SKELETI
+Stanje: 10. 12. 2026. Lokalni koncept (rucno pisan HTML/CSS/JS), jos nije objavljen.
+
+==========================================================================================
+ZA CLAUDE: STA DA NAPRAVIS
+==========================================================================================
+Napravi PDF prezentaciju na srpskom (latinica) na osnovu ovog dokumenta, za kolege iz Egzakte.
+Publika nije tehnicka. Ne izmisljaj podatke koji ovde ne pisu.
+
+Predlog slajdova:
+  1. Naslov
+  2. Brojke: 60 stranica, 3 nivoa, 2 izvora
+  3. Pravilo izvora (egzakta.com protiv Lovable)
+  4. Stablo sajta: pocetna, 4 vrata, listovi
+  5. Skelet pocetne stranice, plus test stranica sa vratima
+  6. Skelet 4 glavne stranice (vrata)
+  7-10. Skeleti listova po tipu: proizvod, industrija, konsalting, ostalo
+  11. Tabela svih stranica sa izvorom
+  12. Sta NIJE ubaceno, po stranicama
+  13. Sta jos nije napravljeno
+
+Boje i font sajta, ako ih koristis: tamnoplava pozadina #020c1c, indigo #322dcc, cijan #62dbf2,
+tekst #eef3fb, font Hanken Grotesk.
+U tekstu ne koristi duge crte (em dash), samo obicnu crticu.
+Ovaj dokument je pisan bez dijakritika; u prezentaciji koristi pravilna slova (c, c, s, z, dj -> č, ć, š, ž, đ).
+Nazivi stranica, sekcija i citati sa sajta ostaju na engleskom, kao na sajtu.
+
+==========================================================================================
+1. UKRATKO
+==========================================================================================
+- Napravljeno je 60 stranica: pocetna i 59 podstranica na engleskom, pod en/.
+- Pored toga postoje dve verzije koje se ne broje:
+  - test pocetna sa vratima (index-vrata.html), ceka odluku;
+  - stara pocetna (index-v1.html), sacuvana kao arhiva.
+- Plan sajta (sitemap) ima 341 stranicu. Vecina ostatka su Insights clanci, plus srpska verzija.
+- Dva izvora sadrzaja:
+  - egzakta.com: sadasnji sajt.
+  - Lovable: relaunch verzija na egzakta-relaunch.lovable.app. Sluzi samo kao referenca, nece se objavljivati.
+
+PRAVILO IZVORA (Filip, 4. 12. 2026):
+- Struktura i spisak stranica dolaze sa Lovable-a.
+- Tekst dolazi sa egzakta.com, gde god ta stranica tamo postoji. Kad se dva izvora razlikuju, egzakta.com pobedjuje.
+- Delovi koji postoje samo na Lovable-u (opcija C):
+  - ZADRZANO ono sto vodi dalje: povezane stranice, ponude, "za koga jeste i za koga nije", pozivi na akciju.
+  - IZBACENE cinjenice i brojke koje egzakta.com ne navodi.
+- Stranice koje postoje samo na Lovable-u uzimaju tekst sa Lovable-a.
+
+Svuda izostavljeno, na svim stranicama:
+- FAQ sekcije (odgovori na Lovable-u se ne vide).
+- Newsletter forme (nema backend).
+- Lovable slike generisane vestackom inteligencijom i stock fotografije u prvom planu.
+  Stock se koristi samo kao zatamnjena pozadina.
+- Lovable widget "Summarise for me".
+- egzakta.com forma "Download the solution overview" (nema PDF-a).
+- Linkovi ka Lovable sajtu.
+
+Napomena: prvih 10 podstranica napravljeno je 3. 12., pre pravila izvora:
+- cetiri glavne stranice;
+- About, Trust, Industries, Contact;
+- ponude IT Health Check i KVARK pilot.
+Tekst im je sa Lovable-a i posle toga nije posebno uskladjivan sa egzakta.com. Zato neke Lovable brojke
+jos stoje na tim stranicama, iako su izbacene sa podstranica. Primeri: "10 to 12 weeks" za TubeIQ,
+"40%" za CEE banku, trajanja konsalting koraka, "around 70%". Odluka je otvorena.
+
+==========================================================================================
+2. STABLO SAJTA I SKELET PO NIVOU
+==========================================================================================
+
+NIVO 0 - POCETNA (index.html), poseban skelet
+-------------------------------------------------
+Redosled sekcija:
+  1. Hero:
+     - Egzakta "E" iz cestica svetla, reaguje na kursor;
+     - naslov "Where AI becomes yours.";
+     - polje Ask (otvara AI konzolu, Ctrl+K);
+     - red brojeva: 20 godina, 200+ eksperata, 300+ projekata...
+  2. Traka logotipa klijenata: 13 logotipa, polako se krece, ima dugme za pauzu.
+  3. Cetiri sloja kao scene koje prate skrol. Tekst skroluje preko jedne animirane pozadine koja prelazi iz scene u scenu:
+       01 Consulting  - "Strategy and change" (slucaj AOFI)
+       02 Solutions   - "Process software" (slucaj Ministarstvo finansija)
+       03 AI Lab      - "Enterprise AI, inside your walls" (KVARK unutar perimetra)
+       04 AI Infrastructure - "Infrastructure" (LM TEK server se sklapa i na kraju pali)
+     Levo stoji progresna sina sa 4 stanice.
+  4. Insights: "Where we think out loud.", 3 najnovija engleska clanka sa egzakta.com.
+  5. People: "People accountable for the outcome.", 3 osnivaca, titule kao na Lovable-u.
+  6. Kontakt traka "Tell us where you want to go." i footer sa ISO sertifikatima.
+Izvor: mesano.
+  - Struktura je Filipova.
+  - Logotipi, portreti i titule su sa Lovable-a.
+  - Clanci su sa egzakta.com.
+Sklonjeno sa pocetne i premesteno na podstranice:
+  - "Start with one defined step";
+  - perimetar kao zasebna sekcija;
+  - harmonika resenja;
+  - industrije i slucajevi;
+  - sve ponude;
+  - FAQ (njegovi odgovori i dalje napajaju Ask konzolu).
+
+TEST POCETNA SA VRATIMA (index-vrata.html), ceka Filipovu odluku
+- Pocinje istim herojem, a ekran ispod je lobi sa 4 vrata: Consulting, Solutions, AI Lab, AI Infrastructure.
+- Klik otvara vrata, kamera prolazi kroz njih i stize se u sobu. U sobi su tekst sloja, slucaj i spisak delova sa linkovima.
+- Link u sobi vodi jos jednu sobu dublje, pa se otvara postojeca stranica.
+- Svaka soba ima boje brenda. Posebni efekti:
+  - AI Lab soba: KVARK animacija perimetra;
+  - Infrastructure soba: LM TEK renderi sa animiranim svetlom. Renderi nisu za objavu dok LM TEK ne odobri.
+
+NIVO 1 - CETIRI GLAVNE STRANICE SLOJEVA ("4 vrata"), zajednicki okvir, ali svaka svog karaktera
+-------------------------------------------------
+Stranice:
+  - /en/what-we-do/consulting
+  - /en/what-we-do/solutions
+  - /en/what-we-do/kvark (AI Lab)
+  - /en/what-we-do/infrastructure
+Ulazak na bilo koju od njih pusta prelaz: tacke podataka sklapaju Egzakta logo, linija ga skenira, pa se logo raspada u tacke dok se stranica pojavljuje.
+Zajednicki okvir:
+  - hero;
+  - problem;
+  - posebne sekcije sloja;
+  - "When ... is the right fit, and when it is not";
+  - "How it connects" (veza sa ostala tri sloja);
+  - zavrsni poziv.
+Svaka stranica namerno ima svoj karakter, da ne izgledaju kao jedan sablon:
+  Consulting (urednicki stil):
+    - problem "Most strategies stop at the handover.";
+    - nacin rada (vremenska linija);
+    - sta dobijate; zbog cega nas institucije zovu;
+    - "54 projects in five years" (grafikon);
+    - pet komponenti AI spremnosti; IT Health Check kao merljiv pocetak;
+    - fit; sve konsalting usluge; How it connects; zavrsni poziv.
+  Solutions (tok procesa):
+    - sta dobijate; procesi koje institucije prvo stave na TubeIQ;
+    - dokazi; "Built on TubeIQ" (proizvodi);
+    - fit; How it connects; zavrsni poziv.
+  KVARK / AI Lab (stranica proizvoda):
+    - problem "Cloud AI works in the demo and stalls at the compliance review.";
+    - kako radi;
+    - "Lead generation on the KVARK platform": 6 koraka sa video klipovima iz Filipovog demo snimka;
+    - sta dobijate; gde ostaju podaci; tri nacina rada;
+    - bezbednost i EU AI Act; KVARK poslovna analiza;
+    - fit; How it connects; zavrsni poziv "One use case, on your premises, in six weeks."
+  AI Infrastructure (tehnicki list):
+    - "Good AI strategy still needs somewhere to run."; kako radi;
+    - 4U8GPU10KW na prvi pogled; LM TEK radne stanice; gde LM TEK radi;
+    - kako odredjujemo velicinu; fit; How it connects; zavrsni poziv.
+Izvor: Lovable (napravljeno 3. 12.).
+  - KVARK video sekcija je dodata 10. 12. iz Filipovog demo snimka (izmisljeni podaci, srpski interfejs).
+  - Infrastructure nema LM TEK slike (nisu odobrene), samo fotografiju za atmosferu.
+Nije ubaceno: FAQ.
+
+NIVO 2 - LISTOVI STABLA (sve ostale stranice), po tipu sablona
+-------------------------------------------------
+Zajednicko svim stranicama:
+- meni (What we do, Solutions, Industries, Insights, Company, Ask Egzakta, "Book a conversation");
+- AI konzola (Ctrl+K);
+- zavrsna traka sa pozivom i footer sa ISO;
+- fotografija u prvih 35% stranice. Fotografije nemaju okvir i utapaju se u tamnu pozadinu.
+
+A) PROIZVOD - sablon "EWS" (17 stranica)
+   1. Hero: ime proizvoda i obecanje, dva dugmeta, a desno "ekran" proizvoda kao ziv HTML sa ilustrativnim
+      siframa (nisu rezultati). Hero stoji na fotografiji.
+   2. Problem (tekst sa egzakta.com), uz dijagram ulaza kad ih tekst navodi vise.
+   3. Kako radi (3 do 5 koraka).
+   4. Sta dobijate (spisak funkcija sa egzakta.com).
+   5. Za koga jeste / za koga nije.
+   6. Ponuda (samo neki proizvodi: EWS, PIFC, Risk register, e-Sessions slucaj).
+   7. Povezano (sloj, platforme, proizvodi, industrija, slucaj).
+   8. Zavrsni poziv sa egzakta.com.
+   Odstupanja:
+     - BDE: samo hero, koraci i povezano.
+     - LM TEK server: hardver, pa umesto ekrana stoje brojke iz specifikacije.
+     - IBM Maximo: pristup, reference, dodaci.
+     - Smart Asset Suite: moduli, RCM, cXML, rezultati.
+
+B) INDUSTRIJA - sablon "Financial institutions" (5 stranica)
+   1. Hero sa logotipima klijenata.
+   2. Problem.
+   3. "Order first, intelligence second." (kako radimo).
+   4. Ista cetiri sloja u svakom sektoru.
+   5. Sta radimo.
+   6. Relevantni proizvodi.
+   7. Slucaj u fokusu. Javni sektor ima i listu slucajeva.
+   8. Nacini pocetka.
+   9. Eksperti.
+   10. Insights.
+   11. Zavrsni poziv.
+
+C) KONSALTING PODSTRANICA (4 stranice)
+   1. Problem.
+   2. Posebna sekcija usluge: "kompas" kod strategije, "pet pitanja" kod IT strategije, "vrednost" kod digitalizacije.
+   3. Kako isporucujemo.
+   4. Sta dobijate.
+   5. Dokaz (cinjenice o AOFI sa egzakta.com).
+   6. How it connects.
+   7. Zavrsni poziv.
+
+D) AI LAB (hub i 4 stranice)
+   - Hub: sta gradimo, nacini pocetka, iza cega stojimo, zavrsni poziv.
+   - Stranice: kratke. Sta radi (Sparkle ima i grafikon rezultata), "More from AI Lab", zavrsni poziv.
+
+E) PONUDA (5 stranica)
+   1. Hero sa ponudom.
+   2. "Week by week" ili "Step by step".
+   3. Isporuke i sta nam treba od vas.
+   4. Sledeci koraci.
+   5. Istaknut slucaj.
+   6. Zavrsni poziv.
+
+F) INSIGHTS
+   - Hub: glavni clanak, najnoviji clanci, AI Weekly.
+   - 4 pod-huba (AI Weekly, Guides, Reports, Glossary): lista i zavrsni poziv.
+   - Sablon clanka (2 clanka): tekst clanka sa podnaslovima, "More from Insights", zavrsni poziv.
+
+G) KOMPANIJA I HUB-OVI (svaka stranica svoj raspored)
+   - About: prica kao vremenska linija 2006 do danas, brojke, citat, grupa, ISO.
+   - Leadership: osnivaci, partneri i direktori, "Behind them".
+   - Clients: brojke, zid logotipa, slucajevi.
+   - AOFI slucaj: traka rezultata, izazov, sta smo uradili po slojevima, "Owned by the client.", povezano.
+   - Trust, Certifications, Careers, Press, Events.
+   - Contact: forma i kancelarije.
+   - Products hub: proizvodi po grupama i po industriji.
+   - Industries hub: indeks 5 sektora, ostale industrije, cetiri sloja.
+
+==========================================================================================
+3. SVE STRANICE: NA STA SE VISE OSLANJA I STA NIJE UBACENO
+==========================================================================================
+Oznake:
+  [EGZ]  tekst sa egzakta.com, a struktura i delovi koji vode dalje sa Lovable-a
+  [LOV]  samo Lovable (egzakta.com tu stranicu nema, ili je stranica pravljena pre pravila)
+  [MIX]  oba izvora ravnopravno
+
+--- Pocetna i 4 glavne stranice ---
+Pocetna                     [MIX] Vidi nivo 0.
+Consulting                  [LOV] Pravljeno 3. 12. (vidi napomenu u delu 1).
+Solutions                   [LOV] Pravljeno 3. 12. (vidi napomenu u delu 1).
+KVARK (AI Lab)              [LOV] Pravljeno 3. 12. Plus video iz Filipovog demo snimka (10. 12.).
+AI Infrastructure           [LOV] Pravljeno 3. 12. Nije ubaceno: LM TEK fotografije (nisu odobrene).
+
+--- Proizvodi (hub + 17) ---
+Products hub                [LOV] Kratki opisi skraceni gde egzakta.com kaze drugacije:
+                                  TubeIQ bez "10 to 12 weeks", Factoring bez dokumenata za potpis,
+                                  Legal bez troskova naplate. "Production operations" izbacen
+                                  (to je konsalting, ne proizvod).
+EWS                         [EGZ] Sa Lovable-a: struktura, fit, ponuda "EWS proof", povezano.
+eDocumentus                 [EGZ] Nije sa Lovable-a: SEF, HR i CRM integracije, licencirani dodaci,
+                                  "more than 20 installations", slucaj AP Vojvodina.
+eLeasing                    [EGZ] Nije sa Lovable-a: "Built on TubeIQ BPM and eDocumentus".
+e-Procurement               [EGZ] Nije sa Lovable-a: odobravanje po vrednosti, provera prema ugovorima,
+                                  mini-tenderi, generisanje dokumenata, izvestaji u realnom vremenu,
+                                  "built on eDocumentus".
+e-Registry office           [EGZ] Nije sa Lovable-a: izmena Zakona o e-upravi i rokovi, kontrola verzija,
+                                  e-potpis, veza sa TubeIQ, "built on eDocumentus".
+e-Sessions                  [EGZ] Naslov (h1) sa Lovable-a (egzakta.com ga nema). Nije sa Lovable-a:
+                                  tablet aplikacija, konzola za listu govornika, kvorum, ucesce na
+                                  daljinu, visejezicni interfejs, "built on eDocumentus".
+Factoring                   [EGZ] Nije sa Lovable-a: BPMN 2.0, decision engine, dokumenti sa e-potpisom,
+                                  dashboardi i KPI upozorenja, "60-minute".
+IBM Maximo / MAS            [EGZ] Nije sa Lovable-a: programske brojke (5-20% manje zastoja itd.),
+                                  reference (Skotska, GCC, americki proizvodjac struje).
+Legal & late collection     [EGZ] egzakta.com i Lovable opisuju razlicite funkcije; egzakta.com pobedjuje.
+                                  Nije sa Lovable-a: pracenje troskova i naplate, ERP/DMS prijem,
+                                  sabloni, SLA dashboardi.
+Maximo DMS add-on           [EGZ] Naslovi koraka sa Lovable-a. Nije: lista tipova dokumenata,
+                                  "ten energy operators".
+Order Management            [EGZ] Nije sa Lovable-a: "Delivered at national telecom scale, in two phases".
+PIFC (eFUK)                 [EGZ] Nije sa Lovable-a: "more than twenty public institutions",
+                                  AOFI red (ostao samo kao link), "60-minute".
+Risk register               [EGZ] Nije sa Lovable-a: "more than twenty public institutions", "60-minute".
+Smart Asset Suite           [EGZ] Nije sa Lovable-a: tri koraka (registar, planiranje, veza sa finansijama),
+                                  ISO 55001 izjava u tekstu (umesto nje link na sertifikate).
+TubeIQ BPM                  [EGZ] Nije sa Lovable-a: lista funkcija (BPMN 2.0, RPA, decision engine,
+                                  price editor, customer file), "10 to 12 weeks", "6 to 8 times faster",
+                                  "2 times higher satisfaction", brojke CEE banke.
+BDE                         [LOV] Samo hero, tri koraka i povezano: Lovable nema vise.
+LM TEK AI server            [LOV] Nije ubaceno: fotografije, renderi, termalne slike i video (LM TEK nije
+                                  odobrio), GTIN, FAQ, AI sizing i TCO kalkulatori, linkovi na vodice i
+                                  izvestaje koji ne postoje.
+
+--- Industrije (hub + 5) ---
+Industries hub              [LOV] Pravljeno 3. 12. (vidi napomenu u delu 1).
+Financial institutions      [EGZ] Sa Lovable-a: 4 sloja, proizvodi, nacini pocetka, zavrsni poziv.
+                                  Eksperti: 5 sa egzakta.com, ne 4 sa Lovable-a.
+                                  Nije ubaceno: KPMG/ASB "28% AI maturity", FAQ, EU AI Act checklist,
+                                  izvestaji i dogadjaji, proizvod Damage Control, Lovable generisana
+                                  slika banke i stock slike.
+Energy & utilities          [EGZ] Nije sa Lovable-a: sekcija kriticne infrastrukture (NIS2, EU AI Act
+                                  Annex III, nacionalni propisi), "By segment" (umesto toga 3 segmenta
+                                  sa egzakta.com), FAQ, blok povezanih linkova, "10 to 12 weeks".
+                                  Slike sa egzakta.com su stock i AI, pa nisu koriscene.
+Healthcare                  [EGZ] "Order first, intelligence second." je sa Lovable-a (egzakta.com ga
+                                  ovde nema). Nije: sekcija o zdravstvenim podacima (GDPR cl. 9, NIS2,
+                                  AI Act Annex III), "By segment", FAQ, povezani linkovi,
+                                  "10 to 12 weeks", stock slika hirurga.
+Public sector               [EGZ] Nije sa Lovable-a: sekcija zakonskih rokova (Sluzbeni glasnik, UN
+                                  e-government rang, AI strategija, AI Act Annex III), potpisi
+                                  Beogradski vodovod i UNDP, "Who we work with", FAQ, povezani linkovi
+                                  (vodici, izvestaji, AI statistika), "10 to 12 weeks".
+Telecom & media             [EGZ] Dodat Order management (pominje ga slucaj na egzakta.com). Nije sa
+                                  Lovable-a: sekcija regulative (NIS2, zakoni o el. komunikacijama i
+                                  zastiti podataka, AI Act chatbot pravilo), "Onboarding journeys we
+                                  digitise", FAQ, povezani linkovi, "10 to 12 weeks".
+
+--- Konsalting podstranice (4) ---
+Business strategy           [EGZ] Nije sa Lovable-a: trajanja koraka (4, 4-6 i 4 nedelje), "about three
+                                  months", "around 70%", FAQ, "more than 30 SMEs", slucaj CEE VC fonda.
+IT strategy                 [EGZ] Sa Lovable-a: IT Health Check kao pocetak. Nije: "about 12 weeks",
+                                  faze sa trogodisnjim roadmapom, Lovable sest pitanja (ostalo pet sa
+                                  egzakta.com), slucajevi vodece EU banke i evropske tech kompanije,
+                                  FAQ, "around 70%".
+Digital transformation      [EGZ] Nije sa Lovable-a: petomesecni program, liste "What we do" i "What you
+                                  get", "10 to 12 weeks", "more than 200 business analysis projects",
+                                  slucajevi CEE banke (40% brze) i Ministarstva finansija (22%),
+                                  Beogradski vodovod i UNDP, FAQ, "around 70%".
+Restructuring & transformation [EGZ] Nije sa Lovable-a: liste "What we do" i "What you get",
+                                  "Restructuring is offered only in specific cases", LM TEK/EKWB
+                                  primer, slucaj RF PIO, FAQ, "around 70%".
+
+--- AI Lab (hub + 4) ---  egzakta.com nema ove stranice
+AI Lab hub                  [LOV] Nije ubaceno: kartica "Innovations" (GEPA, stranica nije napravljena),
+                                  link na AI use-case finder.
+Waggle                      [LOV] Bez fotografija (nema pravog materijala).
+Waggle Code Lab             [LOV] Bez fotografija (nema pravog materijala).
+Kvark Gluo Mem              [LOV]
+Kvark Sparkle               [LOV] Rezultati prikazani kao grafikon; sve brojke su sa Lovable-a
+                                  (proveriti pre objave).
+
+--- Ponude (5) ---  egzakta.com nema ove stranice
+AI readiness assessment     [LOV] Nije: vecina FAQ (2 odgovora ostala kao tekst), stock fotografija.
+EU AI Act review            [LOV] Nije: FAQ odgovor koji vodi na nepostojeci checklist, link na izvestaj,
+                                  AI fotografija.
+EWS portfolio proof         [LOV] Uskladjeno sa EWS stranicom. Nije: link na izvestaj, AI fotografija.
+                                  FAQ sveden na jednu napomenu.
+IT Health Check             [LOV] Pravljeno 3. 12. (vidi napomenu u delu 1).
+KVARK pilot to production   [LOV] Pravljeno 3. 12. (vidi napomenu u delu 1).
+
+--- Insights (hub + 4 + 2 clanka) ---
+Insights hub                [EGZ] 13 engleskih clanaka i 6 AI Weekly sa egzakta.com; linkovi vode na
+                                  egzakta.com. Nije sa Lovable-a: filteri, izvestaji, vodici, lista
+                                  autora, newsletter.
+AI Weekly                   [MIX] Struktura sa Lovable-a, izdanja sa egzakta.com. Nije: newsletter,
+                                  "every Friday", lista propisa, "every figure carries its source",
+                                  Lovable fotografija i naslovnice.
+Guides                      [LOV] Lista bez linkova (vodici ne postoje). Nije: fotografija, newsletter,
+                                  linija o datumima revizije.
+Reports                     [LOV] Lista bez linkova (PDF-ovi su privatni na Lovable-u). Nije:
+                                  naslovnice (AI), filter tema, vreme citanja, fotografija, newsletter.
+Glossary                    [LOV] Nije: fotografija, newsletter.
+Clanak "How Ready Is Your IT for What You Expect from AI?"
+                            [EGZ] Tekst Marije Djurovic (sept. 2026), kao objavljen. Tema i povezani
+                                  linkovi sa Lovable-a.
+Clanak "If your AI pilot doesn't have a line in the budget..."
+                            [EGZ] Tekst Ivane Visnjic (sept. 2026), kao objavljen. Tema i povezani
+                                  linkovi sa Lovable-a.
+
+--- Kompanija ---
+About                       [LOV] Pravljeno 3. 12. (vidi napomenu u delu 1).
+Leadership                  [LOV] Titule kao na Lovable-u (Filipova odluka 10. 12.).
+Clients                     [LOV] Nije: "A partner replies within one business day". Slucajevi bez
+                                  linkova (osim AOFI).
+AOFI slucaj                 [MIX] Lovable tekst i cinjenice sa egzakta.com FI stranice. Gde se razlikuju,
+                                  vazi egzakta.com ("up to 100" razgovora, ne "100+").
+                                  Nije: "next case" Ministarstvo finansija.
+Careers                     [EGZ] Sa Lovable-a: struktura i "Where you could work". Nije: "70% returning
+                                  clients", forma sa upload-om, "partner replies within one business
+                                  day", dve Lovable AI fotografije tima. E-mail hr@egzakta.rs je samo
+                                  sa Lovable-a (potvrditi).
+Press                       [LOV] Nije: media kit ZIP, Lovable fotografija, newsletter.
+Events                      [EGZ] Sa Lovable-a: struktura i "who attends". Nije: newsletter.
+Trust                       [LOV] Pravljeno 3. 12. (vidi napomenu u delu 1).
+Certifications              [LOV] 12 sertifikata, PDF-ovi. Nije: ponuda "3 weeks, fixed fee".
+Contact                     [LOV] Forma otvara e-mail na office@egzakta.com (nema backend).
+
+Zbir: 29 stranica [EGZ], 28 [LOV], 3 [MIX] (pocetna, AI Weekly, AOFI) = 60.
+
+==========================================================================================
+4. STA JOS NIJE NAPRAVLJENO
+==========================================================================================
+- 185 Insights clanaka. Napravljena su samo 2 clanka sa pocetne; ostali vode na egzakta.com.
+- 5 proizvoda sa Products huba nema svoju stranicu: client onboarding, broker management,
+  damage control, B2B procurement portal, cXML punchout.
+- AI Lab "Innovations" (GEPA).
+- Stranice slucajeva, osim AOFI.
+- Srpska verzija sajta (sr/).
+- Backend za kontakt formu (sada otvara e-mail).
+- Pocetna sa vratima (index-vrata.html): ceka odluku da li ostaje test ili menja pocetnu.

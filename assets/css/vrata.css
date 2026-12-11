@@ -1,0 +1,192 @@
+/* index-vrata.html: depth test. The hero of index.html (centred here, with the neon outline E), then a lobby with four doors; a door
+   opens the layer's page through a short threshold (the rooms are the heroes of those pages now, room.css, 11 Dec 2026).
+   Loaded after style.css and uses its tokens, buttons, nav, console and logo strip. Only this page loads this file.
+   3D is plain CSS: a perspective on the doorway (lobby) and on each room's shell; JavaScript only moves the camera (vrata.js). */
+:root{--P:820px;--RD:1600px;--nav:73px;--ease-out:cubic-bezier(.16,1,.3,1);--ease-io:cubic-bezier(.65,0,.2,1);
+  /* Egzakta brand colours (brand book 2026 and the earlier sites), used per room: each room has a light colour --l1 and a deep one --l2 */
+  --eg-navy:#132544;--eg-blue:#3A5DAE;--eg-turq:#31C4BF;--eg-gold:#C6B683;--eg-indigo:#4339AC;--eg-teal:#1D7272}
+/* the header logo is the full mark with the name, as on every page (Filip, 11 Dec 2026: the E alone repeated the mark in the hero) */
+::selection{background:rgba(49,196,191,.3);color:#fff}
+
+/* ---------- page frame: the hero, then the stage: exactly one screen under the nav, at the end of the page, so scrolling down
+   always comes to rest with the whole lobby in view (no scroll snapping: it pulls short wheel scrolls back to the hero).
+   The rooms, the threshold, the deeper room and the floor plan are fixed to the screen under the nav, so they never depend on
+   where the page is scrolled. The page is never locked with overflow:hidden on <html>: phone browsers (iOS Safari above all)
+   jump back to the top when that happens, which left the room below the screen. vrata.js holds the page still instead. ---------- */
+.depth .stage{position:relative;height:calc(100svh - var(--nav) - env(safe-area-inset-top,0px))}
+.tunnel{position:fixed;top:calc(var(--nav) + env(safe-area-inset-top,0px));left:0;right:0;bottom:0}
+.depth .lobby{position:absolute;inset:0;display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;overflow:hidden}
+.snap,.snap *{transition:none!important}
+
+/* ---------- lobby: one line above the doors (the hero above already carries the logo and the headline) ---------- */
+.lobby-head{position:relative;z-index:2;padding:clamp(18px,3.6svh,40px) max(5vw,16px) 0;text-align:center;transition:opacity .35s ease-out}
+.lobby-line{margin:0 auto;max-width:54ch;font-size:clamp(17px,1.5vw,22px);font-weight:500;letter-spacing:-.01em;line-height:1.35;text-wrap:balance}
+.lobby-line:focus{outline:none}
+
+/* ---------- lobby: the wall with four doors ---------- */
+.doorway{position:relative;container-type:size;perspective:var(--P);perspective-origin:50% 42%;min-height:0}
+/* soft light on the wall behind the doors */
+.doorway::before{content:"";position:absolute;inset:0;background:radial-gradient(30% 50% at 30% 72%,rgba(58,93,174,.2),transparent 70%),radial-gradient(30% 50% at 70% 72%,rgba(49,196,191,.13),transparent 70%);pointer-events:none}
+/* --pt: air under the heading, --pb: the floor left visible in front of the doors */
+.world{--pt:clamp(28px,7cqh,56px);--pb:min(16cqh,140px);position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:var(--pt) 0 var(--pb);transform-style:preserve-3d;transition:transform .95s var(--ease-io);will-change:transform}
+.doors{--gap:clamp(16px,3.4cqw,60px);--dh:min(calc(100cqh - var(--pt) - var(--pb) - 12px),430px,calc((100cqw - 3 * var(--gap) - 10cqw) / 4 * 1.9));--dw:calc(var(--dh) / 1.9);
+  position:relative;display:flex;align-items:flex-end;gap:var(--gap);transform-style:preserve-3d}
+/* where the wall meets the floor */
+.doors::after{content:"";position:absolute;left:-60cqw;right:-60cqw;bottom:0;height:1px;background:linear-gradient(90deg,transparent,rgba(198,182,131,.3) 25%,rgba(58,93,174,.4) 45%,rgba(49,196,191,.35) 65%,transparent);pointer-events:none}
+
+.door{--D:clamp(16px,calc(var(--dw) * .15),34px);--L:calc(var(--D) + var(--dw) + 14px);--a:0deg;position:relative;display:block;flex:none;width:var(--dw);height:var(--dh);color:var(--ink);text-decoration:none;transform-style:preserve-3d;border-radius:6px;outline-offset:10px}
+.portal{position:absolute;inset:0;transform-style:preserve-3d}
+/* the frame on the wall */
+.portal::before{content:"";position:absolute;inset:-8px -8px 0;border:1px solid var(--line2);border-bottom:0;border-radius:8px 8px 0 0;transition:border-color .35s}
+/* the reveal and the short corridor behind it: four inner faces turned into the wall, dark at the front and lit by the room at the far end */
+.jamb{position:absolute;display:block}
+.jl{left:0;top:0;width:var(--L);height:100%;transform-origin:left center;transform:rotateY(90deg);background:linear-gradient(90deg,#0c2649 0,#071a36 var(--D),color-mix(in srgb,var(--l2) 50%,#002f6c) 100%)}
+.jr{right:0;top:0;width:var(--L);height:100%;transform-origin:right center;transform:rotateY(-90deg);background:linear-gradient(270deg,#0c2649 0,#071a36 var(--D),color-mix(in srgb,var(--l2) 50%,#002f6c) 100%)}
+.jt{left:0;top:0;width:100%;height:var(--L);transform-origin:center top;transform:rotateX(-90deg);background:linear-gradient(180deg,#081c38 0,#04122a var(--D),color-mix(in srgb,var(--l2) 40%,#002f6c) 100%)}
+.jb{left:0;bottom:0;width:100%;height:var(--L);transform-origin:center bottom;transform:rotateX(90deg);background:linear-gradient(0deg,#0f2e55 0,#081d3a var(--D),color-mix(in srgb,var(--l1) 45%,#002f6c) 100%)}
+/* the room's light at the end of the corridor: a sliver when the door is ajar, all of it once it opens */
+/* the light is half on while the door is closed (seen through the glass), full when it is hovered or opening */
+.glow{position:absolute;inset:0;display:block;opacity:.5;transition:opacity .5s ease-out;transform:translateZ(calc(var(--L) * -1));background:radial-gradient(95% 75% at 50% 60%,color-mix(in srgb,var(--l1) 78%,var(--l2)) 0%,var(--l2) 48%,color-mix(in srgb,var(--l2) 35%,#002f6c) 100%)}
+/* the leaf: hinged on the left, set back in the opening; --a is its angle (0 closed, ajar on hover, open on click) */
+.leaf{position:absolute;inset:2px 2px 3px;display:flex;flex-direction:column;padding:clamp(10px,9cqi,20px);border-radius:3px;
+  /* glass: frosted and see-through, so the corridor and the room's light show through it; darker at the top so the name stays readable */
+  background:linear-gradient(155deg,rgba(255,255,255,.13) 0%,transparent 24%),linear-gradient(180deg,rgba(4,18,40,.8) 0%,rgba(8,30,62,.5) 24%,rgba(255,255,255,.05) 55%,rgba(10,36,72,.3) 80%,rgba(4,18,40,.6) 100%);
+  border:1px solid rgba(214,236,255,.3);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),inset 1px 0 0 rgba(255,255,255,.14),inset 0 0 0 5px rgba(255,255,255,.03),inset 0 -50px 70px rgba(19,37,68,.35);
+  -webkit-backdrop-filter:blur(9px) saturate(120%);backdrop-filter:blur(9px) saturate(120%);
+  transform-origin:left center;transform:translateZ(calc(var(--D) * -1)) rotateY(var(--a));backface-visibility:hidden;transition:transform .68s var(--ease-out);container-type:inline-size}
+
+.emblem{flex:1;min-height:0;display:grid;place-items:center;padding:8% 4%;color:var(--l1);opacity:.62;transition:opacity .35s}
+.emblem svg{width:auto;height:100%;max-width:100%;overflow:visible}
+.leaf-name{font-size:clamp(14px,11.5cqi,23px);font-weight:600;letter-spacing:-.015em;line-height:1.1}
+.leaf-sub{margin-top:5px;min-height:2.6em;font-size:clamp(12px,7.6cqi,14px);line-height:1.3;color:var(--mute)}
+/* a sheen that crosses the glass when the door is hovered or focused */
+.leaf::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(112deg,transparent 30%,rgba(255,255,255,.2) 40%,rgba(255,255,255,.06) 47%,transparent 55%) 100% 0/260% 100% no-repeat;transition:background-position 1s var(--ease-out)}
+/* light that gets under the closed door */
+.leaf::after{content:"";position:absolute;left:4%;right:4%;bottom:-4px;height:2px;border-radius:2px;background:linear-gradient(90deg,transparent,var(--l1),transparent);opacity:.55;filter:blur(1px);transition:opacity .4s}
+.handle{position:absolute;right:9%;top:50%;width:3px;height:clamp(18px,14cqi,30px);border-radius:2px;background:rgba(160,190,230,.35);box-shadow:0 0 0 1px rgba(19,37,68,.4)}
+/* light on the floor in front of each door */
+.spill{position:absolute;left:-35%;right:-35%;top:100%;height:calc(var(--dh) * .75);display:block;transform-origin:center top;transform:rotateX(90deg) translateZ(1px);
+  background:radial-gradient(48% 62% at 50% 0%,color-mix(in srgb,var(--l1) 42%,transparent),transparent 72%);opacity:.32;transition:opacity .45s;pointer-events:none}
+/* the floor: a grid that runs from the wall toward you */
+.floor{position:absolute;left:50%;top:100%;width:420cqw;margin-left:-210cqw;height:calc(var(--P) * .72);transform-origin:center top;transform:rotateX(90deg);pointer-events:none;transition:opacity .45s .14s;
+  background:linear-gradient(90deg,rgba(49,196,191,.13) 1px,transparent 1px) 50% 0/72px 72px,linear-gradient(0deg,rgba(49,196,191,.09) 1px,transparent 1px) 50% 0/72px 72px,radial-gradient(40% 55% at 50% 0%,rgba(58,93,174,.24),transparent 72%);
+  -webkit-mask-image:linear-gradient(#000 0%,rgba(0,0,0,.55) 45%,transparent 90%);mask-image:linear-gradient(#000 0%,rgba(0,0,0,.55) 45%,transparent 90%)}
+
+
+@media(hover:hover){
+  .door:hover{--a:17deg}
+  .door:hover .portal::before{border-color:rgba(49,196,191,.55)}
+  .door:hover .emblem{opacity:.95}
+  .door:hover .spill{opacity:.8}
+  .door:hover .glow{opacity:1}
+  .door:hover .leaf::after{opacity:1}
+  .door:hover .leaf::before{background-position:0 0}
+}
+/* .lit: the door that scrolling has reached (vrata.js); it looks exactly like a hovered door */
+.door.lit{--a:17deg}
+.door.lit .portal::before{border-color:rgba(49,196,191,.55)}
+.door.lit .emblem{opacity:.95}
+.door.lit .spill{opacity:.8}
+.door.lit .glow{opacity:1}
+.door.lit .leaf::after{opacity:1}
+.door.lit .leaf::before{background-position:0 0}
+.door:focus-visible{--a:17deg;outline:2px solid var(--cyan)}
+.door:focus-visible .emblem{opacity:.95}
+.door:focus-visible .leaf::before{background-position:0 0}
+.door:focus-visible .spill{opacity:.8}
+.door:focus-visible .glow{opacity:1}
+.door.open .glow{opacity:.72}
+.door.open{--a:88deg}
+.door.open .spill{opacity:.7}
+
+/* ---------- lobby: footer rows (flat, in front of the floor) ---------- */
+.lobby-foot{position:relative;z-index:2;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 32px;width:min(1240px,100% - 2 * max(5vw,16px));margin:0 auto;padding:12px 0;transition:opacity .35s ease-out}
+.facts-row{display:flex;flex-wrap:wrap;gap:6px 28px;margin:0;padding:0;list-style:none;color:var(--mute);font-size:15px}
+.facts-row b{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums;margin-right:2px}
+.more-row{display:flex;gap:4px}
+.more-row a{color:var(--mute);text-decoration:none;font-weight:500;font-size:15px;padding:8px 12px;border-radius:8px;transition:color .2s,background-color .2s}
+.more-row a:hover{color:var(--ink);background:rgba(255,255,255,.05)}
+.lobby-clients{position:relative;z-index:2;display:flex;align-items:center;gap:16px;padding:4px max(5vw,16px) 14px;background:linear-gradient(180deg,transparent,var(--bg) 40%);transition:opacity .35s ease-out}
+.lobby-clients .logos{flex:1}
+.lobby-clients .logos li{--lw:112px;--lh:38px}
+.lobby-clients .logos li.lg{--lw:146px;--lh:50px}
+.lobby-clients .logos li.tall{--lw:58px;--lh:52px}
+.lobby-clients .pause{position:static;margin:0;flex:none}
+
+/* while the camera flies through a door, the flat text steps aside and the floor fades */
+.flying .lobby-head,.flying .lobby-foot,.flying .lobby-clients{opacity:0;transition-duration:.25s}
+.flying .floor{opacity:0}
+.flying .lobby{pointer-events:none}
+.flying .door{--a:0deg}
+.flying .door.open{--a:88deg}
+
+/* ---------- the hallway between lobby and room (vrata.js sets --tx/--ty = vanishing point, --tw/--th = the open door's size on screen) ---------- */
+.tunnel{z-index:26;pointer-events:none;opacity:0;transition:opacity .34s ease-out;
+  background:radial-gradient(48% 58% at var(--tx,50%) var(--ty,45%),color-mix(in srgb,var(--l2,#3a5dae) 22%,#031329),#132544 78%)}
+.tunnel.on{opacity:1;transition-duration:.18s}
+/* the way back (vrata.js leave()): the threshold covers the page from the first paint until the flight is set up */
+.door-back .tunnel{opacity:1;transition:none}
+.tunnel.quick{transition-duration:.15s}
+.t-space{position:absolute;inset:0;transform-style:preserve-3d}
+.t-space > i{position:absolute;display:block;left:calc(var(--tx) - var(--tw) / 2);top:calc(var(--ty) - var(--th) / 2);width:var(--tw);height:var(--th);will-change:transform,opacity}
+/* each frame: a door casing with a thin inner line, open at the floor */
+.rib{border:1.5px solid color-mix(in srgb,var(--l1,#31c4bf) 45%,#d6ecff);border-bottom:0;border-radius:12px 12px 0 0;
+  box-shadow:inset 0 0 0 11px rgba(214,236,255,.035),inset 0 0 0 12px color-mix(in srgb,var(--l1,#31c4bf) 28%,transparent)}
+/* the room's light at the end of the hallway */
+.t-end{background:radial-gradient(60% 55% at 50% 58%,color-mix(in srgb,var(--l1,#31c4bf) 55%,var(--l2,#3a5dae)),color-mix(in srgb,var(--l2,#3a5dae) 45%,transparent) 55%,transparent 80%);opacity:.35}
+/* the floor: lines across the hallway that slide toward you as the camera moves (background-position from vrata.js) */
+.t-floor{top:calc(var(--ty) + var(--th) / 2)!important;height:calc(var(--th) * 3)!important;transform-origin:center top;transform:rotateX(-90deg);
+  background:linear-gradient(0deg,color-mix(in srgb,var(--l1,#31c4bf) 30%,transparent) 1px,transparent 1px) 0 0/100% 120px,
+    linear-gradient(90deg,color-mix(in srgb,var(--l1,#31c4bf) 40%,transparent) 1.5px,transparent 1.5px,transparent calc(100% - 1.5px),color-mix(in srgb,var(--l1,#31c4bf) 40%,transparent) calc(100% - 1.5px));
+  -webkit-mask-image:linear-gradient(180deg,#000 10%,transparent 85%);mask-image:linear-gradient(180deg,#000 10%,transparent 85%)}
+
+
+/* ---------- without JavaScript: the lobby is a plain section and the doors are plain links ---------- */
+html:not(.depth) .lobby{min-height:calc(100svh - 72px);display:grid;grid-template-rows:auto minmax(380px,1fr) auto auto}
+html:not(.depth) .tunnel{display:none}
+
+/* ---------- smaller screens ---------- */
+@media(max-width:600px){
+  .lobby-line{font-size:15px}
+  /* phones: two doors over two */
+  .world{--pb:7cqh}
+  .doors{--gap:clamp(14px,4cqw,22px);--dh:min(calc((100cqh - 7cqh - 1.5 * var(--gap) - 64px) / 2),calc((100cqw - var(--gap) - 24px) / 2 * 1.75));--dw:calc(var(--dh) / 1.75);
+    flex-wrap:wrap;justify-content:center;row-gap:calc(var(--gap) * 1.5);width:calc(2 * var(--dw) + var(--gap))}
+  .door:nth-child(-n+2) .spill{display:none}
+  .emblem{padding-bottom:18px}
+  .leaf{padding:10px 8px}
+  .leaf-name{font-size:13px}
+  .lobby-foot{flex-direction:column;align-items:flex-start;gap:4px;padding:10px 0 calc(10px + env(safe-area-inset-bottom,0px))}
+  .facts-row{gap:2px 18px;font-size:14px}
+  .more-row{margin-left:-12px}
+  .more-row a{font-size:14px;padding:6px 12px}
+  .lobby-clients{display:none}
+}
+
+/* ---------- the hero, centred (Filip, 11 Dec 2026): the text in the middle of the screen, the neon outline E behind it ---------- */
+.hero-c .hero-text{margin:0 auto;max-width:860px;text-align:center}
+.hero-c .lead{margin-inline:auto}
+.hero-c .acts{justify-content:center}
+.hero-c .prompt{margin-inline:auto}
+.hero-c .tag{text-align:left}
+/* with the mark above the words, the hero's content fills the first screen under the menu: less padding, no room kept for an E
+   above the text on a phone (that padding is index.html's) */
+.hero-c{min-height:min(calc(100svh - var(--nav)),940px);padding-block:clamp(20px,3.5svh,48px)}
+@media(max-width:899px){.hero-c .wrap{padding-top:0}}
+
+/* the E above the headline (Filip, 11 Dec 2026; behind the words it ran into them): the neon outline mark from the doors
+   (door-logos.css), small (about 150 px) and full strength, with no glow or rays around it (Filip tried both), as the first thing in the hero. It moves the way the old E did:
+   it turns slowly in depth (.hm-tilt svg, hm-sway) and leans toward the pointer (main.js sets --rx/--ry on .hero-mark), and a line
+   of light runs round its edges like a progress bar: it draws itself all the way round, holds, then runs off and starts again.
+   The Pause button stops it (.hero.paused); under reduced motion it stands still, without the line. */
+.hero-mark{display:block;width:min(150px,10.6vw,15svh);margin:0 auto clamp(16px,2.6svh,32px);perspective:800px;pointer-events:none}
+.hm-tilt{display:block;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .6s var(--ease-out);transform-style:preserve-3d}
+.hm-tilt svg{display:block;width:100%;height:auto;overflow:visible;animation:hm-sway 11s ease-in-out infinite;
+  filter:drop-shadow(0 0 1px rgb(160 230 255 / .7))}
+@keyframes hm-sway{0%,100%{transform:rotateY(-24deg) rotateX(7deg)}50%{transform:rotateY(24deg) rotateX(-3deg)}}
+.hm-base{stroke:rgb(125 216 255 / .8);stroke-width:1.2;vector-effect:non-scaling-stroke;stroke-linejoin:miter}
+.hm-run{stroke:#e6f9ff;stroke-width:.65;stroke-linejoin:miter;stroke-linecap:butt;stroke-dasharray:1 1;stroke-dashoffset:1;animation:hm-progress 5.2s cubic-bezier(.5,0,.3,1) infinite}
+@keyframes hm-progress{0%{stroke-dashoffset:1}48%{stroke-dashoffset:0}60%{stroke-dashoffset:0}100%{stroke-dashoffset:-1}}
+.hero.paused :is(.hm-run,.hm-tilt svg){animation-play-state:paused}
+@media(max-width:899px){.hero-mark{width:min(96px,25vw)}.hm-run{stroke-width:1.1}}
+@media(prefers-reduced-motion:reduce){.hm-run{display:none}.hm-tilt svg{animation:none}}

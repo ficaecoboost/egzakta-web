@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Prototype: LM TEK workstation build | Egzakta</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="../assets/img/lmtek/interior.webp">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/server.css">
+<link rel="stylesheet" href="../assets/css/server-lmtek.css">
+</head>
+<body>
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="../index.html" aria-label="Egzakta home"><img src="../assets/img/logo.svg" alt="" height="24"></a>
+    <span class="proto-tag">Prototype · LM TEK build</span>
+    <div class="nav-acts"><a class="btn btn-p btn-s" href="../index.html#contact">Book a conversation</a></div>
+  </div>
+</nav>
+
+<main>
+<section class="band srv-intro">
+  <div class="wrap">
+    <span class="tag"><span class="dot"></span>04 · AI Infrastructure</span>
+    <h1>Built in Slovenia.<br>Cooled by liquid.</h1>
+    <p class="lead">LM TEK liquid-cooled AI servers, built in Slovenia, for a standard server room. Scroll to build one.</p>
+    <p class="hint">Scroll <span aria-hidden="true">↓</span></p>
+  </div>
+</section>
+
+<section class="build" id="build" aria-label="Workstation assembly">
+  <div class="stage">
+    <div class="wrap stage-in">
+      <div class="steps">
+        <ol id="steps">
+          <li><b>01</b><span>Motherboard</span></li>
+          <li><b>02</b><span>GPUs</span></li>
+          <li><b>03</b><span>Cooling</span></li>
+          <li><b>04</b><span>Liquid loop</span></li>
+          <li><b>05</b><span>Chassis</span></li>
+          <li><b>06</b><span>Side panel</span></li>
+          <li><b>07</b><span>Power on</span></li>
+        </ol>
+        <p class="cap" id="cap" aria-live="polite"></p>
+        <div class="bar"><i id="bar"></i></div>
+        <button class="pause" id="srvPause" type="button" hidden>Pause</button>
+      </div>
+
+      <!-- Every piece is the same photograph, cut to one component (clip-path, % of the photo) -->
+      <div class="rigp" id="rigp" role="img" aria-label="Photograph of an LM TEK liquid-cooled workstation assembling: motherboard, eight GPUs, cooling, liquid loop, chassis and side panel, then powering on">
+        <div class="inner" id="inner">
+          <div class="full" id="full"><img src="../assets/img/lmtek/interior.webp" alt=""></div>
+
+          <div class="pc" data-t=".0,.1" data-from="-70,4,-3,1.04"><div class="clip" style="clip-path:polygon(8.4% 25.4%,51.6% 25.4%,51.6% 50.2%,8.4% 50.2%)"><img src="../assets/img/lmtek/interior.webp" alt=""></div>
+            <div class="shade" id="shadeCpu" style="left:22%;top:28.5%;width:14.5%;height:16.5%"></div>
+            <div class="shade" id="shadeTube" style="left:29%;top:33%;width:23%;height:11%"></div>
+          </div>
+
+          <div class="pc" data-t=".120,.19" data-from="-80,0,0,1"><div class="clip" style="clip-path:polygon(5.4% 50.3%,34.8% 50.3%,34.8% 53.1%,5.4% 53.1%)"><img src="../assets/img/lmtek/interior.webp" alt=""></div></div>
+          <div class="pc" data-t=".136,.206" data-from="-80,0,0,1"><div class="clip" style="clip-path:polygon(5.4% 53.1%,34.8% 53.1%,34.8% 56.1%,5.4% 56.1%)"><img src="../assets/img/lmtek/interior.webp" alt=""></div></div>
+          <div class="pc" data-t=".152,.222" data-from="-80,0,0,1"><div class="clip" style="clip-path:polygon(5.4% 56.1%,34.8% 56.1%,34.8% 59.1%,5.4% 59.1%)"><img src="../assets/img/lmtek/interior.webp" alt=""></div></div>
+          <div class="pc" data-t=".168,.238" data-from="-80,0,0,1"><div class="clip" style="clip-path:polygon(5.4% 59.1%,34.8% 59.1%,34.8% 62.1%,5.4% 62.1%)"><img src="../assets/img/lmtek/interior.webp" alt=""></div></div>
+          <div class="pc" data-t=".184,.254" data-from="-80,0,0,1"><div class="clip" style="clip-path:polygon(5.4% 62.1%,34.8% 62.1%,34.8% 65.1%,5.4% 65.1%)"><img src="../assets/img/lmtek/interior.webp" alt=""></div></div>
+          <div class="pc" data-t=".200,.270" data-from="-80,0,0,1"><div class="clip" style="clip-path:polygon(5.4% 65.1%,34.8% 65.1%,34.8% 68.1%,5.4% 68.1%)"><img src="../assets/img/lmtek/interior.webp" alt=""></div></div>
+          <div class="pc" data-t=".216,.286" data-from="-80,0,0,1"><div class="clip" style="clip-path:polygon(5.4% 68.1%,34.8% 68.1%,34.8% 70.7%,5.4% 70.7%)"><img src="../assets/img/lmtek/interior.webp" alt=""></div></div>
+          <div class="pc" data-t=".232,.302" data-from="-80,0,0,1"><div class="clip" style="clip-path:polygon(5.4% 70.7%,34.8% 70.7%,34.8% 73.4%,5.4% 73.4%)"><img src="../assets/img/lmtek/interior.webp" alt=""></div></div>
+
+          <div class="pc" data-t=".28,.36" data-from="0,-60,0,1.06" data-k="cpu"><div class="clip" style="clip-path:polygon(22.4% 28.8%,36.2% 28.8%,36.2% 44.6%,22.4% 44.6%)"><img src="../assets/img/lmtek/interior.webp" alt=""></div></div>
+          <div class="pc" data-t=".29,.38" data-from="0,-45,0,1"><div class="clip" style="clip-path:polygon(11.6% 9.6%,85% 9.6%,85% 23.4%,11.6% 23.4%)"><img src="../assets/img/lmtek/interior.webp" alt=""></div></div>
+          <div class="pc" data-t=".31,.40" data-from="55,0,0,1"><div class="clip" style="clip-path:polygon(83.6% 25.6%,92.6% 25.6%,92.6% 95%,83.6% 95%)"><img src="../assets/img/lmtek/interior.webp" alt=""></div></div>
+          <div class="pc" data-t=".33,.41" data-from="0,50,0,1"><div class="clip" style="clip-path:polygon(4% 78.2%,28.4% 78.2%,28.4% 93.4%,4% 93.4%)"><img src="../assets/img/lmtek/interior.webp" alt=""></div></div>
+
+          <div class="pc wipe" data-t=".42,.50" data-k="tube"><div class="clip" style="clip-path:polygon(29% 33%,70% 33%,70% 25.8%,78.6% 25.8%,78.6% 48.4%,70% 48.4%,70% 44.6%,29% 44.6%)"><img src="../assets/img/lmtek/interior.webp" alt=""></div></div>
+          <div class="pc wipe" data-t=".46,.56"><div class="clip" style="clip-path:polygon(40.2% 48.8%,80.2% 48.8%,80.2% 74.4%,40.2% 74.4%)"><img src="../assets/img/lmtek/interior.webp" alt=""></div></div>
+          <div class="pc" data-t=".50,.57" data-from="0,0,0,.7"><div class="clip" style="clip-path:polygon(61.8% 72.2%,80.4% 72.2%,80.4% 83%,61.8% 83%)"><img src="../assets/img/lmtek/interior.webp" alt=""></div></div>
+        </div>
+
+        <div class="glass" id="glass"></div>
+        <div class="ext" id="ext"><img src="../assets/img/lmtek/ref.webp" alt="" loading="lazy"><i class="led"></i><i class="pool"></i><i class="sheen"></i></div>
+        <div class="vig"></div>
+        <div class="scan" id="scan"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band srv-outro">
+  <div class="wrap">
+    <h2>AI that runs in your server room.</h2>
+    <ul class="srv-facts">
+      <li>4U8GPU10KW with a closed in-chassis liquid loop</li>
+      <li>No external coolant distribution unit</li>
+      <li>Workstations and cooling components</li>
+    </ul>
+    <a class="btn btn-g" href="../index.html#layers">Back to the home page <span class="arrow">→</span></a>
+  </div>
+</section>
+</main>
+
+<script src="../assets/js/server-lmtek.js" defer></script>
+</body>
+</html>

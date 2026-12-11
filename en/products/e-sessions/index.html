@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>e-Sessions: the full session lifecycle in one digital workflow | Egzakta</title>
+<meta name="description" content="e-Sessions (eSednica) runs the full session lifecycle through a single digital workflow: agenda and materials, attendance confirmation, votes and decisions recorded in real time, and minutes generated from the session record.">
+<link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../assets/css/style.css">
+<link rel="stylesheet" href="../../../assets/css/pages.css">
+</head>
+<!-- Shared parts (menu, footer, console) are copied into every page; change them in all pages together.
+     Product template: docs/product-pages.md. Copy: egzakta.com/en/esednica (wins). egzakta.com has no headline; the h1 is Lovable's.
+     Lovable adds the tablet app, speakers list console, quorum, remote participation, multilingual interface and "built on eDocumentus";
+     not on egzakta.com, left out (option C). The AP Vojvodina case is quoted as written on /en/customers.
+     From Lovable: who it is for and not for, the demo offer text, related links. The screen is live HTML with illustrative items, not results.
+     Visual pass 10 Dec 2026 (light bands removed later that day; photos now dissolve into the background): the screen stands on a photo (p-stage, scene/laptop-code); "How e-Sessions works" and "Related" are light bands. -->
+<body class="pg pg-product" data-home="../../../index.html">
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="../../../index.html" aria-label="Egzakta home">
+      <svg viewBox="0 0 425.24 83.51" fill="currentColor" aria-hidden="true"><polygon points="83.51 0 45.93 0 45.93 16.7 83.51 16.7 83.51 33.41 16.7 33.41 16.7 16.7 37.58 16.7 37.58 0 0 0 0 83.51 75.16 83.51 75.16 66.81 16.7 66.81 16.7 50.11 83.51 50.11 83.51 83.51 100.21 83.51 100.21 0 83.51 0"/><path d="M138.46,44.94v6.37h25.5v6.37h-31.880v-31.87h31.88v6.37h-25.5v6.37h25.5v6.38h-25.5Z"/><path d="M209.42,57.69h-25.5c-4.25,0-6.380-2.12-6.38-6.37v-19.13c0-4.25,2.12-6.37,6.38-6.37h25.5v6.37h-25.5v19.13h19.12v-6.37h-6.37v-6.38h12.75v19.13Z"/><path d="M254.06,57.69h-31.88l19.13-25.5h-19.13v-6.37h31.88l-19.13,25.5h19.13v6.37Z"/><path d="M275.29,54.51l-1.2,3.19h-7.27l12.75-31.87h6.37l12.75,31.87h-7.47l-1.2-3.19h-14.74ZM287.64,48.13l-4.88-12.75-4.98,12.75h9.86Z"/><path d="M311.46,57.69v-31.87h6.37v12.75l16.24-12.75h9.26l-19.13,16.34,19.13,15.54h-9.36l-16.14-12.75v12.75h-6.37Z"/><path d="M353.79,25.82h31.88v6.37h-12.75v25.5h-6.37v-25.5h-12.75v-6.37Z"/><path d="M401.83,54.51l-1.2,3.19h-7.27l12.75-31.87h6.37l12.75,31.87h-7.47l-1.2-3.19h-14.74ZM414.18,48.13l-4.88-12.75-4.98,12.75h9.86Z"/></svg>
+    </a>
+    <div class="links"><a href="../../../index.html#consulting">What we do</a><a href="../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/industries">Industries</a><a href="/en/insights">Insights</a><a href="/en/about">About</a></div>
+    <div class="nav-acts">
+      <button class="ask" data-open type="button" aria-label="Ask Egzakta"><span class="dot"></span><span class="t">Ask Egzakta</span><span class="kbd">Ctrl K</span></button>
+      <a class="btn btn-p btn-s" href="../../../en/contact/index.html">Book a conversation</a>
+    </div>
+    <button class="burger" id="burger" type="button" aria-label="Open menu">≡</button>
+  </div>
+</nav>
+
+<main id="top">
+<section class="band p-top" aria-labelledby="h1">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../../../index.html">Home</a>/<a href="/en/products">Products</a>/<span aria-current="page">e-Sessions</span></nav>
+    <div class="p-hero">
+      <div>
+        <h1 id="h1"><span class="p-name">e-Sessions</span>Run every session without paper, from agenda to recorded vote.</h1>
+        <p class="lead">e-Sessions (eSednica) runs the full session lifecycle through a single digital workflow. Agenda items are submitted, consolidated and distributed to all members with supporting materials, votes and decisions are recorded in real time, and the minutes are generated automatically from the session record.</p>
+        <div class="acts"><a class="btn btn-p" href="../../../en/contact/index.html">Schedule an e-Sessions demo <span class="arrow">→</span></a><a class="btn btn-g" href="#h-how">How it works</a></div>
+      </div>
+      <div class="p-stage" data-par><img class="pb-img" src="../../../assets/img/photos/scene/laptop-code.webp" alt="">
+      <div class="app" role="img" aria-label="e-Sessions session view: agenda items with their supporting materials, the decision and the status, and the record of the item being voted on">
+        <div aria-hidden="true">
+          <div class="app-bar"><b>e-Sessions</b><span>Session · Agenda</span><span class="live"><span class="dot"></span>In session</span></div>
+          <div class="al-head"><span>ITEM</span><span>AGENDA ITEM</span><span>DECISION</span><span>STATUS</span></div>
+          <div class="al-row"><b>01</b><span>Minutes of the previous session<i>Materials distributed</i></span><span>Adopted</span><span class="stage">Recorded</span></div>
+          <div class="al-row"><b>02</b><span>Annual work report<i>Discussion closed</i></span><span>Adopted</span><span class="stage">Recorded</span></div>
+          <div class="al-row on"><b>03</b><span>Draft budget decision<i>3 supporting documents</i></span><span>Vote open</span><span class="stage s1">Voting</span></div>
+          <div class="al-row"><b>04</b><span>Appointments<i>Materials distributed</i></span><span>Pending</span><span class="stage">Next</span></div>
+          <div class="al-detail">
+            <b>Item 03 · Draft budget decision</b>
+            <ol class="al-steps s5"><li>Agenda</li><li>Attendance</li><li>Discussion</li><li class="now">Vote</li><li>Minutes</li></ol>
+            <ul class="al-log"><li><time>09:30</time>Attendance confirmations recorded</li><li><time>10:12</time>Discussion closed, recorded in the session record</li><li><time>10:14</time>Vote opened</li></ul>
+          </div>
+        </div>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-routine">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-routine">Delays, errors and lost information are routine.</h2>
+      <p class="lead">Preparing a formal session means collecting materials from multiple sources, distributing them to members, tracking confirmations and coordinating logistics, before the meeting has started. During the session, votes and decisions are recorded by hand. Afterwards, the minutes are drafted, reviewed, corrected and signed. For governing bodies and committees whose records carry legal weight, that is not a process risk: it is an institutional liability.</p></div>
+    <div class="signals stagger">
+      <div><b>Materials</b><small>collected from many sources</small></div>
+      <div><b>Confirmations</b><small>tracked by hand</small></div>
+      <div><b>Votes and decisions</b><small>recorded by hand</small></div>
+      <div><b>Minutes</b><small>drafted and corrected by hand</small></div>
+    </div>
+    <svg class="merge" viewBox="0 0 1000 64" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5" vector-effect="non-scaling-stroke"><path d="M122 0 C122 40, 500 24, 500 64"/><path d="M374 0 C374 40, 500 24, 500 64"/><path d="M626 0 C626 40, 500 24, 500 64"/><path d="M878 0 C878 40, 500 24, 500 64"/></g></svg>
+    <div class="watch"><b>e-Sessions</b><span>runs the full session lifecycle through a single digital workflow.</span></div>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-how">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-how">How e-Sessions works</h2></div>
+    <ol class="pipeline p3 stagger">
+      <li><small>01</small><h3>Session preparation</h3><p>Agenda items are digitally submitted, consolidated and distributed to all members with supporting materials. Attendance confirmation is tracked automatically.</p></li>
+      <li><small>02</small><h3>Running the session</h3><p>Votes, decisions and the flow of discussion are recorded in real time within the system, with no manual note-taking required.</p></li>
+      <li><small>03</small><h3>Minutes and archive</h3><p>Minutes are generated automatically from the session record, then reviewed, approved and digitally signed. The complete session documentation is archived and easily searchable.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-get">
+  <div class="wrap connect">
+    <div><h2 id="h-get">What you get</h2>
+      <p>Every document, record and minutes file is archived and searchable.</p></div>
+    <ul class="tick-list">
+      <li>Digital agenda submission, consolidation and distribution with supporting materials</li>
+      <li>Automatic attendance confirmation tracking</li>
+      <li>Real-time recording of votes, decisions and discussion during the session</li>
+      <li>Automatic minutes generation from the session record</li>
+      <li>Digital review, approval and signature of minutes</li>
+      <li>Complete session archive, centralised and searchable</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-fit">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-fit">Who e-Sessions is for</h2></div>
+    <div class="fit p-fit">
+      <div class="yes"><h3>Built for</h3><ul>
+        <li>governing bodies, boards and committees that require structured, legally compliant records of every session</li>
+        <li>parliaments, governments, assemblies, public agencies and regulatory commissions</li>
+        <li>supervisory and management boards, university councils, chambers and associations that cannot afford gaps in the decision trail</li></ul></div>
+      <div class="no"><h3>Not the right fit when</h3><ul>
+        <li>your body meets a few times a year with a handful of members: a shared folder and a paper ballot may be enough</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" id="case" aria-labelledby="h-case">
+  <div class="wrap">
+    <div class="offer">
+      <div><span class="case-client">Government and Assembly of AP Vojvodina · Public sector</span><h2 id="h-case">Paperless sessions for a 120-member assembly.</h2>
+        <p>e-Sessions runs agendas, documents, speakers and electronic voting for the Provincial Government and an Assembly of 120 directly elected deputies, with role-based access and secure archiving.</p></div>
+      <a class="btn btn-p" href="/en/customers">See the client cases <span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<div class="band pstrip" aria-hidden="true">
+  <div class="wrap pb-frame" data-par><img class="pb-img" src="../../../assets/img/photos/office/desk-man-smiling.webp" alt="" loading="lazy"></div>
+</div>
+
+<section class="band sec" aria-labelledby="h-rel">
+  <div class="wrap connect">
+    <div><h2 id="h-rel">Related products and industries</h2>
+      <p>e-Sessions is part of Solutions.</p></div>
+    <div class="layer-links">
+      <a href="../../../en/what-we-do/solutions/index.html"><small>LAYER 2</small>Solutions<span class="arrow">→</span></a>
+      <a href="/en/products/edocumentus"><small>PLATFORM</small>eDocumentus<span class="arrow">→</span></a>
+      <a href="/en/products/tubeiq-bpm"><small>PLATFORM</small>TubeIQ BPM<span class="arrow">→</span></a>
+      <a href="/en/products/e-registry-office"><small>PRODUCT</small>e-Registry office<span class="arrow">→</span></a>
+      <a href="/en/products/pifc"><small>PRODUCT</small>PIFC (eFUK)<span class="arrow">→</span></a>
+      <a href="/en/industries/public-sector"><small>INDUSTRY</small>Public sector<span class="arrow">→</span></a>
+      <a href="/en/offers/ai-readiness-assessment"><small>START HERE</small>AI readiness assessment<span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="contact">
+  <div class="wrap close">
+    <div><h2>See e-Sessions in practice.</h2><p style="margin-top:16px;max-width:56ch">Send us an agenda. We take one of your recent sessions through e-Sessions, from material preparation to the final vote, and show you what the chairperson, the members and the staff would each see.</p></div>
+    <div style="justify-self:end"><a class="btn btn-g" href="../../../en/contact/index.html">Schedule a demo <span class="arrow">→</span></a></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="band site-foot" style="padding-block:56px 40px">
+  <div class="wrap">
+    <div class="foot-cols">
+      <div><b>What we do</b><a href="../../../en/what-we-do/consulting/index.html">Consulting</a><a href="../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/what-we-do/ai-lab">AI Lab</a><a href="../../../en/what-we-do/infrastructure/index.html">AI Infrastructure</a></div>
+      <div><b>Company</b><a href="../../../en/about/index.html">About Egzakta</a><a href="../../../en/trust/index.html">Trust centre</a><a href="/en/careers">Careers</a><a href="../../../en/contact/index.html">Contact</a></div>
+      <div><b>Offices</b><span>Belgrade · Novi Sad · Ljubljana · Amsterdam · Dubai</span></div>
+      <div><b>Egzakta d.o.o.</b><span>Concept design, December 2026. Console answers are written from the site's own content.</span></div>
+    </div>
+    <div class="foot-iso">
+      <span class="mono">ISO certified</span>
+      <span class="iso-chip">42001</span><span class="iso-chip">27001</span><span class="iso-chip">27701</span><span class="iso-chip">22301</span><span class="iso-chip">20000-1</span><span class="iso-chip">9001</span><a href="/en/trust/certifications">+6 more →</a>
+    </div>
+  </div>
+</footer>
+
+<div class="con" id="con" hidden role="dialog" aria-modal="true" aria-label="Ask Egzakta">
+  <div class="box">
+    <form id="qf"><span class="dot"></span><input id="qi" autocomplete="off" placeholder="Ask about Egzakta, KVARK, your data…" aria-label="Your question"><span class="kbd">Esc</span></form>
+    <div class="sug" id="sug"></div>
+    <div class="ans" id="ans" hidden></div>
+    <div class="note">Concept: answers come from egzakta.com content. A live version would run on KVARK.</div>
+  </div>
+</div>
+
+<div class="sheet" id="sheet" hidden>
+  <button class="burger" id="closeSheet" type="button" aria-label="Close menu" style="display:block">✕</button>
+  <a href="../../../index.html#consulting">What we do</a><a href="../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/industries">Industries</a><a href="/en/insights">Insights</a><a href="/en/about">About</a>
+  <a class="btn btn-p" href="../../../en/contact/index.html">Book a conversation <span class="arrow">→</span></a>
+</div>
+
+<script src="../../../assets/js/main.js" defer></script>
+</body>
+</html>

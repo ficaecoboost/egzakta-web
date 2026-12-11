@@ -1,0 +1,28 @@
+/* Neon outline logos on the doors (Filip's door-logos.zip, 11 Dec 2026): the Egzakta mark (Consulting), the TubeIQ logo (Solutions),
+   the AI Lab mark and the LM TEK glyph (AI Infrastructure); the SVGs are also in assets/img/door-logos/. Inline SVG, so the lines take
+   their colour from here. Used on the four lobby doors of the doors page and on the far door of each layer page's room.
+   door-logos.js lights the lobby logos once, as the doors come into view. */
+.door-logo-wrap{--neon:125 216 255;display:block;width:min(var(--logo-w,136px),78%);margin-inline:auto}
+.door-logo{display:block;width:100%;height:auto;overflow:visible;color:rgb(var(--neon) / .8);
+  filter:drop-shadow(0 0 1.5px rgb(150 225 255 / .9)) drop-shadow(0 0 7px rgb(70 180 255 / .45));transition:color .2s ease-out,filter .2s ease-out}
+/* optical sizes, so the four marks feel equal in weight */
+.door-logo-wrap--egzakta{--logo-w:100px}
+/* the Egzakta mark on the first door stands turned 45 degrees to the right, a diamond like the AI Lab and LM TEK marks (Filip, 11 Dec 2026);
+   narrower, since the turned mark takes more room */
+.door-logo-wrap--egzakta .door-logo{transform:rotate(45deg)}
+.door-logo-wrap--tubeiq{--logo-w:150px}
+.door-logo-wrap--ailab{--logo-w:138px}
+.door-logo-wrap--lmtek{--logo-w:132px}
+/* brighter on a pointed, focused or scroll-lit door */
+.door:is(:hover,:focus-visible,.lit) .door-logo{color:rgb(var(--neon) / .95);filter:drop-shadow(0 0 2px rgb(170 232 255 / 1)) drop-shadow(0 0 12px rgb(70 180 255 / .6))}
+/* one "tube igniting" flicker when a lobby door comes into view; without JavaScript the logos simply show */
+.js-door-logos .door .door-logo{opacity:0}
+.js-door-logos .door .door-logo.is-lit{animation:neon-on 900ms linear forwards}
+@keyframes neon-on{0%{opacity:0}8%{opacity:.9}14%{opacity:.15}22%{opacity:.85}28%{opacity:.3}40%{opacity:1}100%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.js-door-logos .door .door-logo{opacity:1;animation:none!important}.door-logo{transition:none}}
+/* in the lobby door the logo takes the emblem's place, at full strength and within the glass */
+.emblem:has(.door-logo-wrap){opacity:1}
+.emblem .door-logo{width:100%;height:auto;max-width:100%;max-height:100%}
+/* the far door of a room: the logo in the middle of the leaf; it brightens when a part of the room is pointed at */
+.far-leaf .door-logo-wrap{width:62%}
+.room-hero:has(.exhibits a:is(:hover,:focus-visible)) .far-leaf .door-logo{color:rgb(var(--neon) / 1);filter:drop-shadow(0 0 2px rgb(185 238 255 / 1)) drop-shadow(0 0 9px rgb(90 195 255 / .85)) drop-shadow(0 0 22px rgb(70 180 255 / .5))}
