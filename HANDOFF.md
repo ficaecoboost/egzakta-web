@@ -116,8 +116,7 @@ Read this first, then `CLAUDE.md` and `docs/roadmap.md`. Full handoff with paths
 - Serbian home page (`sr/`), not started.
 
 ## Rules
-- Git (Filip, 2026-12-11): this folder is a git repo, pushed to the PRIVATE GitHub repo `ficaecoboost/egzakta-web` with GitHub Desktop. Everything is in it, `assets/img/lmtek/` and `prototypes/` included (Filip: fine while the repo is private). Keep the repo private; commit and push from GitHub Desktop.
+- Git and live site (Filip, 2026-12-11): this folder is a git repo, pushed with GitHub Desktop to the PUBLIC repo `ficaecoboost/egzakta-web`, with GitHub Pages on (branch main, root, `.nojekyll`). Live: https://ficaecoboost.github.io/egzakta-web/ . Every Push origin updates the live site in 1-2 minutes. Everything in the repo is public, `assets/img/lmtek/`, `prototypes/` and these notes included (Filip chose this, like his other sites).
 - No em dashes; plain hyphen.
-- Do not publish `assets/img/lmtek/` or `prototypes/` on a public site.
 - Shared parts (menu, footer, console) are copied into each page: change all pages together.
 - Server prototypes are parked.
