@@ -13,6 +13,11 @@
 <link rel="stylesheet" href="../../assets/css/pages.css">
 </head>
 <!-- Shared parts (menu, footer, console) are copied into every page; change them in all pages together.
+     Copy: Lovable relaunch /en/contact. The form has no backend yet: sending opens the visitor's email app.
+     14 Dec 2026 (Filip: Lovable's additional text is now added): office@egzakta.com on the two regional offices, the
+     Amsterdam office's market (EU, primarily the Baltic countries and DACH), the link to the Middle East page, and the
+     "See open roles" and Press page links. Left out: Lovable's "Request the documents" link (it points back to this
+     form; the compliance documents line stays "on request").
      Visual pass 10 Dec 2026 (light bands removed later that day; photos now dissolve into the background): a photo beside the heading, above the offices (office/pair-tablet-shelves); no light band (the only section holds the form). -->
 <body class="pg pg-contact" data-home="../../index.html">
 <nav class="nav" aria-label="Main">
@@ -77,16 +82,16 @@
         <h2 style="font-size:28px">Offices</h2>
         <div class="offices">
           <div><b>Belgrade, Serbia</b><small>HEAD OFFICE</small><span>Bulevar Zorana Đinđića 125, 11070 Novi Beograd</span><span><a href="mailto:office@egzakta.com">office@egzakta.com</a> · Monday to Friday, 09:00 to 17:00 CET</span></div>
-          <div><b>Belgrade, Serbia</b><small>REGIONAL OFFICE FOR SOLUTIONS DEVELOPERS</small><span>Koste Glavinića 2, 11000 Belgrade</span></div>
-          <div><b>Novi Sad, Serbia</b><small>REGIONAL OFFICE FOR SOLUTIONS DEVELOPERS</small><span>Puškinova 26, 21000 Novi Sad</span></div>
-          <div><b>Amsterdam, Netherlands</b><small>EGZAKTA ADVISORY AMSTERDAM B.V. · KVARK</small><span>Barbara Strozzilaan 201, 1083 HN Amsterdam</span><span><a href="mailto:amsterdam@egzakta.com">amsterdam@egzakta.com</a></span></div>
+          <div><b>Belgrade, Serbia</b><small>REGIONAL OFFICE FOR SOLUTIONS DEVELOPERS</small><span>Koste Glavinića 2, 11000 Belgrade</span><span><a href="mailto:office@egzakta.com">office@egzakta.com</a></span></div>
+          <div><b>Novi Sad, Serbia</b><small>REGIONAL OFFICE FOR SOLUTIONS DEVELOPERS</small><span>Puškinova 26, 21000 Novi Sad</span><span><a href="mailto:office@egzakta.com">office@egzakta.com</a></span></div>
+          <div><b>Amsterdam, Netherlands</b><small>EGZAKTA ADVISORY AMSTERDAM B.V. · KVARK</small><span>EU market, primarily the Baltic countries and DACH.</span><span>Barbara Strozzilaan 201, 1083 HN Amsterdam</span><span><a href="mailto:amsterdam@egzakta.com">amsterdam@egzakta.com</a></span></div>
           <div><b>Ljubljana, Slovenia</b><small>LM TEK, AN EGZAKTA COMPANY</small><span>Parmova ulica 53, 1000 Ljubljana</span><span><a href="mailto:office@lmtek.com">office@lmtek.com</a></span></div>
-          <div><b>Dubai, United Arab Emirates</b><small>MIDDLE EAST</small><span>The Binary Tower, 4th floor, office 415, Business Bay, Dubai</span><span><a href="mailto:dubai@egzakta.com">dubai@egzakta.com</a></span></div>
+          <div><b>Dubai, United Arab Emirates</b><small>MIDDLE EAST</small><span>The Binary Tower, 4th floor, office 415, Business Bay, Dubai</span><span><a href="mailto:dubai@egzakta.com">dubai@egzakta.com</a> · <a href="/en/middle-east">Middle East</a></span></div>
         </div>
         <div class="else">
           <b>Looking for something else?</b>
-          <span>Careers: open roles and CV applications go to our people team.</span>
-          <span>Press: journalists, see the media kit and press contact on the Press page.</span>
+          <span>Careers: open roles and CV applications go to our people team. <a href="../../en/careers/index.html#roles" style="color:var(--mute)">See open roles</a></span>
+          <span>Press: journalists, see the media kit and press contact on the <a href="../../en/about/press/index.html" style="color:var(--mute)">Press page</a>.</span>
           <span>Security: report a vulnerability to <a href="mailto:office@egzakta.com" style="color:var(--mute)">office@egzakta.com</a>.</span>
           <span>Compliance documents: standard contract, DPA and pilot terms, on request.</span>
         </div>
@@ -117,7 +122,7 @@ document.getElementById('contactForm').addEventListener('submit',e=>{
   <div class="wrap">
     <div class="foot-cols">
       <div><b>What we do</b><a href="../../en/what-we-do/consulting/index.html">Consulting</a><a href="../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/what-we-do/ai-lab">AI Lab</a><a href="../../en/what-we-do/infrastructure/index.html">AI Infrastructure</a></div>
-      <div><b>Company</b><a href="../../en/about/index.html">About Egzakta</a><a href="../../en/trust/index.html">Trust centre</a><a href="/en/careers">Careers</a><a href="../../en/contact/index.html">Contact</a></div>
+      <div><b>Company</b><a href="../../en/about/index.html">About Egzakta</a><a href="/en/about/leadership">Leadership</a><a href="/en/customers">Clients</a><a href="../../en/trust/index.html">Trust centre</a><a href="/en/careers">Careers</a><a href="/en/about/press">Press</a><a href="../../en/contact/index.html">Contact</a></div>
       <div><b>Offices</b><span>Belgrade · Novi Sad · Ljubljana · Amsterdam · Dubai</span></div>
       <div><b>Egzakta d.o.o.</b><span>Concept design, December 2026. Console answers are written from the site's own content.</span></div>
     </div>
@@ -125,6 +130,7 @@ document.getElementById('contactForm').addEventListener('submit',e=>{
       <span class="mono">ISO certified</span>
       <span class="iso-chip">42001</span><span class="iso-chip">27001</span><span class="iso-chip">27701</span><span class="iso-chip">22301</span><span class="iso-chip">20000-1</span><span class="iso-chip">9001</span><a href="/en/trust/certifications">+6 more →</a>
     </div>
+    <div class="foot-legal"><a href="/en/legal/privacy">Privacy</a><a href="/en/legal/cookies">Cookies</a><a href="/en/legal/terms">Terms</a><a href="/en/legal/accessibility">Accessibility</a><a href="/en/legal/impressum">Impressum</a></div>
   </div>
 </footer>
 

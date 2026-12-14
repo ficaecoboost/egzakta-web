@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>From AI pilot to production in a regulated institution | Egzakta</title>
+<meta name="description" content="Why AI pilots stall in banks and public institutions, and the order of work that gets them live: process first, data inside, a named cost owner.">
+<link rel="icon" href="../../../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../../assets/css/style.css">
+<link rel="stylesheet" href="../../../../assets/css/pages.css">
+</head>
+<!-- Shared parts (menu, footer, console) are copied into every page; change them in all pages together.
+     Copy: Lovable relaunch /en/insights/guides/ai-pilot-to-production (the page exists only there): hero, every section, questions, sources and related links, as shown.
+     Left out: Lovable's photograph (not in the site library; office photo office/hands-laptop.webp instead), the hero buttons "Book an AI readiness conversation" (no booking buttons in heroes; no newsletter).
+     Lovable has no closing band here: the site's standard one is used. Built by Group G, 14 Dec 2026 (generator: scratchpad wG/gen.mjs). -->
+<body class="pg pg-article pg-guide" data-home="../../../../index.html">
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="../../../../index.html" aria-label="Egzakta home">
+      <svg viewBox="0 0 425.24 83.51" fill="currentColor" aria-hidden="true"><polygon points="83.51 0 45.93 0 45.93 16.7 83.51 16.7 83.51 33.41 16.7 33.41 16.7 16.7 37.58 16.7 37.58 0 0 0 0 83.51 75.16 83.51 75.16 66.81 16.7 66.81 16.7 50.11 83.51 50.11 83.51 83.51 100.21 83.51 100.21 0 83.51 0"/><path d="M138.46,44.94v6.37h25.5v6.37h-31.880v-31.87h31.88v6.37h-25.5v6.37h25.5v6.38h-25.5Z"/><path d="M209.42,57.69h-25.5c-4.25,0-6.380-2.12-6.38-6.37v-19.13c0-4.25,2.12-6.37,6.38-6.37h25.5v6.37h-25.5v19.13h19.12v-6.37h-6.37v-6.38h12.75v19.13Z"/><path d="M254.06,57.69h-31.88l19.13-25.5h-19.13v-6.37h31.88l-19.13,25.5h19.13v6.37Z"/><path d="M275.29,54.51l-1.2,3.19h-7.27l12.75-31.87h6.37l12.75,31.87h-7.47l-1.2-3.19h-14.74ZM287.64,48.13l-4.88-12.75-4.98,12.75h9.86Z"/><path d="M311.46,57.69v-31.87h6.37v12.75l16.24-12.75h9.26l-19.13,16.34,19.13,15.54h-9.36l-16.14-12.75v12.75h-6.37Z"/><path d="M353.79,25.82h31.88v6.37h-12.75v25.5h-6.37v-25.5h-12.75v-6.37Z"/><path d="M401.83,54.51l-1.2,3.19h-7.27l12.75-31.87h6.37l12.75,31.87h-7.47l-1.2-3.19h-14.74ZM414.18,48.13l-4.88-12.75-4.98,12.75h9.86Z"/></svg>
+    </a>
+    <div class="links"><a href="../../../../index.html#consulting">What we do</a><a href="../../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/industries">Industries</a><a href="/en/insights">Insights</a><a href="/en/about">About</a></div>
+    <div class="nav-acts">
+      <button class="ask" data-open type="button" aria-label="Ask Egzakta"><span class="dot"></span><span class="t">Ask Egzakta</span><span class="kbd">Ctrl K</span></button>
+      <a class="btn btn-p btn-s" href="../../../../en/contact/index.html">Book a conversation</a>
+    </div>
+    <button class="burger" id="burger" type="button" aria-label="Open menu">≡</button>
+  </div>
+</nav>
+
+<main id="top">
+<article class="band art" aria-labelledby="h1">
+  <div class="wrap">
+    <div class="art-col">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="../../../../index.html">Home</a>/<a href="/en/insights">Insights</a>/<a href="/en/insights/guides">Guides</a>/<span aria-current="page">AI pilot to production guide</span></nav>
+      <header class="art-head">
+        <span class="kicker">GUIDE</span>
+        <h1 id="h1">From AI pilot to production in a regulated institution</h1>
+        <p class="lead">Why most AI pilots stall before production, and the order of work that gets them over the line.</p>
+        <div class="acts"><a class="btn btn-p" href="https://ithc.egzakta.com" target="_blank" rel="noopener">Benchmark your IT <span class="arrow">↗</span></a></div>
+      </header>
+    </div>
+    <figure class="art-cover"><img src="../../../../assets/img/photos/office/hands-laptop.webp" alt=""></figure>
+    <div class="art-col">
+      
+      <nav class="g-toc" aria-label="On this page"><small>ON THIS PAGE</small><ol><li><a href="#the-short-answer">The short answer</a></li><li><a href="#what-the-failure-numbers-actually-measure">What the failure numbers actually measure</a></li><li><a href="#a-pilot-is-an-experiment-production-is-an-investment">A pilot is an experiment, production is an investment</a></li><li><a href="#reason-one-the-process-underneath-is-not-in-order">Reason one: the process underneath is not in order</a></li><li><a href="#reason-two-the-data-cannot-leave-the-building">Reason two: the data cannot leave the building</a></li><li><a href="#reason-three-nobody-owns-the-cost-after-the-pilot">Reason three: nobody owns the cost after the pilot</a></li><li><a href="#production-takes-as-long-as-the-build">Production takes as long as the build</a></li><li><a href="#five-questions-before-you-approve-a-pilot">Five questions before you approve a pilot</a></li><li><a href="#a-sequence-that-reaches-production">A sequence that reaches production</a></li><li><a href="#where-this-fits-in-the-stack">Where this fits in the stack</a></li><li><a href="#questions">Questions</a></li><li><a href="#sources">Sources</a></li></ol></nav>
+      <div class="art-body">
+<h2 id="the-short-answer">The short answer</h2>
+<p>Most AI pilots stall for three reasons: the process underneath is not digitised, the data cannot leave the building, and nobody owns the cost once the pilot ends. None of them is a model problem. Put the process in order first, run the pilot where production will run, and name the budget owner before you start.</p>
+<p>We call this order first, intelligence second. It is less exciting than a demo, and it is the part that decides whether the demo ever reaches a client.</p>
+<h2 id="what-the-failure-numbers-actually-measure">What the failure numbers actually measure</h2>
+<p>You have probably read that 95% of AI pilots fail. The figure comes from MIT's NANDA initiative, and what it says is narrower: 95% of the generative AI pilots it studied had no measurable effect on profit and loss. The study was not peer-reviewed, and parts of the academic community have challenged its method.</p>
+<p>Other numbers count other things. Deloitte found that only 25% of companies have moved 40% or more of their AI experiments into production (2026, 3,235 respondents). McKinsey reports that 88% of organisations use AI regularly in at least one function, while only 39% attribute any effect on EBIT to it, mostly below 5% of EBIT (2025). S&amp;P Global measured how many companies abandon most of their AI initiatives and saw that share rise from 17% to 42% in a single year. RAND puts failure above 80%, but that finding is qualitative, drawn from interviews with around sixty engineers.</p>
+<p>The figures do not contradict each other, because they do not measure the same thing. Check the definition before you quote one. Read together, they say something simple: the tools work, and the organisations around them often do not.</p>
+<h2 id="a-pilot-is-an-experiment-production-is-an-investment">A pilot is an experiment, production is an investment</h2>
+<p>Pilots and production are approved under two different regimes, and institutions tend to notice this late. A pilot passes as an experiment: a small amount from an innovation budget, no formal business case, justified by the need to try. IBM's research shows that nearly two thirds of chief executives admit they invest in technologies before they understand the value, simply because they fear falling behind. Production is an investment, with a payback period, an owner, a cost centre and a projection over several years.</p>
+<p>The CFO rarely says no to production. The CFO says: bring me the numbers. A team that never measured the baseline before the pilot has nothing to build that case from, because nobody can claim a process got faster if nobody timed it before. So pilots are seldom rejected. They are postponed, and a pilot postponed twice is usually finished. Treat delay as the budget decision it is.</p>
+<h2 id="reason-one-the-process-underneath-is-not-in-order">Reason one: the process underneath is not in order</h2>
+<p>In most institutions a credit decision, a procurement request or a case file moves across email, spreadsheets, paper and several systems that do not share data. Nobody can see where it stands, and the record an auditor needs is pieced together after the fact. Put a model on top of that and it inherits every gap.</p>
+<p>AI needs structured, recorded processes to produce results you can trust. When requests, decisions and documents run through one controlled workflow, every step leaves a record with a timestamp and an owner. That record is what the model reads, what the risk team checks and what the auditor follows. It is also the baseline your business case needs.</p>
+<p>For a large bank in the CEE region, we assessed the existing core banking processes, defined the target processes, aligned them with regulatory requirements and digitised them fully on TubeIQ BPM. Time to yes is 40% faster, and every step of the new process is on record.</p>
+<h2 id="reason-two-the-data-cannot-leave-the-building">Reason two: the data cannot leave the building</h2>
+<p>Many pilots are built on a cloud AI service because it is the quickest way to get a demo running. Then the pilot reaches the compliance review. Client data cannot go to an external AI service, the regulator asks for evidence of oversight, and the institution has to choose between rebuilding the pilot and dropping it.</p>
+<p>Run the pilot where production will run. If the use case involves sensitive data, that means on your premises, inside the access rights you already manage, with every query logged from the first day. A pilot built this way does not have to be rebuilt before go-live, and the evidence for the compliance review builds up while the pilot runs.</p>
+<h2 id="reason-three-nobody-owns-the-cost-after-the-pilot">Reason three: nobody owns the cost after the pilot</h2>
+<p>A pilot with ten users and production with three hundred are not the same cost multiplied by thirty. The price per token keeps falling, but the number of tokens consumed grows faster as more people and agents use the system. A fifth of the respondents in McKinsey's survey said that running costs, tokens included, forced them to limit their use of AI, and Gartner expects at least half of generative AI initiatives to exceed their budget by 2028.</p>
+<p>Before you approve a pilot, name the person whose budget will carry it in production and agree how its value will be measured. If nobody will put their name to the second year, the pilot is a hobby, not a project.</p>
+<h2 id="production-takes-as-long-as-the-build">Production takes as long as the build</h2>
+<p>The typical plan gives five of six months to building the solution and one to going live. In practice, everything that makes up production takes about as long as the solution itself: integrations, data cleanup, access rights, monitoring and quality control of the outputs. In a regulated institution you add the evidence on top: who oversees the system, which logs are kept and how a decision can be explained to the person it affects. Plan for this work from the start, or discover it in month five, when the money has been spent.</p>
+<h2 id="five-questions-before-you-approve-a-pilot">Five questions before you approve a pilot</h2>
+<p>RAND's interviews name the root causes of failure in this order: the problem was framed wrongly, the data was inaccessible or poor, the team chased the technology instead of the problem, and the infrastructure was inadequate. Each of them is visible in advance to anyone who looks. None of the questions below is technical, and none needs an outside consultant.</p>
+<ol><li>Where exactly does the data this solution needs live, and what condition is it in?</li><li>Who owns that data, by name rather than by department?</li><li>Which process are we changing, and is it documented at all?</li><li>What is the measured value today, before we change anything?</li><li>Who pays for this next year, if it works?</li></ol>
+<p>If most of these get blank looks, the pilot is premature. Answer them first. You will take that inventory eventually, and it costs more once the project has stalled halfway.</p>
+<h2 id="a-sequence-that-reaches-production">A sequence that reaches production</h2>
+<p>Four steps, in the order AI needs them:</p>
+<ol><li><strong>Assess.</strong> Measure readiness across strategy, processes, data, infrastructure, regulation and people, and score candidate use cases on value, feasibility and regulatory risk.</li><li><strong>Order.</strong> Digitise the process the use case depends on, so it produces clean, recorded data.</li><li><strong>Intelligence.</strong> Run the use case on your premises, with success criteria agreed on day one and every query logged.</li><li><strong>Own.</strong> Keep the platform, the models, the logs and the hardware, with a named owner and a budget line for the second year.</li></ol>
+<p>Start where results are easiest to prove. Finance is often that place: the baseline exists, the processes are documented because the auditor demands it, and every number has an owner who signs it off.</p>
+<p>This is how it looks in production. For AOFI, Serbia's export credit agency, Egzakta AI Lab built an AI assistant on the agency's own services and official documents. It answers up to 100 client conversations at the same time, in every language, around the clock, and hands over to a person when it should.</p>
+<h2 id="where-this-fits-in-the-stack">Where this fits in the stack</h2>
+<ul><li><strong>Consulting:</strong> assesses readiness, picks the use cases worth putting into production and builds each business case around a named owner.</li><li><strong>Solutions:</strong> puts the process and its documents into recorded workflows on TubeIQ BPM and eDocumentus, so the AI has something reliable to work on.</li><li><strong>KVARK:</strong> runs the use case on your premises, with inherited access rights and a full audit trail.</li><li><strong>LM TEK, an Egzakta company:</strong> provides the servers when the use case needs its own compute inside your perimeter.</li></ul>
+<h2 id="questions">Questions</h2>
+<div class="faq g-faq">
+<details><summary>Why do AI pilots fail to reach production?</summary><p>Pilots usually stall for three reasons: the process underneath is not digitised, the data cannot leave the building, and nobody owns the cost after the pilot. None of them is a model problem, and all three can be settled before the pilot starts.</p></details>
+<details><summary>Is it true that 95% of AI pilots fail?</summary><p>Not in the way it is usually quoted. The MIT NANDA study behind the figure found that 95% of the generative AI pilots it studied had no measurable effect on profit and loss. It was not peer-reviewed, and other studies measure different things, so check the definition before you rely on any single number.</p></details>
+<details><summary>Why digitise processes before adding AI?</summary><p>AI needs structured processes and data to produce results you can trust. When requests, decisions and documents run through a recorded workflow, the model has reliable data to work on, your auditors have a record to check and your business case has a baseline.</p></details>
+<details><summary>Should we run the pilot in the cloud or on our premises?</summary><p>Run it where production will run. If the use case involves sensitive data, a pilot built on an external cloud service usually has to be rebuilt after the compliance review. A pilot on your premises, inside your existing access rights, can go live as it is.</p></details>
+<details><summary>Who should own the cost of AI after the pilot?</summary><p>A named person whose budget will carry the system in production, agreed before the pilot starts, together with how its value will be measured. If nobody will put their name to the second year, the pilot is a hobby, not a project.</p></details>
+<details><summary>Where is the best place to start?</summary><p>Where results are easiest to prove. Finance is often a good first choice, because the baseline is measured, the processes are documented for the auditor and every number has an owner who signs it off.</p></details>
+<details><summary>What is an AI readiness assessment and how long does it take?</summary><p>Scoped with you. We measure your readiness across strategy, processes, data, infrastructure, regulation and people, score candidate use cases on value, feasibility and regulatory risk, and give you a prioritised roadmap with costs and a board presentation. It has a fixed scope and a fixed fee, and if you go ahead with us, the fee is credited against implementation.</p></details>
+</div>
+<h2 id="sources">Sources</h2>
+<ul class="g-src"><li>MIT NANDA, The GenAI Divide, 2025, via <a href="https://fortune.com/2025/08/18/mit-report-95-percent-generative-ai-pilots-at-companies-failing-cfo/" target="_blank" rel="noopener">Fortune</a></li><li>Deloitte, <a href="https://www.deloitte.com/us/en/about/press-room/state-of-ai-report-2026.html" target="_blank" rel="noopener">State of AI in the Enterprise, 2026</a>, 3,235 respondents</li><li>McKinsey, <a href="https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai" target="_blank" rel="noopener">The state of AI, 2025</a></li><li>S&amp;P Global on abandoned AI initiatives, RAND on failure rates and root causes, IBM on chief executives' investment decisions and McKinsey on running costs, as cited by Ivana Višnjić in &quot;If your AI pilot doesn't have a line in the budget, it's not a project, it's just a hobby&quot;, <a href="/en/insights/ai-pilot-budget-line">Egzakta Insights</a></li><li>Gartner forecast on generative AI budgets, 2026, via <a href="https://thejournal.com/articles/2026/06/22/report-half-of-gen-ai-projects-could-exceed-budget-by-2028.aspx" target="_blank" rel="noopener">THE Journal</a></li><li>AOFI AI assistant and the core banking process programme for a large bank in the CEE region, Egzakta case references approved for publication</li></ul>
+      </div>
+      <div class="art-foot">
+        <nav class="layer-links" aria-label="Related pages">
+          <a href="/en/insights"><small>INSIGHTS</small><span>Insights</span><span class="arrow">→</span></a>
+          <a href="/en/insights/ai-statistics"><small>STATISTICS</small><span>AI statistics</span><span class="arrow">→</span></a>
+          <a href="/en/insights/glossary"><small>GLOSSARY</small><span>Glossary</span><span class="arrow">→</span></a>
+          <a href="/en/insights/guides"><small>GUIDES</small><span>Guides</span><span class="arrow">→</span></a>
+          <a href="/en/insights/guides/sovereign-ai"><small>GUIDE</small><span>Sovereign AI guide: on-premise, local cloud or hyperscaler</span><span class="arrow">→</span></a>
+        </nav>
+      </div>
+    </div>
+  </div>
+</article>
+
+<section class="band" id="contact" style="padding-top:0">
+  <div class="wrap close">
+    <div><h2>Tell us where you want to go.</h2><p style="margin-top:16px;max-width:52ch">A partner reads every message and replies within one business day.</p></div>
+    <div style="justify-self:end"><a class="btn btn-g" href="/en/contact">Book a conversation <span class="arrow">→</span></a></div>
+  </div>
+</section>
+</main>
+</main>
+
+<footer class="band site-foot" style="padding-block:56px 40px">
+  <div class="wrap">
+    <div class="foot-cols">
+      <div><b>What we do</b><a href="../../../../en/what-we-do/consulting/index.html">Consulting</a><a href="../../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/what-we-do/ai-lab">AI Lab</a><a href="../../../../en/what-we-do/infrastructure/index.html">AI Infrastructure</a></div>
+      <div><b>Company</b><a href="../../../../en/about/index.html">About Egzakta</a><a href="/en/about/leadership">Leadership</a><a href="/en/customers">Clients</a><a href="../../../../en/trust/index.html">Trust centre</a><a href="/en/careers">Careers</a><a href="/en/about/press">Press</a><a href="../../../../en/contact/index.html">Contact</a></div>
+      <div><b>Offices</b><span>Belgrade · Novi Sad · Ljubljana · Amsterdam · Dubai</span></div>
+      <div><b>Egzakta d.o.o.</b><span>Concept design, December 2026. Console answers are written from the site's own content.</span></div>
+    </div>
+    <div class="foot-iso">
+      <span class="mono">ISO certified</span>
+      <span class="iso-chip">42001</span><span class="iso-chip">27001</span><span class="iso-chip">27701</span><span class="iso-chip">22301</span><span class="iso-chip">20000-1</span><span class="iso-chip">9001</span><a href="/en/trust/certifications">+6 more →</a>
+    </div>
+    <div class="foot-legal"><a href="/en/legal/privacy">Privacy</a><a href="/en/legal/cookies">Cookies</a><a href="/en/legal/terms">Terms</a><a href="/en/legal/accessibility">Accessibility</a><a href="/en/legal/impressum">Impressum</a></div>
+  </div>
+</footer>
+
+<div class="con" id="con" hidden role="dialog" aria-modal="true" aria-label="Ask Egzakta">
+  <div class="box">
+    <form id="qf"><span class="dot"></span><input id="qi" autocomplete="off" placeholder="Ask about Egzakta, KVARK, your data…" aria-label="Your question"><span class="kbd">Esc</span></form>
+    <div class="sug" id="sug"></div>
+    <div class="ans" id="ans" hidden></div>
+    <div class="note">Concept: answers come from egzakta.com content. A live version would run on KVARK.</div>
+  </div>
+</div>
+
+<div class="sheet" id="sheet" hidden>
+  <button class="burger" id="closeSheet" type="button" aria-label="Close menu" style="display:block">✕</button>
+  <a href="../../../../index.html#consulting">What we do</a><a href="../../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/industries">Industries</a><a href="/en/insights">Insights</a><a href="/en/about">About</a>
+  <a class="btn btn-p" href="../../../../en/contact/index.html">Book a conversation <span class="arrow">→</span></a>
+</div>
+
+<script src="../../../../assets/js/main.js" defer></script>
+</body>
+</html>

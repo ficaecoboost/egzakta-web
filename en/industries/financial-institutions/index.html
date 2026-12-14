@@ -14,8 +14,14 @@
 </head>
 <!-- Shared parts (menu, footer, console) are copied into every page; change them in all pages together.
      Copy: egzakta.com/en/financial-institutions (wins: hero, problem, how we work, what we do, the case, the experts).
-     From the Lovable relaunch (option C): the four layers, relevant products, ways to start, the closing call.
-     Left out: the KPMG/ASB maturity figure, the FAQ, the EU AI Act checklist (no page), reports and events (no pages).
+     From the Lovable relaunch: the four layers, relevant products, ways to start, the closing call.
+     Added from Lovable on 14 Dec 2026 (Filip's source rule: egzakta.com text stays, Lovable's extra text is added):
+     the AI maturity section (KPMG and ASB 2026 figure, NBS ICT standards, EU AI Act credit scoring) with the EU AI Act
+     checklist link, the TubeIQ and KVARK paragraph in "Order first", the "By segment" lines under egzakta.com's three
+     segments, Damage Control and links to the product pages, the EU AI Act readiness review and the offer pages in
+     "Ways to start", Slobodan Vujasinović among the experts (names link to their pages), the six questions, and the
+     related links (guide, two reports, AI governance, the Learn and Lead event, one article).
+     Left out: Lovable's hero (egzakta.com's stays), its AI-generated hero photo (phase31-bank).
      Photos: egzakta.com financial institutions page.
      Visual pass 10 Dec 2026 (light bands removed later that day; photos now dissolve into the background): light bands on the four layers and ways to start; photo strip before the case (scene/office-silhouettes). -->
 <body class="pg pg-fi" data-home="../../../index.html">
@@ -72,6 +78,17 @@
   </div>
 </section>
 
+<section class="band sec" aria-labelledby="h-reg" style="padding-top:0">
+  <div class="wrap ed-split">
+    <h2 id="h-reg">Most AI in banking is still at an early stage.</h2>
+    <div>
+      <p class="lead">The average AI maturity of 18 Serbian banks is 28%, with fragmented initiatives and data not yet ready for AI (KPMG and the Association of Serbian Banks, 2026).</p>
+      <p style="color:var(--mute);margin-top:16px">Supervisors are raising the bar at the same time: in Serbia, the NBS decision on minimum ICT management standards has applied since 1 January 2026, and credit scoring is a high-risk use under the EU AI Act, with obligations for the banks that deploy it.</p>
+      <div class="acts"><a class="btn btn-g" href="/en/insights/eu-ai-act-checklist">Get the EU AI Act checklist for banks <span class="arrow">→</span></a></div>
+    </div>
+  </div>
+</section>
+
 <section class="band sec" aria-labelledby="h-order" style="padding-top:0">
   <div class="wrap cr-how">
     <div class="sec-head" style="margin-bottom:0">
@@ -79,6 +96,7 @@
       <p>Our work starts with a strategic look at how the organisation actually operates: its operational flows, its decision-making and the points where control or speed is lost. Through process optimisation and a redefined operating model, we define how processes should work, what request and decision flows should look like, and where control points are needed so the business becomes more stable and predictable.</p>
       <p>We don't treat technology as the goal. It is a tool for improvement, and the first improvement is structuring how work and data flow, so that every step from request to decision happens in a controlled environment instead of across disconnected systems and manual handoffs.</p>
       <p>Once processes and data are in order, AI has something reliable to work on. It can anticipate portfolio risk earlier, score exposure, flag anomalies in transactions and automate routine decisions, as intelligence running on data the institution actually controls. That sequence is what makes AI produce results in a regulated environment rather than new risk.</p>
+      <p>We map the flow from request to decision and define the control points. Then the process runs on TubeIQ BPM, with every step recorded. KVARK can score early risk signals, flag anomalies, draft credit memos and answer staff questions across policies and files, on servers inside your bank, with a person approving every decision that has a financial or legal effect.</p>
     </div>
     <figure class="ph"><img src="../../../assets/img/industries/fi-office.webp" alt="A consultant presenting to colleagues in the Egzakta office" loading="lazy"></figure>
   </div>
@@ -100,9 +118,9 @@
   <div class="wrap">
     <div class="sec-head"><h2 id="h-what">What we do</h2></div>
     <div class="promises stagger">
-      <article><small>01</small><h3>Banking</h3><p>Improving credit processes, managing risk and aligning operations with regulatory requirements.</p></article>
-      <article><small>02</small><h3>Insurance</h3><p>Improving claims handling and making better use of data in decision-making.</p></article>
-      <article><small>03</small><h3>Factoring and leasing</h3><p>Improving the processes that enable more stable operations and better control of cash flow.</p></article>
+      <article><small>01</small><h3>Banking</h3><p>Improving credit processes, managing risk and aligning operations with regulatory requirements.</p><p>Credit processes, early warning, legal collection and AI assistants for risk, compliance and operations teams.</p></article>
+      <article><small>02</small><h3>Insurance</h3><p>Improving claims handling and making better use of data in decision-making.</p><p>For insurers and brokers: claims handling, renewals that do not lapse, and portfolio data used in decisions.</p></article>
+      <article><small>03</small><h3>Factoring and leasing</h3><p>Improving the processes that enable more stable operations and better control of cash flow.</p><p>Requests tracked from application to contract, a digital factoring core with a client portal, and cash-flow control.</p></article>
     </div>
   </div>
 </section>
@@ -112,11 +130,12 @@
     <div class="sec-head"><h2 id="h-prod">Relevant products</h2></div>
     <ul class="prod-list stagger">
       <li class="on"><a href="../../../en/products/ews/index.html"><b>EWS</b><p>Flags at-risk clients from repayment, financial and court-registry signals while there is still time to act.</p><span class="go">See EWS <span class="arrow">→</span></span></a></li>
-      <li><b>eLeasing</b><p>Runs every leasing request in one tracked workflow: web portal intake, assessment, insurance checks, approval, contracts and payment schedules.</p></li>
-      <li><b>Factoring</b><p>Brings factoring, credit and guarantee requests in through a client portal and runs them through one recorded workflow, from intake to the decision and the documents for signature.</p></li>
-      <li><b>Legal &amp; late collection</b><p>Tracks every legal case, deadline, document and recovery cost in one system, with internal teams and external lawyers in one workspace and a full audit trail.</p></li>
-      <li><b>Client onboarding and eSignature</b><p>Takes new clients from product choice and ID check to signed contract and active account in branch, web or mobile, with qualified e-signature and an audit trail.</p></li>
-      <li><b>Broker management platform</b><p>Holds clients, policies, renewals, quotes and claims for insurance brokers in one place, so the work no longer depends on who is in the office that day.</p></li>
+      <li class="on"><a href="/en/products/eleasing"><b>eLeasing</b><p>Runs every leasing request in one tracked workflow: web portal intake, assessment, insurance checks, approval, contracts and payment schedules.</p><span class="go">See eLeasing <span class="arrow">→</span></span></a></li>
+      <li class="on"><a href="/en/products/factoring"><b>Factoring</b><p>Brings factoring, credit and guarantee requests in through a client portal and runs them through one recorded workflow, from intake to the decision and the documents for signature.</p><span class="go">See Factoring <span class="arrow">→</span></span></a></li>
+      <li class="on"><a href="/en/products/legal-collection"><b>Legal &amp; late collection</b><p>Tracks every legal case, deadline, document and recovery cost in one system, with internal teams and external lawyers in one workspace and a full audit trail.</p><span class="go">See Legal &amp; late collection <span class="arrow">→</span></span></a></li>
+      <li class="on"><a href="/en/products/client-onboarding"><b>Client onboarding and eSignature</b><p>Takes new clients from product choice and ID check to signed contract and active account in branch, web or mobile, with qualified e-signature and an audit trail.</p><span class="go">See Client onboarding <span class="arrow">→</span></span></a></li>
+      <li class="on"><a href="/en/products/broker-management"><b>Broker management platform</b><p>Holds clients, policies, renewals, quotes and claims for insurance brokers in one place, so the work no longer depends on who is in the office that day.</p><span class="go">See Broker management <span class="arrow">→</span></span></a></li>
+      <li class="on"><a href="/en/products/damage-control"><b>Damage Control</b><p>AI for vehicle damage assessment: it assesses the damage in a motor claim and hands the result to the claims handler, who makes the decision.</p><span class="go">See Damage Control <span class="arrow">→</span></span></a></li>
     </ul>
   </div>
 </section>
@@ -138,7 +157,7 @@
     </div>
     <dl>
       <div><dt>8</dt><dd>workstreams: strategy, systems, risk, organisation, AI and controls</dd></div>
-      <div><dt>27%</dt><dd>rise in client export revenue over the strategy period, from fifteen SME growth strategies</dd></div>
+      <div><dt>27%</dt><dd>rise in client export revenue over the strategy period, 2023 against 2022, from fifteen SME growth strategies</dd></div>
       <div><dt>0</dt><dd>non-performing loans among the fifteen companies</dd></div>
       <div><dt>100</dt><dd>concurrent client interactions handled by the AI chatbot on the public site</dd></div>
       <div><dt>4 years</dt><dd>and the engagement is still active</dd></div>
@@ -149,10 +168,11 @@
 <section class="band sec" aria-labelledby="h-start" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head"><h2 id="h-start">Ways to start</h2><p>Each step has a fixed scope and a fixed fee.</p></div>
-    <div class="start3 stagger">
+    <div class="start3 x4 stagger">
       <a href="../../../en/offers/it-health-check/index.html"><small>STEP 0</small><b>IT Health Check</b><p>170+ questions across nine dimensions. The first dimension is free.</p><span class="go">Benchmark your IT <span class="arrow">→</span></span></a>
-      <a href="../../../en/products/ews/index.html#proof"><small>EWS</small><b>EWS proof on your portfolio</b><p>See which of your clients EWS would have flagged, and how many months early, on your own historical data.</p><span class="go">EWS proof <span class="arrow">→</span></span></a>
-      <a href="../../../en/contact/index.html"><small>AI</small><b>AI readiness assessment</b><p>Know which AI use cases you can put into production, what stands in the way and what it will cost, before you fund a pilot. If you go ahead with us, the fee is credited against implementation.</p><span class="go">Ask for the assessment <span class="arrow">→</span></span></a>
+      <a href="/en/offers/ews-portfolio-proof"><small>EWS</small><b>EWS proof on your portfolio</b><p>See which of your clients EWS would have flagged, and how many months early, on your own historical data.</p><span class="go">EWS proof <span class="arrow">→</span></span></a>
+      <a href="/en/offers/ai-readiness-assessment"><small>AI</small><b>AI readiness assessment</b><p>Know which AI use cases you can put into production, what stands in the way and what it will cost, before you fund a pilot. If you go ahead with us, the fee is credited against implementation.</p><span class="go">Ask for the assessment <span class="arrow">→</span></span></a>
+      <a href="/en/offers/eu-ai-act-review"><small>EU AI ACT</small><b>EU AI Act readiness review</b><p>An inventory of every AI system you use, a risk classification and a gap plan your board and auditors can sign off.</p><span class="go">EU AI Act readiness review <span class="arrow">→</span></span></a>
     </div>
   </div>
 </section>
@@ -160,12 +180,42 @@
 <section class="band sec" aria-labelledby="h-experts" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head"><h2 id="h-experts">Experts</h2></div>
-    <div class="experts stagger">
-      <div><span class="pf"><img src="../../../assets/img/people/nenad-tesic-lg.webp" alt="Portrait of Nenad Tešić" loading="lazy"></span><b>Nenad Tešić</b><span>Partner, Finance and Corporate Affairs</span></div>
-      <div><span class="pf"><img src="../../../assets/img/people/marko-markovic-lg.webp" alt="Portrait of Marko Marković" loading="lazy"></span><b>Marko Marković</b><span>Managing Partner</span></div>
-      <div><span class="pf"><img src="../../../assets/img/people/ivana-visnjic.webp" alt="Portrait of Ivana Višnjić" loading="lazy"></span><b>Ivana Višnjić</b><span>Junior Partner, Netherlands</span></div>
-      <div><span class="pf"><img src="../../../assets/img/people/srdjan-cecaric.webp" alt="Portrait of Srđan Čečarić" loading="lazy"></span><b>Srđan Čečarić</b><span>CFO</span></div>
+    <div class="experts x6 stagger">
+      <div><span class="pf"><img src="../../../assets/img/people/nenad-tesic-lg.webp" alt="Portrait of Nenad Tešić" loading="lazy"></span><b><a href="/en/about/people/nenad-tesic">Nenad Tešić</a></b><span>Partner, Finance and Corporate Affairs</span></div>
+      <div><span class="pf"><img src="../../../assets/img/people/marko-markovic-lg.webp" alt="Portrait of Marko Marković" loading="lazy"></span><b><a href="/en/about/people/marko-markovic">Marko Marković</a></b><span>Managing Partner</span></div>
+      <div><span class="pf"><img src="../../../assets/img/people/ivana-visnjic.webp" alt="Portrait of Ivana Višnjić" loading="lazy"></span><b><a href="/en/about/people/ivana-visnjic">Ivana Višnjić</a></b><span>Junior Partner, Netherlands</span></div>
+      <div><span class="pf"><img src="../../../assets/img/people/srdjan-cecaric.webp" alt="Portrait of Srđan Čečarić" loading="lazy"></span><b><a href="/en/about/people/srdjan-cecaric">Srđan Čečarić</a></b><span>CFO</span></div>
       <div><span class="pf"><img src="../../../assets/img/people/jovana-knezevic.webp" alt="Portrait of Jovana Knežević" loading="lazy"></span><b>Jovana Knežević</b><span>Junior Financial Specialist</span></div>
+      <div><span class="pf"><img src="../../../assets/img/people/slobodan-vujasinovic.webp" alt="Portrait of Slobodan Vujasinović" loading="lazy"></span><b><a href="/en/about/people/slobodan-vujasinovic">Slobodan Vujasinović</a></b><span>Business Development Manager</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-faq" style="padding-top:0">
+  <div class="wrap faq">
+    <div class="sec-head"><h2 id="h-faq">Questions</h2></div>
+    <div>
+      <details><summary>What can AI do for our risk, compliance and operations teams?</summary><p>KVARK can score early risk signals, flag anomalies, draft credit memos and credit reports, retrieve policies and support AML research. Your staff ask questions across your policies and files and see the source behind every answer. It runs on servers inside your bank, inherits the access rights you already manage and logs every query, so work done with AI leaves the same record as the rest of the process.</p></details>
+      <details><summary>Does AI make credit decisions on its own?</summary><p>No. KVARK and EWS score, flag and draft, and a person approves every decision that has a financial or legal effect. The credit process runs on TubeIQ BPM, so each review, assessment and approval is recorded as your team works. That gives you the human oversight and the logs the EU AI Act expects of banks that use credit scoring, and a clear answer to who decided, on what basis and when.</p></details>
+      <details><summary>Do we have to replace our core banking system?</summary><p>No. TubeIQ BPM connects to legacy applications, modern systems and third-party services, so what already works stays in place. EWS integrates with your core banking and CRM systems, and client onboarding runs the same workflow in the branch, on the web and in the mobile app. We change how requests and decisions move between your systems, not the systems your bank depends on.</p></details>
+      <details><summary>Do you work with leasing, factoring and insurance companies, or only with banks?</summary><p>With all of them. In leasing and factoring, we track requests from application to contract and provide a digital factoring core with a client portal and cash-flow control, and eLeasing generates the contract as soon as a request is approved. For insurers and brokers, we cover claims handling, renewals that do not lapse and a broker management platform. AOFI runs insurance, lending, guarantee and factoring processes we digitised.</p></details>
+      <details><summary>What do you provide for our DORA register and supplier assessments?</summary><p>ISO/IEC 27001 covers information security. Deciding whether a service supports a critical or important function, and your exit plan, stay with you.</p></details>
+      <details><summary>Can we test EWS on our own portfolio before we commit?</summary><p>Yes, if your bank qualifies. We sign an NDA, your team anonymises 12 to 24 months of portfolio history with default events, and we back-test EWS on your own infrastructure. You see which clients it would have flagged, how many months before default and how many false alarms it raised. If the results do not convince your risk committee, you keep the report and the configured criteria.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-rel" style="padding-top:0">
+  <div class="wrap connect">
+    <div><h2 id="h-rel">Related</h2><div class="acts"><a class="btn btn-g btn-s" href="/en/insights/reports">Reports</a><a class="btn btn-g btn-s" href="/en/insights/guides">Guides</a><a class="btn btn-g btn-s" href="/en/insights/ai-statistics">AI statistics</a><a class="btn btn-g btn-s" href="/en/insights/glossary">Glossary</a></div></div>
+    <div class="layer-links">
+      <a href="/en/customers/aofi"><small>CASE STUDY</small>AOFI<span class="arrow">→</span></a>
+      <a href="/en/insights/guides/eu-ai-act"><small>GUIDE</small>EU AI Act guide for regulated institutions<span class="arrow">→</span></a>
+      <a href="/en/insights/reports/bank-ai-readiness-2026"><small>RESEARCH</small>Serbian banks use AI; few can yet run it under control<span class="arrow">→</span></a>
+      <a href="/en/insights/reports/credit-risk-early-warning-serbia-2026"><small>RESEARCH</small>Early warning in credit risk: earlier signals only pay when someone acts on them<span class="arrow">→</span></a>
+      <a href="/en/trust/ai-governance"><small>TRUST</small>AI governance<span class="arrow">→</span></a>
+      <a href="/en/events/learn-and-lead-ai-in-business"><small>EVENT</small>Egzakta Learn and Lead: AI in business<span class="arrow">→</span></a>
+      <a href="/en/insights/everyone-is-investing-in-ai"><small>ARTICLE</small>Everyone Is Investing in AI. Far Fewer Can Show What It Delivered.<span class="arrow">→</span></a>
     </div>
   </div>
 </section>
@@ -177,7 +227,7 @@
       <a class="btn btn-g" href="/en/insights">All articles <span class="arrow">→</span></a>
     </div>
     <div class="ins stagger">
-      <a class="ins-card" href="https://www.egzakta.com/en/press-media/e-leasing-1/" target="_blank" rel="noopener">
+      <a class="ins-card" href="/en/insights/digital-signature-is-not-the-end">
         <span class="ins-img"><img src="../../../assets/img/insights/digital-signature-is-not-the-end.webp" alt="" loading="lazy"></span>
         <span class="ins-meta">Slobodan Vujasinović · July 2026</span>
         <h3>A Digital Signature Is Not the End of the Process</h3>
@@ -212,7 +262,7 @@
   <div class="wrap">
     <div class="foot-cols">
       <div><b>What we do</b><a href="../../../en/what-we-do/consulting/index.html">Consulting</a><a href="../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/what-we-do/ai-lab">AI Lab</a><a href="../../../en/what-we-do/infrastructure/index.html">AI Infrastructure</a></div>
-      <div><b>Company</b><a href="../../../en/about/index.html">About Egzakta</a><a href="../../../en/trust/index.html">Trust centre</a><a href="/en/careers">Careers</a><a href="../../../en/contact/index.html">Contact</a></div>
+      <div><b>Company</b><a href="../../../en/about/index.html">About Egzakta</a><a href="/en/about/leadership">Leadership</a><a href="/en/customers">Clients</a><a href="../../../en/trust/index.html">Trust centre</a><a href="/en/careers">Careers</a><a href="/en/about/press">Press</a><a href="../../../en/contact/index.html">Contact</a></div>
       <div><b>Offices</b><span>Belgrade · Novi Sad · Ljubljana · Amsterdam · Dubai</span></div>
       <div><b>Egzakta d.o.o.</b><span>Concept design, December 2026. Console answers are written from the site's own content.</span></div>
     </div>
@@ -220,6 +270,7 @@
       <span class="mono">ISO certified</span>
       <span class="iso-chip">42001</span><span class="iso-chip">27001</span><span class="iso-chip">27701</span><span class="iso-chip">22301</span><span class="iso-chip">20000-1</span><span class="iso-chip">9001</span><a href="/en/trust/certifications">+6 more →</a>
     </div>
+    <div class="foot-legal"><a href="/en/legal/privacy">Privacy</a><a href="/en/legal/cookies">Cookies</a><a href="/en/legal/terms">Terms</a><a href="/en/legal/accessibility">Accessibility</a><a href="/en/legal/impressum">Impressum</a></div>
   </div>
 </footer>
 

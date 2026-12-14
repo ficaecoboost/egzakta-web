@@ -13,7 +13,12 @@
 <link rel="stylesheet" href="../../../assets/css/pages.css">
 </head>
 <!-- Shared parts (menu, footer, console) are copied into every page; change them in all pages together.
-     Product page template. Copy: egzakta.com/en/ews/ first; structure, fit, offer and related links from the Lovable relaunch. -->
+     Product page template. Copy: egzakta.com/en/ews/, plus the Lovable relaunch /en/products/ews (source rule of 14 Dec 2026:
+     Lovable's extra text is added); structure, fit, offer and related links from Lovable.
+     Added from Lovable: the NPL line under the problem, dashboards for the risk committee and the data sources (core banking, CRM, ERP,
+     DWH, external registries) in "What you get", the FAQ with its visible answers, related links (EU AI Act guide, AI governance,
+     the early warning report, the EWS event, the EWS proof offer). No contradictions with egzakta.com.
+     Left out: Lovable's photo (stock dashboard) and newsletter form; its "In production" heading is empty there. -->
 <body class="pg pg-product" data-home="../../../index.html">
 <nav class="nav" aria-label="Main">
   <div class="wrap">
@@ -63,7 +68,8 @@
 <section class="band sec" aria-labelledby="h-signal">
   <div class="wrap">
     <div class="sec-head"><h2 id="h-signal">Credit risk does not appear suddenly.</h2>
-      <p class="lead">The signals are there weeks or months before a loan becomes non-performing: in financial statements, repayment behaviour, court registry entries and market data. In most institutions, those signals exist in separate systems, reviewed on separate cycles, by separate teams. By the time they are connected, the intervention window has closed.</p></div>
+      <p class="lead">The signals are there weeks or months before a loan becomes non-performing: in financial statements, repayment behaviour, court registry entries and market data. In most institutions, those signals exist in separate systems, reviewed on separate cycles, by separate teams. By the time they are connected, the intervention window has closed.</p>
+      <p>NPL ratios across the region are close to record lows, which is exactly when early signals are easiest to miss.</p></div>
     <div class="signals stagger">
       <div><b>Financial statements</b><small>own system, own cycle</small></div>
       <div><b>Repayment behaviour</b><small>own system, own cycle</small></div>
@@ -89,7 +95,8 @@
 <section class="band sec" aria-labelledby="h-get">
   <div class="wrap connect">
     <div><h2 id="h-get">What you get</h2>
-      <p>The system adapts to the institution's own risk criteria and integrates with existing core banking and CRM systems. The full audit trail of every assessment and decision is recorded as it happens.</p></div>
+      <p>The system adapts to the institution's own risk criteria and integrates with existing core banking and CRM systems. The full audit trail of every assessment and decision is recorded as it happens.</p>
+      <p>Data sources include core banking, CRM, ERP, DWH and external registries. KVARK supports AI signal scoring and predictive risk modelling.</p></div>
     <ul class="tick-list">
       <li>Continuous, automated monitoring of risk indicators across the full credit portfolio</li>
       <li>Immediate alerts when indicators cross defined thresholds</li>
@@ -97,7 +104,8 @@
       <li>Full audit trail of every assessment and decision</li>
       <li>Configurable risk criteria tailored to the institution's own assessment model</li>
       <li>Integration with existing core banking and CRM systems</li>
-      <li>AI-assisted signal scoring and predictive NPL detection through KVARK integration</li>
+      <li>AI-assisted signal scoring and predictive NPL detection through KVARK integration, on your servers</li>
+      <li>Dashboards for the risk committee</li>
     </ul>
   </div>
 </section>
@@ -130,6 +138,17 @@
   <div class="wrap pb-frame" data-par><img class="pb-img" src="../../../assets/img/photos/office/desk-plant.webp" alt="" loading="lazy"></div>
 </div>
 
+<section class="band sec" aria-labelledby="h-faq">
+  <div class="wrap faq">
+    <div><h2 id="h-faq">Questions about EWS</h2></div>
+    <div>
+      <details><summary>Does our data leave the bank?</summary><p>No. EWS and the back-test run on your infrastructure, on anonymised data.</p></details>
+      <details><summary>Can we use our own risk criteria?</summary><p>Yes. Indicators and thresholds follow your assessment model.</p></details>
+      <details><summary>Does EWS make credit decisions?</summary><p>No. It flags and scores; your analysts decide, and each decision is recorded.</p></details>
+    </div>
+  </div>
+</section>
+
 <section class="band sec" aria-labelledby="h-rel">
   <div class="wrap connect">
     <div><h2 id="h-rel">Related products and industries</h2>
@@ -142,6 +161,11 @@
       <a href="/en/products/legal-collection"><small>PRODUCT</small>Legal &amp; late collection<span class="arrow">→</span></a>
       <a href="/en/industries/financial-institutions"><small>INDUSTRY</small>Financial institutions<span class="arrow">→</span></a>
       <a href="/en/customers/aofi"><small>CASE STUDY</small>AOFI<span class="arrow">→</span></a>
+      <a href="/en/insights/guides/eu-ai-act"><small>GUIDE</small>EU AI Act guide for regulated institutions<span class="arrow">→</span></a>
+      <a href="/en/trust/ai-governance"><small>GUIDE</small>AI governance<span class="arrow">→</span></a>
+      <a href="/en/insights/reports/credit-risk-early-warning-serbia-2026"><small>REPORT</small>Early warning in credit risk: earlier signals only pay when someone acts on them<span class="arrow">→</span></a>
+      <a href="/en/events/learn-and-lead-ews"><small>EVENT</small>Egzakta Learn and Lead: EWS, the most expensive moment is when there is no warning<span class="arrow">→</span></a>
+      <a href="/en/offers/ews-portfolio-proof"><small>START HERE</small>EWS proof on your portfolio<span class="arrow">→</span></a>
     </div>
   </div>
 </section>
@@ -159,7 +183,7 @@
   <div class="wrap">
     <div class="foot-cols">
       <div><b>What we do</b><a href="../../../en/what-we-do/consulting/index.html">Consulting</a><a href="../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/what-we-do/ai-lab">AI Lab</a><a href="../../../en/what-we-do/infrastructure/index.html">AI Infrastructure</a></div>
-      <div><b>Company</b><a href="../../../en/about/index.html">About Egzakta</a><a href="../../../en/trust/index.html">Trust centre</a><a href="/en/careers">Careers</a><a href="../../../en/contact/index.html">Contact</a></div>
+      <div><b>Company</b><a href="../../../en/about/index.html">About Egzakta</a><a href="/en/about/leadership">Leadership</a><a href="/en/customers">Clients</a><a href="../../../en/trust/index.html">Trust centre</a><a href="/en/careers">Careers</a><a href="/en/about/press">Press</a><a href="../../../en/contact/index.html">Contact</a></div>
       <div><b>Offices</b><span>Belgrade · Novi Sad · Ljubljana · Amsterdam · Dubai</span></div>
       <div><b>Egzakta d.o.o.</b><span>Concept design, December 2026. Console answers are written from the site's own content.</span></div>
     </div>
@@ -167,6 +191,7 @@
       <span class="mono">ISO certified</span>
       <span class="iso-chip">42001</span><span class="iso-chip">27001</span><span class="iso-chip">27701</span><span class="iso-chip">22301</span><span class="iso-chip">20000-1</span><span class="iso-chip">9001</span><a href="/en/trust/certifications">+6 more →</a>
     </div>
+    <div class="foot-legal"><a href="/en/legal/privacy">Privacy</a><a href="/en/legal/cookies">Cookies</a><a href="/en/legal/terms">Terms</a><a href="/en/legal/accessibility">Accessibility</a><a href="/en/legal/impressum">Impressum</a></div>
   </div>
 </footer>
 

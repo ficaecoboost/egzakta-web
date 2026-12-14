@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Security | Egzakta</title>
+<meta name="description" content="How Egzakta secures KVARK, TubeIQ and the systems we deliver: certified management systems, access and logging, incident response and vulnerability disclosure.">
+<link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../assets/css/style.css">
+<link rel="stylesheet" href="../../../assets/css/pages.css">
+</head>
+<!-- Shared parts (menu, footer, console) are copied into every page; change them in all pages together.
+     Copy: Lovable relaunch /en/trust/security (the page exists only there), as published on 14 Dec 2026.
+     Changes: "Write to office@egzakta." completed to office@egzakta.com (the address the same paragraph gives); the closing button says "Request the documents" (the label in Lovable's data; the rendered page showed "Book a conversation").
+     Left out: the empty "Penetration testing" section (no text on Lovable); in the first FAQ answer the sentence "ISO/IEC 27701 and ISO 22301 expired on 3 October 2026; renewed PDFs are pending." (contradicts the Certifications page and the footer, which show 12 current certificates; question for Filip);
+     the link to /.well-known/security.txt (the file does not exist on this site yet; the sentence stays as plain text); Lovable's "Guide" menu, newsletter and footer; ?interest= query strings on contact links.
+     Photos: hero scene/keyboard-light (the egzakta.com picture Lovable uses), strip office/team-computers-wide. -->
+<body class="pg pg-trust-sub" data-home="../../../index.html">
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="../../../index.html" aria-label="Egzakta home">
+      <svg viewBox="0 0 425.24 83.51" fill="currentColor" aria-hidden="true"><polygon points="83.51 0 45.93 0 45.93 16.7 83.51 16.7 83.51 33.41 16.7 33.41 16.7 16.7 37.58 16.7 37.58 0 0 0 0 83.51 75.16 83.51 75.16 66.81 16.7 66.81 16.7 50.11 83.51 50.11 83.51 83.51 100.21 83.51 100.21 0 83.51 0"/><path d="M138.46,44.94v6.37h25.5v6.37h-31.880v-31.87h31.88v6.37h-25.5v6.37h25.5v6.38h-25.5Z"/><path d="M209.42,57.69h-25.5c-4.25,0-6.380-2.12-6.38-6.37v-19.13c0-4.25,2.12-6.37,6.38-6.37h25.5v6.37h-25.5v19.13h19.12v-6.37h-6.37v-6.38h12.75v19.13Z"/><path d="M254.06,57.69h-31.88l19.13-25.5h-19.13v-6.37h31.88l-19.13,25.5h19.13v6.37Z"/><path d="M275.29,54.51l-1.2,3.19h-7.27l12.75-31.87h6.37l12.75,31.87h-7.47l-1.2-3.19h-14.74ZM287.64,48.13l-4.88-12.75-4.98,12.75h9.86Z"/><path d="M311.46,57.69v-31.87h6.37v12.75l16.24-12.75h9.26l-19.13,16.34,19.13,15.54h-9.36l-16.14-12.75v12.75h-6.37Z"/><path d="M353.79,25.82h31.88v6.37h-12.75v25.5h-6.37v-25.5h-12.75v-6.37Z"/><path d="M401.83,54.51l-1.2,3.19h-7.27l12.75-31.87h6.37l12.75,31.87h-7.47l-1.2-3.19h-14.74ZM414.18,48.13l-4.88-12.75-4.98,12.75h9.86Z"/></svg>
+    </a>
+    <div class="links"><a href="../../../index.html#consulting">What we do</a><a href="../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/industries">Industries</a><a href="/en/insights">Insights</a><a href="/en/about">About</a></div>
+    <div class="nav-acts">
+      <button class="ask" data-open type="button" aria-label="Ask Egzakta"><span class="dot"></span><span class="t">Ask Egzakta</span><span class="kbd">Ctrl K</span></button>
+      <a class="btn btn-p btn-s" href="../../../en/contact/index.html">Book a conversation</a>
+    </div>
+    <button class="burger" id="burger" type="button" aria-label="Open menu">≡</button>
+  </div>
+</nav>
+
+<main id="top">
+<section class="band" aria-labelledby="h1">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../../../index.html">Home</a>/<a href="/en/trust">Trust and compliance</a>/<span aria-current="page">Security</span></nav>
+    <div class="split">
+      <div>
+        <span class="kicker">TRUST AND COMPLIANCE · SECURITY</span>
+        <h1 id="h1">How we secure what we build, and what you can check for yourself.</h1>
+        <p class="lead">Your CISO will ask how we protect the systems we deliver and how we reach them ourselves. This page answers in the order a security review asks: what is certified, how we build software, who can reach what, what happens in an incident and how to report a vulnerability.</p>
+      </div>
+      <figure class="ph"><img src="../../../assets/img/photos/scene/keyboard-light.webp" alt="Hands typing on a backlit keyboard"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-deliver" style="padding-top:0">
+  <div class="wrap ed-split">
+    <h2 id="h-deliver">How we secure what we deliver</h2>
+    <div class="f-text"><p>Security starts with where a system runs and who can reach it. KVARK runs on your premises by default and can operate fully air-gapped, so documents, prompts, logs and outputs stay on servers you control, and Egzakta keeps no copy of them. Every system we deliver works within the access rights you set and records what users do in it.</p><p>Our engineers reach your environment only to install, update and support what we delivered, with the access you grant and under your contract and data processing agreement.</p></div>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-cert" style="padding-top:0">
+  <div class="wrap ai-cert">
+    <div class="sec-head" style="margin-bottom:0">
+      <h2 id="h-cert">Certified, and audited every year</h2>
+      <p>ISO/IEC 27001:2022, held by EGZAKTA d.o.o. BEOGRAD.</p>
+      <div class="acts"><a class="btn btn-g" href="/en/trust/certifications">See what each certificate means for you <span class="arrow">→</span></a></div>
+    </div>
+    <div class="scope">
+      <small>CONSULTING SERVICES, INCLUDING</small>
+      <ul>
+        <li>Business Strategy</li>
+        <li>Business Development and Business Improvement</li>
+        <li>Investment Strategy</li>
+        <li>Go-To-Market Strategies</li>
+        <li>Audit and Financial Consulting</li>
+        <li>Cost Efficiency &amp; Integrated Business Planning</li>
+        <li>Finance restructuring and Investment projects</li>
+        <li>IT Consulting (including IT Strategy, Systems integration, Enterprise architecture, Software management, IT Security)</li>
+        <li>Outsourced CxO functions and Services</li>
+        <li>M&amp;A</li>
+        <li>Management Consulting (directing the company, benchmark comparisons, market entry feasibility, optimizing organizational structures, IT components, personnel team restructuring, asset management, opportunity costs)</li>
+        <li>Sales Consulting</li>
+        <li>Marketing Consulting and Planning</li>
+        <li>Brand Consulting</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-build" style="padding-top:0">
+  <div class="wrap ed-split">
+    <h2 id="h-build">How we build software</h2>
+    <div class="f-text"><p>TubeIQ BPM and eDocumentus are built by Solutions, and KVARK AI Lab, so the code that runs in your institution is ours and we answer for it. Changes to the systems we run for you go through defined processes for requests, incidents and changes, audited under ISO/IEC 20000-1.</p><p>In an air-gapped deployment nothing goes in or out unless your own team moves it, and that includes our updates.</p></div>
+  </div>
+</section>
+
+<div class="band pstrip" aria-hidden="true">
+  <div class="wrap pb-frame" data-par><img class="pb-img" src="../../../assets/img/photos/office/team-computers-wide.webp" alt="" loading="lazy"></div>
+</div>
+
+<section class="band sec" aria-labelledby="h-access" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-access">Access and logging in KVARK and TubeIQ</h2></div>
+    <div class="two-lists stagger">
+      <div><h3>KVARK</h3><p>KVARK takes its permissions from your systems, so nobody sees through the assistant what they could not open directly. Every prompt, answer and agent action is logged with the user and the sources used, in a tamper-evident audit trail on your servers, and each answer shows the source it came from. The logs stay under your retention policy, and deployers of high-risk systems keep them for at least six months under Article 26 of the EU AI Act. Single sign-on with Microsoft Entra ID, role-based access control, and permissions from Active Directory / LDAP groups.</p></div>
+      <div><h3>TubeIQ BPM and eDocumentus</h3><p>Access is role-based, so each person sees and does only what their role allows. Every step of a process is recorded as it happens, and documents keep their versions, change history, retention rules and audit log, so an auditor can follow a decision from the request to the archive. TubeIQ BPM and eDocumentus have their own role-based access control and connect to the client’s IAM where configured.</p></div>
+    </div>
+    <p class="holder">Who at Egzakta can reach your environment, and on what terms, is on the <a href="/en/trust/data-protection">Data protection</a> page.</p>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-wrong" style="padding-top:0">
+  <div class="wrap ed-split">
+    <h2 id="h-wrong">When something goes wrong</h2>
+    <div class="f-text"><p>Report security incidents by email to <a href="mailto:office@egzakta.com">office@egzakta.com</a>. For the website, the first response is within 48 hours. For products, support and response times are set in each client’s SLA, up to 24×7. Clients are notified of incidents affecting their data within 48 hours.</p></div>
+  </div>
+</section>
+
+<section class="band sec" id="report-a-vulnerability" aria-labelledby="h-vuln" style="padding-top:0;scroll-margin-top:72px">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-vuln">Report a vulnerability</h2>
+      <p>Report security incidents by email to office@egzakta.com. If you believe you have found a security vulnerability in egzakta.com, KVARK, TubeIQ BPM, eDocumentus or another Egzakta product, tell us privately before you tell anyone else. Write to <a href="mailto:office@egzakta.com">office@egzakta.com</a>. Our security contact is also published in machine-readable form at /.well-known/security.txt, as RFC 9116 describes.</p></div>
+    <div class="two-lists stagger">
+      <div><h3>What helps us act quickly</h3><ul class="checks"><li>the product, URL or component, and the version if you know it</li><li>the steps to reproduce the issue</li><li>what an attacker could do with it</li><li>how we can reach you</li></ul></div>
+      <div><h3>What we ask of you</h3><ul class="checks"><li>do not access, change or delete data that is not yours</li><li>do not slow down or disrupt our services for other users</li><li>give us reasonable time to fix the issue before you publish anything</li></ul></div>
+    </div>
+    <div class="acts"><a class="btn btn-p" href="mailto:office@egzakta.com">Report a vulnerability <span class="arrow">→</span></a></div>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-faq" style="padding-top:0">
+  <div class="wrap faq">
+    <div><h2 id="h-faq">Questions</h2></div>
+    <div>
+      <details><summary>Is Egzakta certified to ISO/IEC 27001?</summary><p>Yes. Our information security is certified to ISO/IEC 27001 and audited annually by an external certification body. See the <a href="/en/trust/certifications">Certifications</a> page for current certificates.</p></details>
+      <details><summary>Can Egzakta staff see our data in KVARK?</summary><p>Not unless you let them. KVARK runs on your premises by default, takes its permissions from your systems and keeps prompts, logs and outputs on your servers. Our engineers get in only to install, update and support it, with the access you grant and under your contract and data processing agreement.</p></details>
+      <details><summary>What does KVARK log?</summary><p>Every prompt, answer and agent action, with the user and the sources used, in a tamper-evident audit trail on your servers. You set the retention period, and for high-risk systems the EU AI Act asks deployers to keep logs for at least six months (Article 26).</p></details>
+      <details><summary>How quickly will you tell us about a data breach?</summary><p>We notify you within 48 hours, so you can meet your own 72-hour deadline under GDPR Article 33.</p></details>
+      <details><summary>How do I report a vulnerability?</summary><p>Tell us privately, through the contact published on this page and in /.well-known/security.txt, with what you found, how to reproduce it and how to reach you. Please give us reasonable time to fix it before you publish anything.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-src" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-src">Sources</h2></div>
+    <nav class="layer-links" aria-label="Sources">
+      <a href="/en/trust/certifications"><small>EGZAKTA</small><span>Certifications: the current ISO certificates and what each one covers</span><span class="arrow">→</span></a>
+      <a href="/en/trust/data-protection"><small>EGZAKTA</small><span>Data protection and contracts: deployment options, access to your environment and the data processing agreement</span><span class="arrow">→</span></a>
+      <a href="https://artificialintelligenceact.eu/article/26/" target="_blank" rel="noopener"><small>EU AI ACT</small><span>Article 26, on log retention by deployers of high-risk systems</span><span class="arrow">↗</span></a>
+      <a href="https://gdpr-info.eu/art-33-gdpr/" target="_blank" rel="noopener"><small>GDPR</small><span>Article 33, on notifying a personal data breach within 72 hours</span><span class="arrow">↗</span></a>
+      <a href="https://www.rfc-editor.org/rfc/rfc9116" target="_blank" rel="noopener"><small>IETF</small><span>RFC 9116, A File Format to Aid in Security Vulnerability Disclosure</span><span class="arrow">↗</span></a>
+    </nav>
+  </div>
+</section>
+
+<section class="band" id="contact" style="padding-top:0">
+  <div class="wrap close">
+    <div><h2>Take the evidence to your security review.</h2><p style="margin-top:16px;max-width:52ch">Ask for the documents your security and legal teams review before a pilot: certificate copies, the standard contract, the data processing agreement and the pilot terms.</p></div>
+    <div style="justify-self:end"><a class="btn btn-g" href="/en/contact">Request the documents <span class="arrow">→</span></a></div>
+  </div>
+</section>
+</main>
+
+<footer class="band site-foot" style="padding-block:56px 40px">
+  <div class="wrap">
+    <div class="foot-cols">
+      <div><b>What we do</b><a href="../../../en/what-we-do/consulting/index.html">Consulting</a><a href="../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/what-we-do/ai-lab">AI Lab</a><a href="../../../en/what-we-do/infrastructure/index.html">AI Infrastructure</a></div>
+      <div><b>Company</b><a href="../../../en/about/index.html">About Egzakta</a><a href="/en/about/leadership">Leadership</a><a href="/en/customers">Clients</a><a href="../../../en/trust/index.html">Trust centre</a><a href="/en/careers">Careers</a><a href="/en/about/press">Press</a><a href="../../../en/contact/index.html">Contact</a></div>
+      <div><b>Offices</b><span>Belgrade · Novi Sad · Ljubljana · Amsterdam · Dubai</span></div>
+      <div><b>Egzakta d.o.o.</b><span>Concept design, December 2026. Console answers are written from the site's own content.</span></div>
+    </div>
+    <div class="foot-iso">
+      <span class="mono">ISO certified</span>
+      <span class="iso-chip">42001</span><span class="iso-chip">27001</span><span class="iso-chip">27701</span><span class="iso-chip">22301</span><span class="iso-chip">20000-1</span><span class="iso-chip">9001</span><a href="/en/trust/certifications">+6 more →</a>
+    </div>
+    <div class="foot-legal"><a href="/en/legal/privacy">Privacy</a><a href="/en/legal/cookies">Cookies</a><a href="/en/legal/terms">Terms</a><a href="/en/legal/accessibility">Accessibility</a><a href="/en/legal/impressum">Impressum</a></div>
+  </div>
+</footer>
+
+<div class="con" id="con" hidden role="dialog" aria-modal="true" aria-label="Ask Egzakta">
+  <div class="box">
+    <form id="qf"><span class="dot"></span><input id="qi" autocomplete="off" placeholder="Ask about Egzakta, KVARK, your data…" aria-label="Your question"><span class="kbd">Esc</span></form>
+    <div class="sug" id="sug"></div>
+    <div class="ans" id="ans" hidden></div>
+    <div class="note">Concept: answers come from egzakta.com content. A live version would run on KVARK.</div>
+  </div>
+</div>
+
+<div class="sheet" id="sheet" hidden>
+  <button class="burger" id="closeSheet" type="button" aria-label="Close menu" style="display:block">✕</button>
+  <a href="../../../index.html#consulting">What we do</a><a href="../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/industries">Industries</a><a href="/en/insights">Insights</a><a href="/en/about">About</a>
+  <a class="btn btn-p" href="../../../en/contact/index.html">Book a conversation <span class="arrow">→</span></a>
+</div>
+
+<script src="../../../assets/js/main.js" defer></script>
+</body>
+</html>

@@ -19,7 +19,14 @@
      Visual pass 10 Dec 2026 (light bands removed later that day; photos now dissolve into the background): a photo strip after the hero (office/meeting-laptop).
      11 Dec 2026 (Filip): the hero is the Consulting room from the doors page; the page follows the five-part order of the four layer pages
      (Our services, How we work, Proof, AI consulting and right fit, How it connects), then "Most strategies stop at the handover" and the close.
-     "What institutions bring us in for" and "All consulting services" were taken out; "~70%" is now "70%". -->
+     "What institutions bring us in for" and "All consulting services" were taken out; "~70%" is now "70%".
+     14 Dec 2026 (group C; Filip's source rule of that day: Lovable is the content reference): both put back from the Lovable relaunch
+     (https://egzakta-relaunch.lovable.app/en/what-we-do/consulting) as plain sections, so the hero, the room, the transition and the five parts stay as they were:
+     "All consulting services" (Lovable's 18 services, then its "Also in this layer" list of the eight service areas) right after "Our services", linking the
+     consulting subpages, and "What institutions bring us in for" (AOFI, a leading EU bank, AI readiness) right after "Proof". Lovable gives the AOFI sentence twice; once here.
+     Then (lead's answer, 14 Dec 2026) the rest of Lovable's Consulting page, after the existing sections and before the closing call: "What every strategy we write
+     has to cover", the four questions with Lovable's answers (.faq, answers open on click as on every page), and the related-links block ("Related pages"; its
+     "Also in this layer" part is already in "All consulting services", so it is not repeated). pages.css: .layer-links.two puts those links in two columns. -->
 <body class="pg pg-consulting" data-home="../../../index.html">
 <nav class="nav" aria-label="Main">
   <div class="wrap">
@@ -77,6 +84,43 @@
   </div>
 </section>
 
+<section class="band sec" id="all-services" aria-labelledby="h-all">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-all">All consulting services</h2></div>
+    <ol class="svc-index">
+      <li><small>01</small><a href="/en/offers/ai-readiness-assessment">AI readiness and transformation<span class="arrow">→</span></a></li>
+      <li><small>02</small><a href="/en/what-we-do/consulting/strategy">Business strategy<span class="arrow">→</span></a></li>
+      <li><small>03</small><a href="/en/what-we-do/consulting/it-strategy">IT strategy<span class="arrow">→</span></a></li>
+      <li><small>04</small><a href="https://ithc.egzakta.com" target="_blank" rel="noopener">IT Health Check<span class="arrow">↗</span></a></li>
+      <li><small>05</small><a href="/en/what-we-do/consulting/organisational-design">Organisational design<span class="arrow">→</span></a></li>
+      <li><small>06</small><a href="/en/what-we-do/consulting/transformation">Restructuring and transformation<span class="arrow">→</span></a></li>
+      <li><small>07</small><a href="/en/what-we-do/consulting/digital-transformation">Digital transformation<span class="arrow">→</span></a></li>
+      <li><small>08</small><a href="/en/what-we-do/consulting/financial-planning">Financial planning and analysis<span class="arrow">→</span></a></li>
+      <li><small>09</small><a href="/en/what-we-do/consulting/cost-management">Cost management<span class="arrow">→</span></a></li>
+      <li><small>10</small><a href="/en/what-we-do/consulting/product-development">Product development<span class="arrow">→</span></a></li>
+      <li><small>11</small><a href="/en/what-we-do/consulting/supply-chain">Supply chain<span class="arrow">→</span></a></li>
+      <li><small>12</small><a href="/en/what-we-do/consulting/due-diligence">Due diligence<span class="arrow">→</span></a></li>
+      <li><small>13</small><a href="/en/what-we-do/consulting/m-and-a">Mergers and acquisitions<span class="arrow">→</span></a></li>
+      <li><small>14</small><a href="/en/what-we-do/consulting/business-plan">Business plan<span class="arrow">→</span></a></li>
+      <li><small>15</small><a href="/en/what-we-do/consulting/go-to-market">Go-to-market strategy<span class="arrow">→</span></a></li>
+      <li><small>16</small><a href="/en/what-we-do/consulting/sales-efficiency">Sales efficiency<span class="arrow">→</span></a></li>
+      <li><small>17</small><a href="/en/what-we-do/consulting/production-operations">Production operations<span class="arrow">→</span></a></li>
+      <li><small>18</small><a href="/en/what-we-do/consulting/operations">Business analysis and PMO<span class="arrow">→</span></a></li>
+    </ol>
+    <h3 id="h-areas" style="margin:56px 0 4px">Also in this layer</h3>
+    <ul class="svc-index" aria-labelledby="h-areas">
+      <li><a href="/en/what-we-do/consulting/strategy">Business, operational and AI strategy<span class="arrow">→</span></a></li>
+      <li><a href="/en/what-we-do/consulting/it-strategy">IT, data and AI strategy<span class="arrow">→</span></a></li>
+      <li><a href="/en/what-we-do/consulting/transformation">Restructuring and transformation<span class="arrow">→</span></a></li>
+      <li><a href="/en/what-we-do/consulting/digital-transformation">Digital transformation<span class="arrow">→</span></a></li>
+      <li><a href="/en/what-we-do/consulting/m-and-a">M&amp;A, due diligence and business plans<span class="arrow">→</span></a></li>
+      <li><a href="/en/what-we-do/consulting/finance">Finance, cost and risk<span class="arrow">→</span></a></li>
+      <li><a href="/en/what-we-do/consulting/operations">Organisation and operations<span class="arrow">→</span></a></li>
+      <li><a href="/en/what-we-do/consulting/growth">Growth and go-to-market<span class="arrow">→</span></a></li>
+    </ul>
+  </div>
+</section>
+
 <section class="band sec" id="how-we-work" aria-labelledby="h-method">
   <div class="wrap">
     <div class="sec-head"><p class="room-tag"><i aria-hidden="true"></i>How we work</p><h2 id="h-method">Engagement method</h2></div>
@@ -105,6 +149,17 @@
           <div><span>Risk, compliance and internal control</span><i style="width:14.3%"></i><b>2</b></div>
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-bring">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-bring">What institutions bring us in for</h2></div>
+    <div class="stories">
+      <article><div><h3>Growth strategies for exporters</h3><p>For AOFI, Serbia's export credit agency, we wrote growth, go-to-market and business strategies for 15 exporting companies. Export revenue rose 27% from 2022 to 2023, and none of the 15 had a non-performing loan.</p></div><b class="big">27%</b></article>
+      <article><div><h3>An IT strategy ready for the regulator's audit</h3><p>For a leading EU bank, we aligned the business, IT and investment strategies and prepared both the strategy and the people who own it for a regulatory audit.</p></div></article>
+      <article><div><h3>AI readiness before the first pilot</h3><p>A maturity assessment across strategy, governance and skills ends in a short list of use cases, each with a measured baseline, an owner and a budget line, so the pilot that follows has a reason to reach production.</p></div></article>
     </div>
   </div>
 </section>
@@ -178,9 +233,62 @@
 </section>
 </div>
 
+<section class="band sec" aria-labelledby="h-cover">
+  <div class="wrap ed-split">
+    <div><h2 id="h-cover">What every strategy we write has to cover</h2>
+      <p style="color:var(--mute)">One methodology runs through the business, IT and AI strategies, tailored to your industry, its standards and its regulation:</p></div>
+    <ul class="tick-list">
+      <li>a vision, a mission and goals that can be measured</li>
+      <li>the internal and external picture: strengths, weaknesses, opportunities and threats</li>
+      <li>your market, clients, competitors and other stakeholders</li>
+      <li>the strategic options, weighed against each other, and the one you choose</li>
+      <li>a plan with activities, resources and dates</li>
+      <li>the link to the functional strategies in finance, HR and marketing</li>
+      <li>indicators that show whether the plan is working, reviewed as the market moves</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-faq" style="padding-top:0">
+  <div class="wrap faq">
+    <div><h2 id="h-faq">Questions</h2></div>
+    <div>
+      <details><summary>Is Egzakta a consulting firm or an AI company?</summary><p>An AI company with consulting as the way in. Egzakta started in 2006, became a management consulting firm in 2016 and then built every layer its clients needed: process software from 2021, the AI Lab from 2023, LM TEK in 2024 and KVARK in 2025. Consulting is the entry point, because AI first needs a decision about what it is for.</p></details>
+      <details><summary>What is an AI readiness assessment and how long does it take?</summary><p>Four weeks. We measure your readiness across strategy, processes, data, infrastructure, regulation and people, score candidate use cases on value, feasibility and regulatory risk, and give you a prioritised roadmap with costs and a board presentation. It has a fixed scope and a fixed fee, and if you go ahead with us, the fee is credited against implementation.</p></details>
+      <details><summary>Why do AI pilots fail to reach production, and why digitise processes first?</summary><p>Pilots usually stall for three reasons: the process underneath is not digitised, the data cannot leave the building, and nobody owns the cost after the pilot. AI needs structured processes and data to produce results you can trust. Solutions puts requests, decisions and documents into recorded workflows, which gives KVARK something reliable to work on and your auditors something to check.</p></details>
+      <details><summary>How do we start working with Egzakta?</summary><p>With one defined step. You can benchmark your IT yourself in the IT Health Check, with the first dimension free. Or choose a fixed-scope offer: a four-week AI readiness assessment, a six-week KVARK pilot, a three-week EU AI Act readiness review or, for qualified banks, an EWS proof on your portfolio. If you are unsure, book a 30-minute conversation with a partner.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-rel" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-rel">Related pages</h2></div>
+    <div class="layer-links two">
+      <a href="../../../en/what-we-do/solutions/index.html"><small>BEFORE KVARK</small>Solutions<span class="arrow">→</span></a>
+      <a href="../../../en/what-we-do/infrastructure/index.html"><small>BENEATH KVARK</small>AI Infrastructure<span class="arrow">→</span></a>
+      <a href="../../../en/what-we-do/kvark/index.html"><small>RELATED</small>KVARK platform<span class="arrow">→</span></a>
+      <a href="/en/products"><small>RELATED</small>Products<span class="arrow">→</span></a>
+      <a href="/en/industries"><small>RELATED</small>Industries<span class="arrow">→</span></a>
+      <a href="/en/what-we-do"><small>RELATED</small>What we do<span class="arrow">→</span></a>
+      <a href="/en/industries/financial-institutions"><small>INDUSTRY</small>Financial institutions<span class="arrow">→</span></a>
+      <a href="/en/industries/public-sector"><small>INDUSTRY</small>Public sector<span class="arrow">→</span></a>
+      <a href="/en/customers/aofi"><small>CASE STUDY</small>AOFI<span class="arrow">→</span></a>
+      <a href="/en/insights/guides/pifc"><small>GUIDE</small>Public internal financial control (PIFC) guide<span class="arrow">→</span></a>
+      <a href="/en/trust"><small>TRUST</small>Trust and compliance<span class="arrow">→</span></a>
+      <a href="/en/trust/certifications"><small>TRUST</small>Certifications<span class="arrow">→</span></a>
+      <a href="/en/about/facts"><small>COMPANY</small>Egzakta facts<span class="arrow">→</span></a>
+      <a href="/en/offers/ai-readiness-assessment"><small>START HERE</small>AI readiness assessment<span class="arrow">→</span></a>
+      <a href="https://ithc.egzakta.com" target="_blank" rel="noopener"><small>START HERE</small>ithc.egzakta.com<span class="arrow">↗</span></a>
+      <a href="/en/offers"><small>START HERE</small>Ways to start<span class="arrow">→</span></a>
+      <a href="/en/faq"><small>START HERE</small>FAQ<span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
 <section class="band" id="contact">
   <div class="wrap close">
-    <div><h2>Tell us what has to change.</h2><p style="margin-top:16px;max-width:52ch">Around 70% of our work comes from returning or referred clients.</p></div>
+    <div><h2>Tell us what has to change.</h2><p style="margin-top:16px;max-width:52ch">70% of our work comes from returning or referred clients.</p></div>
     <div style="justify-self:end"><a class="btn btn-g" href="../../../en/contact/index.html">Book a conversation <span class="arrow">→</span></a></div>
   </div>
 </section>
@@ -191,7 +299,7 @@
   <div class="wrap">
     <div class="foot-cols">
       <div><b>What we do</b><a href="../../../en/what-we-do/consulting/index.html">Consulting</a><a href="../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/what-we-do/ai-lab">AI Lab</a><a href="../../../en/what-we-do/infrastructure/index.html">AI Infrastructure</a></div>
-      <div><b>Company</b><a href="../../../en/about/index.html">About Egzakta</a><a href="../../../en/trust/index.html">Trust centre</a><a href="/en/careers">Careers</a><a href="../../../en/contact/index.html">Contact</a></div>
+      <div><b>Company</b><a href="../../../en/about/index.html">About Egzakta</a><a href="/en/about/leadership">Leadership</a><a href="/en/customers">Clients</a><a href="../../../en/trust/index.html">Trust centre</a><a href="/en/careers">Careers</a><a href="/en/about/press">Press</a><a href="../../../en/contact/index.html">Contact</a></div>
       <div><b>Offices</b><span>Belgrade · Novi Sad · Ljubljana · Amsterdam · Dubai</span></div>
       <div><b>Egzakta d.o.o.</b><span>Concept design, December 2026. Console answers are written from the site's own content.</span></div>
     </div>
@@ -199,6 +307,7 @@
       <span class="mono">ISO certified</span>
       <span class="iso-chip">42001</span><span class="iso-chip">27001</span><span class="iso-chip">27701</span><span class="iso-chip">22301</span><span class="iso-chip">20000-1</span><span class="iso-chip">9001</span><a href="/en/trust/certifications">+6 more →</a>
     </div>
+    <div class="foot-legal"><a href="/en/legal/privacy">Privacy</a><a href="/en/legal/cookies">Cookies</a><a href="/en/legal/terms">Terms</a><a href="/en/legal/accessibility">Accessibility</a><a href="/en/legal/impressum">Impressum</a></div>
   </div>
 </footer>
 

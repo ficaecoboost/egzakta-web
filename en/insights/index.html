@@ -14,7 +14,12 @@
 </head>
 <!-- Shared parts (menu, footer, console) are copied into every page; change them in all pages together.
      Articles: the English articles on egzakta.com/en/press-media (titles, authors, dates, opening lines and pictures as published there),
-     newest first. AI Weekly: egzakta.com/en/ai-news. Each item links to its egzakta.com page until the article pages exist here.
+     newest first. AI Weekly: egzakta.com/en/ai-news (each issue opens its page here). Articles open their page here (tools/insights-gen.mjs);
+     "All articles" at the end is written by that script: do not edit it by hand.
+     14 Dec 2026 (Filip: Lovable text is added): Lovable's hub sections Guides (with AI statistics and Glossary), Reports (Lovable's three
+     featured reports, cards as on the Reports hub), "Who writes here" (written by the script from the profile pages and the article
+     counts on this site; Lovable's counts differ), "Five themes we write about" and Resources (EU AI Act checklist and the tools).
+     Left out: Lovable's theme and type filters (the articles here carry no themes), "Most read", the newsletter form, the "(AI)" labels.
      Visual pass 10 Dec 2026 (light bands removed later that day; photos now dissolve into the background): AI Weekly section made a light band (the page already opens on photos). -->
 <body class="pg pg-insights" data-home="../../index.html">
 <nav class="nav" aria-label="Main">
@@ -39,7 +44,7 @@
       <div><span class="kicker">INSIGHTS</span><h1 id="h1">Where we think out loud.</h1></div>
       <p class="lead">Partners and consultants write about what they see inside banks, ministries, telcos and utilities: why pilots stall, what regulators ask for, what AI costs to run and where it should run. Every article carries an author, a date and its sources.</p>
     </div>
-    <a class="feat-post" href="https://www.egzakta.com/en/press-media/The-Path-to-a-High-Value-Added-Economy-1/" target="_blank" rel="noopener">
+    <a class="feat-post" href="/en/insights/the-path-to-a-high-value-added-economy">
       <span class="ins-img"><img src="../../assets/img/insights/formula-35-35-15.webp" alt=""></span>
       <span>
         <span class="kicker">LATEST ARTICLE</span>
@@ -55,7 +60,7 @@
   <div class="wrap">
     <div class="sec-row">
       <div class="sec-head"><h2 id="h-articles">Latest articles</h2></div>
-      <a class="btn btn-g" href="https://www.egzakta.com/en/press-media/" target="_blank" rel="noopener">All articles on egzakta.com <span class="arrow">↗</span></a>
+      <a class="btn btn-g" href="#all-articles">All articles <span class="arrow">→</span></a>
     </div>
     <div class="ins stagger">
       <a class="ins-card" href="/en/insights/is-your-it-ready-for-ai">
@@ -70,67 +75,83 @@
         <h3>If your AI pilot doesn’t have a line in the budget, it’s not a project, it’s just a hobby.</h3>
         <p>The demo? Flawless. The team, ecstatic. The CEO declared it the company’s future.</p>
       </a>
-      <a class="ins-card" href="https://www.egzakta.com/en/press-media/kvark-sovereign-enterprise-ai-2/" target="_blank" rel="noopener">
+      <a class="ins-card" href="/en/insights/everyone-is-investing-in-ai">
         <span class="ins-img"><img src="../../assets/img/insights/everyone-is-investing-in-ai.webp" alt="" loading="lazy"></span>
         <span class="ins-meta">Goran Golubović · September 2026</span>
         <h3>Everyone Is Investing in AI. Far Fewer Can Show What It Delivered.</h3>
         <p>At IPEM Global 2026, AI came up in every conversation. Ask for the results, though, and the room got a lot quieter.</p>
       </a>
-      <a class="ins-card" href="https://www.egzakta.com/en/press-media/e-leasing-1/" target="_blank" rel="noopener">
+      <a class="ins-card" href="/en/insights/digital-signature-is-not-the-end">
         <span class="ins-img"><img src="../../assets/img/insights/digital-signature-is-not-the-end.webp" alt="" loading="lazy"></span>
         <span class="ins-meta">Slobodan Vujasinović · July 2026</span>
         <h3>A Digital Signature Is Not the End of the Process</h3>
         <p>Interview published in Forbes Serbia. Electronic contract signing and paperless operations have become one of the central themes of digital transformation in the financial sector.</p>
       </a>
-      <a class="ins-card" href="https://www.egzakta.com/en/press-media/How-artificial-intelligence-is-changing-tenders/" target="_blank" rel="noopener">
+      <a class="ins-card" href="/en/insights/how-ai-is-changing-tenders">
         <span class="ins-img"><img src="../../assets/img/insights/how-ai-is-changing-tenders.webp" alt="" loading="lazy"></span>
         <span class="ins-meta">Petar Sutara · July 2026</span>
         <h3>How artificial intelligence is changing tenders</h3>
         <p>Anyone in Serbia who works in business development and bid preparation knows what this job looks like from the inside.</p>
       </a>
-      <a class="ins-card" href="https://www.egzakta.com/en/press-media/it-health-check-1/" target="_blank" rel="noopener">
+      <a class="ins-card" href="/en/insights/the-check-up-nobody-runs">
         <span class="ins-img"><img src="../../assets/img/insights/the-check-up-nobody-runs.webp" alt="" loading="lazy"></span>
         <span class="ins-meta">Vladimir Pavlović · May 2026</span>
         <h3>The Check-Up Nobody Runs: Why Companies Don't Know Their Own IT</h3>
         <p>There is an old, slightly worn piece of wisdom, usually attributed to Peter Drucker: you can only manage what you measure.</p>
       </a>
-      <a class="ins-card" href="https://www.egzakta.com/en/press-media/sovereign-artificial-intelligence-in-the-age-of-digital-distrust/" target="_blank" rel="noopener">
+      <a class="ins-card" href="/en/insights/sovereign-ai-digital-distrust">
         <span class="ins-img"><img src="../../assets/img/insights/sovereign-ai-digital-distrust.webp" alt="" loading="lazy"></span>
         <span class="ins-meta">Goran Golubović · April 2026</span>
         <h3>Sovereign Artificial Intelligence in the Age of Digital Distrust</h3>
         <p>While companies on professional networks compete to showcase how they use artificial intelligence, trust in the digital space, and in AI-related content itself, is simultaneously eroding.</p>
       </a>
-      <a class="ins-card" href="https://www.egzakta.com/en/press-media/Do-Generations-Divide-Us/" target="_blank" rel="noopener">
+      <a class="ins-card" href="/en/insights/do-generations-divide-us">
         <span class="ins-img"><img src="../../assets/img/insights/do-generations-divide-us.webp" alt="" loading="lazy"></span>
         <span class="ins-meta">Strahinja Stojić · April 2026</span>
         <h3>Do Generations Divide Us, or Do We Simply Read Them Wrong?</h3>
         <p>Most of us have probably caught ourselves at some point, listening to someone younger or older, thinking: “We would never have done it this way.”</p>
       </a>
-      <a class="ins-card" href="https://www.egzakta.com/en/press-media/The-Metamorphosis-of-the-Market/" target="_blank" rel="noopener">
+      <a class="ins-card" href="/en/insights/metamorphosis-of-the-market">
         <span class="ins-img"><img src="../../assets/img/insights/metamorphosis-of-the-market.webp" alt="" loading="lazy"></span>
         <span class="ins-meta">Stevan Masal · April 2026</span>
         <h3>The Metamorphosis of the Market: Why Software and Data Are Becoming the Only Currency of Success</h3>
         <p>Where previous decades were marked by globalisation, stable supply chains and cheap capital, today's market is defined by geopolitical upheaval, energy insecurity and a technological imperative.</p>
       </a>
-      <a class="ins-card" href="https://www.egzakta.com/en/press-media/how-do-you-stand-with-risk/" target="_blank" rel="noopener">
+      <a class="ins-card" href="/en/insights/how-do-you-stand-with-risk">
         <span class="ins-img"><img src="../../assets/img/insights/how-do-you-stand-with-risk.webp" alt="" loading="lazy"></span>
         <span class="ins-meta">Rajka Šinik Vulić · April 2026</span>
         <h3>How Do You Stand with Risk?</h3>
         <p>In almost every company, there are budget items that are the first to be reconsidered when the market becomes uncertain: manager education and development.</p>
       </a>
-      <a class="ins-card" href="https://www.egzakta.com/en/press-media/From-the-Value-Chain-to-the-Intelligence-Chain-1/" target="_blank" rel="noopener">
+      <a class="ins-card" href="/en/insights/value-chain-to-intelligence-chain">
         <span class="ins-img"><img src="../../assets/img/insights/value-chain-to-intelligence-chain.webp" alt="" loading="lazy"></span>
         <span class="ins-meta">Marko Marković · March 2026</span>
         <h3>From the Value Chain to the Intelligence Chain</h3>
         <p>Porter needed only one book to change the way we think about companies.</p>
       </a>
-      <a class="ins-card" href="https://www.egzakta.com/en/press-media/a-serbian-company-building-europes-ai-infrastructure/" target="_blank" rel="noopener">
+      <a class="ins-card" href="/en/insights/serbian-company-building-europes-ai-infrastructure">
         <span class="ins-img"><img src="../../assets/img/insights/serbian-company-ai-infrastructure.webp" alt="" loading="lazy"></span>
         <span class="ins-meta">Nenad Tešić · March 2026</span>
         <h3>A Serbian Company Building Europe’s AI Infrastructure</h3>
         <p>Egzakta co-founder and partner Nenad Tešić is one of the three founders behind the company, alongside Zoran Radisavljević and Marko Marković.</p>
       </a>
     </div>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-guides" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-row">
+      <div class="sec-head"><h2 id="h-guides">Guides</h2><p>Long reads with a definition up front, a decision framework and a dated status line.</p></div>
+      <div class="acts"><a class="btn btn-g" href="/en/insights/guides">All guides <span class="arrow">→</span></a><a class="btn btn-g" href="/en/insights/ai-statistics">AI statistics <span class="arrow">→</span></a><a class="btn btn-g" href="/en/insights/glossary">Glossary <span class="arrow">→</span></a></div>
+    </div>
+    <ul class="guide-list">
+      <li><h3><a href="/en/insights/guides/on-prem-vs-cloud-ai-tco">On-premise versus cloud AI: the five-year cost</a></h3><div><p>We say KVARK on LM TEK servers costs up to 86% less than cloud AI over five years. This guide shows the arithmetic behind that sentence: what one rack costs, how many tokens it serves, what the three cloud tiers charge, and the volume below which the cloud API is the cheaper choice.</p><a class="more" href="/en/insights/guides/on-prem-vs-cloud-ai-tco">Read the methodology <span class="arrow">→</span></a><a class="rel" href="/en/what-we-do/infrastructure"><small>RELATED</small> AI Infrastructure <span class="arrow">→</span></a></div></li>
+      <li><h3><a href="/en/insights/guides/eu-ai-act">EU AI Act for regulated institutions</a></h3><div><p>What the regulation asks of banks, insurers and public bodies that use AI, how it overlaps with GDPR, DORA and NIS2, and where to start. For deployers, not only for those who build AI.</p><a class="more" href="/en/insights/guides/eu-ai-act">Read the EU AI Act guide <span class="arrow">→</span></a><a class="rel" href="/en/offers/eu-ai-act-review"><small>RELATED</small> EU AI Act review <span class="arrow">→</span></a></div></li>
+      <li><h3><a href="/en/insights/guides/pifc">Public internal financial control (PIFC)</a></h3><div><p>What financial management and control means for public institutions in Serbia, what the annual report must show and how to move controls from documents into daily work.</p><a class="more" href="/en/insights/guides/pifc">Read the PIFC guide <span class="arrow">→</span></a><a class="rel" href="/en/products/pifc"><small>RELATED</small> PIFC (eFUK) <span class="arrow">→</span></a></div></li>
+      <li><h3><a href="/en/insights/guides/sovereign-ai">Sovereign AI in your own building</a></h3><div><p>Three places your AI can run, and what each one means for control, cost and audit.</p><a class="more" href="/en/insights/guides/sovereign-ai">Read the sovereign AI guide <span class="arrow">→</span></a><a class="rel" href="/en/what-we-do/kvark"><small>RELATED</small> KVARK, the AI Lab <span class="arrow">→</span></a></div></li>
+      <li><h3><a href="/en/insights/guides/ai-pilot-to-production">From AI pilot to production</a></h3><div><p>Why most AI pilots stall before production, and the order of work that gets them over the line.</p><a class="more" href="/en/insights/guides/ai-pilot-to-production">Read the AI pilot guide <span class="arrow">→</span></a><a class="rel" href="/en/offers/kvark-pilot-to-production"><small>RELATED</small> KVARK pilot to production <span class="arrow">→</span></a></div></li>
+    </ul>
   </div>
 </section>
 
@@ -145,23 +166,275 @@
       <a class="btn btn-g" href="/en/insights/ai-weekly">All issues <span class="arrow">→</span></a>
     </div>
     <div class="weekly">
-      <a href="https://www.egzakta.com/en/ai-news/ai-insights-02.12.-09.12.2026-1/" target="_blank" rel="noopener"><small>AI INSIGHTS</small><span><b>2 to 9 December 2026</b><p>Four developments pointed to different conditions that could shape how organisations introduce and manage AI agents.</p></span><span class="arrow" aria-hidden="true">↗</span></a>
-      <a href="https://www.egzakta.com/en/ai-news/ai-insights-25.11.-02.12.2026-1/" target="_blank" rel="noopener"><small>AI INSIGHTS</small><span><b>25 November to 2 December 2026</b><p>Most AI plans rely on dates the organisation does not set itself. Four developments showed different kinds of external dependency.</p></span><span class="arrow" aria-hidden="true">↗</span></a>
-      <a href="https://www.egzakta.com/en/ai-news/ai-research-1/" target="_blank" rel="noopener"><small>AI RESEARCH</small><span><b>November 2026</b><p>Egzakta AI Research argues that demand for AI computing power is real and that the risk lies in how the build-out is financed.</p></span><span class="arrow" aria-hidden="true">↗</span></a>
-      <a href="https://www.egzakta.com/en/ai-news/ai-insights-18.11.-26.11.2026/" target="_blank" rel="noopener"><small>AI INSIGHTS</small><span><b>18 to 26 November 2026</b><p>Much of what an organisation knows about an AI service reaches it as a statement from the supplier.</p></span><span class="arrow" aria-hidden="true">↗</span></a>
-      <a href="https://www.egzakta.com/en/ai-news/ai-insights-11.-11-18.11.-2026.-1/" target="_blank" rel="noopener"><small>AI INSIGHTS</small><span><b>11 to 18 November 2026</b><p>Conversations about the risks of using AI in business usually start with the vendor: its model, its pricing and its service levels.</p></span><span class="arrow" aria-hidden="true">↗</span></a>
-      <a href="https://www.egzakta.com/en/ai-news/ai-insights-04.-11-11.-11.-2026.-1/" target="_blank" rel="noopener"><small>AI INSIGHTS</small><span><b>4 to 11 November 2026</b><p>AI capabilities kept growing this week. Whether an organisation can rely on them in day-to-day work depends on conditions outside the model itself.</p></span><span class="arrow" aria-hidden="true">↗</span></a>
+      <a href="/en/insights/ai-weekly/2026-12-09"><small>AI INSIGHTS</small><span><b>2 to 9 December 2026</b><p>Four developments pointed to different conditions that could shape how organisations introduce and manage AI agents.</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/ai-weekly/2026-12-02"><small>AI INSIGHTS</small><span><b>25 November to 2 December 2026</b><p>Most AI plans rely on dates the organisation does not set itself. Four developments showed different kinds of external dependency.</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/ai-weekly/ai-research-2026-11"><small>AI RESEARCH</small><span><b>November 2026</b><p>Egzakta AI Research argues that demand for AI computing power is real and that the risk lies in how the build-out is financed.</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/ai-weekly/2026-11-26"><small>AI INSIGHTS</small><span><b>18 to 26 November 2026</b><p>Much of what an organisation knows about an AI service reaches it as a statement from the supplier.</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/ai-weekly/2026-11-18"><small>AI INSIGHTS</small><span><b>11 to 18 November 2026</b><p>Conversations about the risks of using AI in business usually start with the vendor: its model, its pricing and its service levels.</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/ai-weekly/2026-11-11"><small>AI INSIGHTS</small><span><b>4 to 11 November 2026</b><p>AI capabilities kept growing this week. Whether an organisation can rely on them in day-to-day work depends on conditions outside the model itself.</p></span><span class="arrow" aria-hidden="true">→</span></a>
     </div>
   </div>
 </section>
 
+<section class="band sec" aria-labelledby="h-reports" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-row">
+      <div class="sec-head"><h2 id="h-reports">Reports</h2></div>
+      <a class="btn btn-g" href="/en/insights/reports">All reports <span class="arrow">→</span></a>
+    </div>
+    <ol class="rep-list">
+      <li data-theme="ai-in-your-building"><small>EGZAKTA RESEARCH</small><h3><a href="/en/insights/reports/open-weight-vs-frontier-models-2026">Open-weight models trail the frontier by three to nine months, depending on the task</a></h3><p>A time-to-parity analysis of public leaderboards, with licences, origin risk, prices, Serbian-language evidence and measurements on owned GPUs, for institutions choosing between open and proprietary AI</p><div class="fig"><b>2.8 months</b><span>median lag of open-weight models on exam-style reasoning benchmarks, October 2026</span></div><span class="rep-go"><span>50 min read</span><span class="go">Read summary <span class="arrow">→</span></span></span></li>
+      <li data-theme="healthcare"><small>EGZAKTA RESEARCH</small><h3><a href="/en/insights/reports/ai-health-insurance-hospitals-2026">AI in health insurance and hospitals: the paperwork pays first, the diagnosis is regulated</a></h3><p>Documentation, coding, claims and fraud control: where AI creates value without clinical risk, where medical-device territory begins, what the EHDS and the AI Act require, and a map of 25 use cases for Serbia</p><div class="fig"><b>49.2%</b><span>of physicians' office time spent on EHR and desk work, against 27% with patients (time-and-motion study)</span></div><span class="rep-go"><span>50 min read</span><span class="go">Read summary <span class="arrow">→</span></span></span></li>
+      <li data-theme="telecom"><small>EGZAKTA RESEARCH</small><h3><a href="/en/insights/reports/telecoms-and-ai-2026">Telecoms and AI: the money is in the cost base, not in renting GPUs</a></h3><p>How AI changes operator economics in networks, customer care and churn, what Serbia's market data show, and an original model of a telco as a sovereign AI host for a Serbia-size market</p><div class="fig"><b>+49%</b><span>mobile data carried in Serbia, Q2 2026 versus Q2 2025 (RATEL)</span></div><span class="rep-go"><span>50 min read</span><span class="go">Read summary <span class="arrow">→</span></span></span></li>
+    </ol>
+  </div>
+</section>
+
+<!--ins-authors:start-->
+<section class="band sec" aria-labelledby="h-authors" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-authors">Who writes here</h2></div>
+    <div class="weekly ins-authors">
+      <a href="/en/about/people/marko-markovic"><small>23 ARTICLES</small><span><b>Marko Marković</b><p>Managing Partner</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/about/people/nenad-tesic"><small>13 ARTICLES</small><span><b>Nenad Tešić</b><p>Partner, Finance and Corporate Affairs</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/about/people/ivana-visnjic"><small>11 ARTICLES</small><span><b>Ivana Višnjić</b><p>Junior Partner, Netherlands</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/about/people/ljiljana-milic"><small>10 ARTICLES</small><span><b>Ljiljana Milić</b><p>Senior Director, Consulting</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/about/people/stevan-masal"><small>10 ARTICLES</small><span><b>Stevan Masal</b><p>Senior Consultant</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/about/people/bojana-sasic"><small>9 ARTICLES</small><span><b>Bojana Šašić</b><p>Former colleague</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/about/people/milos-pavlovic"><small>7 ARTICLES</small><span><b>Miloš Pavlović</b><p>Former colleague</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/about/people/marija-djurovic"><small>6 ARTICLES</small><span><b>Marija Đurović</b><p>Senior Manager</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/about/people/djordje-lazic"><small>5 ARTICLES</small><span><b>Đorđe Lazić</b><p>Business Development Director</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/about/people/rajka-sinik-vulic"><small>5 ARTICLES</small><span><b>Rajka Šinik Vulić</b><p>Director, RBS Belgrade</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/about/people/marina-perosevic"><small>4 ARTICLES</small><span><b>Marina Perošević</b><p>Former colleague</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/about/people/marko-dadic"><small>4 ARTICLES</small><span><b>Marko Dadić</b><p>Director, Egzakta AI Lab and Senior Manager, Egzakta Consulting</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/about/people/srdjan-cecaric"><small>4 ARTICLES</small><span><b>Srđan Čečarić</b><p>CFO</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/about/people/vuk-subotic"><small>4 ARTICLES</small><span><b>Vuk Subotić</b><p>Former colleague</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/about/people/jovana-trifunovic"><small>3 ARTICLES</small><span><b>Jovana Trifunović</b><p>Consultant</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/about/people/magdalena-pejovic"><small>3 ARTICLES</small><span><b>Magdalena Pejović</b><p>Former colleague</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/about/people/strahinja-stojic"><small>3 ARTICLES</small><span><b>Strahinja Stojić</b><p>Senior Business Analyst</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/about/people/vladimir-pavlovic"><small>3 ARTICLES</small><span><b>Vladimir Pavlović</b><p>Senior Business Analyst</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/about/people/goran-golubovic"><small>2 ARTICLES</small><span><b>Goran Golubović</b><p>Director, Egzakta Consulting and CEO, Egzakta Slovenia</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/about/people/petar-sutara"><small>2 ARTICLES</small><span><b>Petar Sutara</b><p>Corporate and Business Development Specialist</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/about/people/tijana-ivanovic"><small>2 ARTICLES</small><span><b>Tijana Ivanović</b><p>Marketing Associate</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/about/people/vladan-atanasijevic"><small>2 ARTICLES</small><span><b>Vladan Atanasijević</b><p>Former colleague</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/about/people/zoran-radisavljevic"><small>2 ARTICLES</small><span><b>Zoran Radisavljević</b><p>Partner, Business Development and Sales</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/about/people/aleksa-ocokoljic"><small>1 ARTICLE</small><span><b>Aleksa Ocokoljić</b><p>Senior Consultant</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/about/people/milos-radovic"><small>1 ARTICLE</small><span><b>Miloš Radović</b><p>Senior Consultant</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/about/people/mirjana-lazic"><small>1 ARTICLE</small><span><b>Mirjana Lazić</b><p>Former colleague</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/about/people/nikola-babic"><small>1 ARTICLE</small><span><b>Nikola Babić</b><p>Former colleague</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/about/people/ratko-kupresak"><small>1 ARTICLE</small><span><b>Ratko Kuprešak</b><p>Managing Partner, Middle East</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/about/people/slobodan-vujasinovic"><small>1 ARTICLE</small><span><b>Slobodan Vujasinović</b><p>Business Development Manager</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/about/people/snezana-vuckovic"><small>1 ARTICLE</small><span><b>Snežana Vučković</b><p>Former colleague</p></span><span class="arrow" aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+<!--ins-authors:end-->
+
+<section class="band sec" aria-labelledby="h-themes" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-themes">Five themes we write about</h2></div>
+    <ul class="ins-themes">
+      <li><h3>AI in your building</h3><p>Where AI should run, what it costs over five years and who owns it.</p></li>
+      <li><h3>AI governance that survives an audit</h3><p>The EU AI Act, GDPR, DORA, NIS2 and NBS rules, turned into controls you can show.</p></li>
+      <li><h3>Order first, intelligence second</h3><p>Why AI pilots fail to reach production, and how processes and data change that.</p></li>
+      <li><h3>Risk and operations in financial institutions</h3><p>Credit risk, early warning, leasing, collections and AML.</p></li>
+      <li><h3>Digital government that outlasts a term of office</h3><p>Financial control, registry offices, sessions and procurement in the public sector.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-resources" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-row">
+      <div class="sec-head"><h2 id="h-resources">Resources</h2><p>EU AI Act checklist for deployers. 30+ checks, each with its article, the role responsible and the evidence your auditor will ask for.</p></div>
+      <a class="btn btn-g" href="/en/insights/eu-ai-act-checklist">Get the EU AI Act checklist <span class="arrow">→</span></a>
+    </div>
+    <nav class="layer-links" aria-label="Tools">
+      <a href="/en/insights/eu-ai-act-navigator"><small>TOOL</small><span>EU AI Act navigator</span><span class="arrow">→</span></a>
+      <a href="/en/insights/find-the-right-solution"><small>TOOL</small><span>Find the right solution</span><span class="arrow">→</span></a>
+      <a href="/en/insights/ai-use-cases"><small>TOOL</small><span>AI use-case finder</span><span class="arrow">→</span></a>
+      <a href="/en/insights/ai-tco-advisor"><small>TOOL</small><span>AI TCO advisor</span><span class="arrow">→</span></a>
+      <a href="/en/insights/lm-tek-sizing"><small>TOOL</small><span>LM TEK sizing</span><span class="arrow">→</span></a>
+      <a href="/en/insights/process-sketch"><small>TOOL</small><span>Process sketch</span><span class="arrow">→</span></a>
+      <a href="/en/insights/document-demo"><small>TOOL</small><span>Document demo</span><span class="arrow">→</span></a>
+    </nav>
+  </div>
+</section>
+
+<!--ins-all:start-->
+<section class="band sec ins-all" id="all-articles" aria-labelledby="h-all">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-all">All articles</h2><p>145 articles since 2020, newest first.</p></div>
+    <nav class="ins-years" aria-label="Articles by year"><a href="#y2026">2026 <span>16</span></a><a href="#y2025">2025 <span>7</span></a><a href="#y2024">2024 <span>38</span></a><a href="#y2023">2023 <span>25</span></a><a href="#y2022">2022 <span>30</span></a><a href="#y2021">2021 <span>28</span></a><a href="#y2020">2020 <span>1</span></a></nav>
+    <div class="aw-month ins-year" id="y2026"><h3>2026</h3><div class="weekly">
+      <a href="/en/insights/the-path-to-a-high-value-added-economy"><small>OCTOBER</small><span><b>Formula 35-35-15: The Path to a High Value-Added Economy</b><p>Stevan Masal</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/is-your-it-ready-for-ai"><small>SEPTEMBER</small><span><b>How Ready Is Your IT for What You Expect from AI?</b><p>Marija Đurović</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/ai-pilot-budget-line"><small>SEPTEMBER</small><span><b>If your AI pilot doesn’t have a line in the budget, it’s not a project, it’s just a hobby.</b><p>Ivana Višnjić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/everyone-is-investing-in-ai"><small>SEPTEMBER</small><span><b>Everyone Is Investing in AI. Far Fewer Can Show What It Delivered.</b><p>Goran Golubović</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/digital-signature-is-not-the-end"><small>JULY</small><span><b>A Digital Signature Is Not the End of the Process</b><p>Slobodan Vujasinović</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/how-ai-is-changing-tenders"><small>JULY</small><span><b>How artificial intelligence is changing tenders</b><p>Petar Sutara</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/the-check-up-nobody-runs"><small>MAY</small><span><b>The Check-Up Nobody Runs: Why Companies Don't Know Their Own IT</b><p>Vladimir Pavlović</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/sovereign-ai-digital-distrust"><small>APRIL</small><span><b>Sovereign Artificial Intelligence in the Age of Digital Distrust</b><p>Goran Golubović</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/do-generations-divide-us"><small>APRIL</small><span><b>Do Generations Divide Us, or Do We Simply Read Them Wrong?</b><p>Strahinja Stojić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/metamorphosis-of-the-market"><small>APRIL</small><span><b>The Metamorphosis of the Market: Why Software and Data Are Becoming the Only Currency of Success</b><p>Stevan Masal</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/how-do-you-stand-with-risk"><small>APRIL</small><span><b>How Do You Stand with Risk?</b><p>Rajka Šinik Vulić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/serbian-company-building-europes-ai-infrastructure"><small>MARCH</small><span><b>A Serbian Company Building Europe’s AI Infrastructure</b><p>Nenad Tešić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/value-chain-to-intelligence-chain"><small>MARCH</small><span><b>From the Value Chain to the Intelligence Chain</b><p>Marko Marković</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/transitional-economies-ask-for-instant-results"><small>FEBRUARY</small><span><b>Why Clients in Transitional Economies Ask for Instant Results</b><p>Aleksa Ocokoljić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/market-is-not-a-pie-its-dough-that-rises"><small>JANUARY</small><span><b>A Market Is Not a Pie - It’s Dough That Rises</b><p>Nikola Babic</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/same-advice-millions-in-london-quarter-in-serbia"><small>JANUARY</small><span><b>Why the Same Advice Is Worth Millions in London but Doesn’t Survive a Quarter in Serbia</b><p>Miloš Radović</p></span><span class="arrow" aria-hidden="true">→</span></a>
+    </div></div>
+    <div class="aw-month ins-year" id="y2025"><h3>2025</h3><div class="weekly">
+      <a href="/en/insights/egzakta-learn-and-lead"><small>NOVEMBER</small><span><b>Egzakta Learn and Lead</b><p>Tijana Ivanović</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/egzakta-launches-learn-and-lead-event-series"><small>JULY</small><span><b>Egzakta Group has launched the “Learn and Lead” event series</b><p>Đorđe Lazić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/reactive-data-and-system-protection-costly-lesson"><small>JUNE</small><span><b>Reactive Data and System Protection Is a Very Costly Lesson</b><p>Strahinja Stojić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/egzakta-and-serbias-digital-transformation"><small>MAY</small><span><b>Egzakta and Serbia’s Digital Transformation: Vision, Innovation and Global Growth</b><p>Vladan Atanasijevic</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/egzakta-group-one-team-one-goal"><small>MAY</small><span><b>Egzakta Group - One Team, One Goal</b><p>Đorđe Lazić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/crisis-as-catalyst-for-change-is-your-company-ready"><small>MARCH</small><span><b>Crisis as a catalyst for change: Is your company ready?</b><p>Vladan Atanasijevic</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/year-ai-became-part-of-egzaktas-dna"><small>FEBRUARY</small><span><b>2024: The year AI became part of Egzakta's DNA</b><p>Nenad Tešić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+    </div></div>
+    <div class="aw-month ins-year" id="y2024"><h3>2024</h3><div class="weekly">
+      <a href="/en/insights/slaves-to-consumerism-and-the-environmental-cost"><small>DECEMBER</small><span><b>Have we become slaves to consumerism, and what is the environmental cost?</b><p>Marija Đurović</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/from-legacy-it-systems-to-the-ai-revolution"><small>DECEMBER</small><span><b>From Legacy IT Systems to the AI Revolution</b><p>Ljiljana Milić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/subscription-paradox-prepaid-models-and-service-quality"><small>NOVEMBER</small><span><b>The subscription paradox: Do prepaid models threaten service quality?</b><p>Ivana Višnjić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/glimmers-and-shadows-of-serbias-it-industry"><small>NOVEMBER</small><span><b>The glimmers and shadows of Serbia's IT industry</b><p>Ljiljana Milić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/evolution-of-youth-generational-stereotypes"><small>NOVEMBER</small><span><b>The evolution of youth: Are generational stereotypes accurate?</b><p>Milos Pavlovic</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/egzakta-group-on-the-wings-of-innovation-in-dubai"><small>OCTOBER</small><span><b>Egzakta Group on the wings of innovation in Dubai: are you ready for a revolution?</b><p>Bojana Šašić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/shut-up-it-could-be-worse-status-quo-or-happiness"><small>OCTOBER</small><span><b>&quot;Shut up, it could be worse&quot;: Are we nurturing the status quo or can we be happy?</b><p>Jovana Trifunović</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/do-you-believe-me-or-your-own-eyes"><small>SEPTEMBER</small><span><b>Do you believe me or your own eyes?</b><p>Zoran Radisavljević</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/egzaktas-project-receives-support-from-innovation-fund"><small>SEPTEMBER</small><span><b>Egzakta's project receives support from the Innovation Fund</b><p>Ljiljana Milić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/equilibrium-essential-balance-in-everything-around-us"><small>SEPTEMBER</small><span><b>Equilibrium: The essential balance in everything around us</b><p>Ratko Kuprešak</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/change-management"><small>SEPTEMBER</small><span><b>Change Management</b><p>Srđan Čečarić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/innovation-fund-of-the-republic-of-serbia"><small>SEPTEMBER</small><span><b>Egzakta Project Receives Support from the Innovation Fund of the Republic of Serbia</b><p>Ljiljana Milić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/home-as-freedom-or-home-as-office"><small>AUGUST</small><span><b>Home as a freedom, or home as an office</b><p>Marko Marković</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/embrace-digital-transformation-and-maintain-competitiveness"><small>AUGUST</small><span><b>How to embrace digital transformation and maintain competitiveness</b><p>Tijana Ivanović</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/the-blue-screen-debacle"><small>AUGUST</small><span><b>The Blue Screen Debacle</b><p>Ivana Višnjić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/olympics-rose-wilted-by-money-or-model-for-sports"><small>JULY</small><span><b>The Olympics – a rose wilted by money or a model essential for sports</b><p>Vladimir Pavlović</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/ready-for-a-new-era-of-consulting"><small>JUNE</small><span><b>Ready for a new era of consulting</b><p>Marko Marković</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/lazy-investors"><small>JUNE</small><span><b>Lazy Investors</b><p>Marko Dadić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/what-ai-will-bring-to-development-expectations-are-epic"><small>JUNE</small><span><b>The Key Question Awaiting an Answer is What AI will bring to Development, and the Expectations are Epic</b><p>Nenad Tešić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/business-analyst-bridge-between-business-and-technology"><small>JUNE</small><span><b>Business Analyst – The bridge between business needs and technical solutions</b><p>Marija Đurović</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/from-consulting-to-technological-leadership"><small>JUNE</small><span><b>From Consulting to Technological Leadership</b><p>Marko Marković</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/egzakta-business-challenge-2024-finale"><small>MAY</small><span><b>Youth, Knowledge, and Creativity in Action: Egzakta Business Challenge 2024 Finale Concludes</b><p>Nenad Tešić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/future-of-legal-services-ai-and-eu-ai-act"><small>MAY</small><span><b>The Future of Legal Services: How Artificial Intelligence and the New EU Law Are Changing the Legal Industry</b><p>Petar Sutara</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/punk-but-slower-please"><small>MAY</small><span><b>Punk, but slower please</b><p>Stevan Masal</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/ai-washing-unveiling-the-illusion"><small>MAY</small><span><b>AI WASHING: Unveiling the Illusion of Artificial Intelligence</b><p>Ivana Višnjić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/behind-the-label-true-cost-of-fashion-sustainability"><small>APRIL</small><span><b>Behind the label, the true cost of fashion sustainability</b><p>Bojana Šašić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/no-code-platforms-revolutionizing-software-market"><small>APRIL</small><span><b>No-Code platforms are revolutionizing the software market</b><p>Đorđe Lazić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/how-to-write-an-article-when-you-dont-have-time"><small>APRIL</small><span><b>How to write an article for a business magazine when you don't have time to write?</b><p>Ljiljana Milić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/egzakta-project-receives-innovation-fund-support"><small>APRIL</small><span><b>A project from Egzakta received the support of the Innovation Fund</b><p>Marko Marković</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/rbs-belgrade-executive-mba-ticket-to-success"><small>MARCH</small><span><b>Why is the Executive MBA at Rome Business School Belgrade a Ticket to Success?</b><p>Rajka Šinik Vulić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/future-of-it-professionals-collaboration-with-ai"><small>MARCH</small><span><b>The Future of IT Professionals: Collaboration with AI or Rivalry?</b><p>Nikola Petrović</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/ai-chance-to-recognize-signs-along-the-road"><small>MARCH</small><span><b>AI – A chance to recognize the &quot;signs along the road&quot; this time</b><p>Marko Marković</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/challenges-of-investing-in-startups"><small>MARCH</small><span><b>Challenges of Investing in Startups – Should You Invest and How?</b><p>Srđan Čečarić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/when-i-rest-my-head-in-my-hands"><small>FEBRUARY</small><span><b>When I rest my head in my hands</b><p>Milos Pavlovic</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/questionable-self-sufficiency-of-artificial-intelligence"><small>FEBRUARY</small><span><b>The questionable self-sufficiency of artificial intelligence</b><p>Stevan Masal</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/executive-mba-game-changer"><small>FEBRUARY</small><span><b>Executive MBA Game-Changer</b><p>Rajka Šinik Vulić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/solar-flare-a-reality-we-ignore"><small>FEBRUARY</small><span><b>SOLAR FLARE – A reality we ignore?</b><p>Vladimir Pavlović</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/ai-adoption-crucial-for-business-and-every-organization"><small>JANUARY</small><span><b>Adoption of Artificial Intelligence Becomes Crucial for the Business and Advancement of Every Organization</b><p>Strahinja Stojić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+    </div></div>
+    <div class="aw-month ins-year" id="y2023"><h3>2023</h3><div class="weekly">
+      <a href="/en/insights/ocean-our-greatest-ally-against-climate-change"><small>DECEMBER</small><span><b>The Ocean - our greatest ally in the fight against climate change</b><p>Ivana Višnjić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/who-put-salt-in-the-lemonade"><small>DECEMBER</small><span><b>Who put salt in the lemonade?</b><p>Milos Pavlovic</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/ecological-footprint-of-fashion"><small>DECEMBER</small><span><b>Ecological footprint of fashion</b><p>Marija Đurović</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/future-belongs-to-the-brave"><small>NOVEMBER</small><span><b>The future belongs to the brave</b><p>Bojana Šašić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/time-traveling-into-the-future-peek-at-2024"><small>NOVEMBER</small><span><b>Time traveling into the future: take a peek at what awaits us in 2024 and laugh Instead of crying</b><p>Nenad Tešić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/planning-at-a-click"><small>OCTOBER</small><span><b>Planning at a click</b><p>Vuk Subotić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/is-knowledge-a-necessity-or-a-burden"><small>SEPTEMBER</small><span><b>Is knowledge a necessity or a burden?</b><p>Zoran Radisavljević</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/sailing-through-the-esg-ocean"><small>SEPTEMBER</small><span><b>Sailing through the ESG ocean</b><p>Ivana Višnjić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/world-on-life-support-or-economic-boom"><small>SEPTEMBER</small><span><b>World &quot;on life support&quot; or economic boom</b><p>Nenad Tešić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/there-is-work-for-those-who-want-to-work"><small>AUGUST</small><span><b>There is work for those who want to work</b><p>Ljiljana Milić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/how-to-destroy-a-project-in-four-simple-steps"><small>AUGUST</small><span><b>How to destroy a project in four simple steps</b><p>Marko Dadić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/ai-bridge-connects-past-present-and-future"><small>JULY</small><span><b>AI - a Bridge that Connects the Past, Present, and Future</b><p>Marko Marković</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/from-heat-to-a-sustainable-future"><small>JULY</small><span><b>From heat to a sustainable future</b><p>Magdalena Pejović</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/advantages-of-e-invoices"><small>JUNE</small><span><b>Advantages of e-invoices</b><p>Srđan Čečarić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/behind-the-glitter-of-artificial-intelligence"><small>JUNE</small><span><b>Behind the glitter of artificial intelligence</b><p>Vuk Subotić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/why-define-the-it-strategy-of-a-company"><small>MAY</small><span><b>Why is it important to define the IT strategy of a company</b><p>Marija Đurović</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/lets-go-conquer-the-market"><small>APRIL</small><span><b>Let's go conquer the market, or &quot;Let's kick some a...&quot;</b><p>Marko Marković</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/impact-of-open-banking-on-economic-activity"><small>APRIL</small><span><b>The impact of Open Banking on economic activity</b><p>Marko Dadić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/serbia-cannot-feed-half-of-europe"><small>APRIL</small><span><b>Serbia cannot feed half of Europe</b><p>Stevan Masal</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/thank-you-were-just-looking"><small>MARCH</small><span><b>Thank you, we're just looking...</b><p>Magdalena Pejović</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/ecological-and-social-engagement"><small>FEBRUARY</small><span><b>Ecological and social engagement</b><p>Mirjana Lazić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/how-to-proceed-further"><small>FEBRUARY</small><span><b>How to proceed further</b><p>Nenad Tešić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/disorder-is-no-longer-a-one-time-event"><small>FEBRUARY</small><span><b>Disorder is no longer a one-time event</b><p>Bojana Šašić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/new-year-christmas-birthday-vacation-and-back-in-a-circle"><small>FEBRUARY</small><span><b>New Year, Christmas, birthday, vacation, celebration, and then back in a circle</b><p>Stevan Masal</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/artificial-intelligence-in-service-of-creativity"><small>JANUARY</small><span><b>Artificial Intelligence in the service of creativity</b><p>Jovana Trifunović</p></span><span class="arrow" aria-hidden="true">→</span></a>
+    </div></div>
+    <div class="aw-month ins-year" id="y2022"><h3>2022</h3><div class="weekly">
+      <a href="/en/insights/biggest-battle-and-true-victory-for-all-companies"><small>DECEMBER</small><span><b>This will be the biggest battle and a true victory for all companies in Serbia and the world</b><p>Marko Marković</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/is-carbon-offset-ecology-or-a-farce"><small>DECEMBER</small><span><b>Is Carbon Offset a story about ecology or a farce?</b><p>Ivana Višnjić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/web3-future-or-just-another"><small>NOVEMBER</small><span><b>Web3 - the future or just another</b><p>Ljiljana Milić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/dressing-system-or-pollution"><small>NOVEMBER</small><span><b>Dressing system or pollution?</b><p>Bojana Šašić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/victory-over-dinosaurs"><small>OCTOBER</small><span><b>Victory over dinosaurs!</b><p>Stevan Masal</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/not-metal-but-trust"><small>SEPTEMBER</small><span><b>Not metal, but trust - Maltese Knights imprinted it on their coins back in 1656...</b><p>Nenad Tešić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/industry-4-0"><small>SEPTEMBER</small><span><b>Industry 4.0</b><p>Milos Pavlovic</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/augmented-reality-in-real-estate"><small>AUGUST</small><span><b>What does augmented reality bring to the real estate sphere?</b><p>Vuk Subotić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/the-benefits-of-open-data"><small>AUGUST</small><span><b>The benefits of open data</b><p>Vuk Subotić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/it-promised-land"><small>AUGUST</small><span><b>IT promised land</b><p>Marija Đurović</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/deus-ex-machina-digital-transformation"><small>AUGUST</small><span><b>Deus ex machina - Digital Transformation</b><p>Marko Marković</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/abba-in-a-financial-way"><small>AUGUST</small><span><b>AB(B)A in a financial way</b><p>Stevan Masal</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/power-of-local-in-the-business-world"><small>JULY</small><span><b>The power of local in the business world</b><p>Marko Marković</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/ljiljana-milic-30-under-30"><small>JULY</small><span><b>30 under 30</b><p>Ljiljana Milić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/product-pricing-for-small-business-survival"><small>JULY</small><span><b>Why is it important to properly determine the price of a product for the survival of a small business</b><p>Snežana Vučković</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/son-bane-what-are-you-studying-now"><small>JUNE</small><span><b>Son, Bane, what are you studying now?</b><p>Marko Marković</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/the-digital-universe-parallel-worlds-or-the-future-of-fashion"><small>JUNE</small><span><b>The digital universe, parallel worlds, or the future of fashion?</b><p>Bojana Šašić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/we-live-in-the-era-of-data"><small>MAY</small><span><b>We live in the era of data</b><p>Srđan Čečarić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/local-company-with-global-vision"><small>MAY</small><span><b>A local company with a global vision</b><p>Marko Marković</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/local-needs-international-knowledge"><small>APRIL</small><span><b>The local needs international knowledge</b><p>Nenad Tešić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/do-i-need-an-mba"><small>APRIL</small><span><b>Do I need an MBA?</b><p>Nenad Tešić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/digital-transformation-as-a-state-of-mind"><small>APRIL</small><span><b>Digital transformation as a</b><p>Đorđe Lazić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/riskopol-war-in-ukraine-and-serbian-economy"><small>MARCH</small><span><b>Riskopol - the impact of the war in Ukraine on the serbian economy</b><p>Marko Marković</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/love-in-the-time-of-crisis"><small>MARCH</small><span><b>Love in the time of crisis</b><p>Milos Pavlovic</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/green-is-the-color-of-money-again"><small>MARCH</small><span><b>Green is the color of money again</b><p>Ivana Višnjić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/how-much-does-stress-cost"><small>MARCH</small><span><b>How much does stress cost?</b><p>Jovana Trifunović</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/connecting-local-expertise-and-holistic-approach"><small>MARCH</small><span><b>Connecting local expertise and a holistic approach for success</b><p>Đorđe Lazić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/our-children-the-martians"><small>FEBRUARY</small><span><b>Our children, the Martians</b><p>Marina Perošević</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/the-cryptocurrency-mystery-how-the-idea-of-new-money-developed-and-implemented"><small>JANUARY</small><span><b>The cryptocurrency mystery: how the idea of new money developed and implemented</b><p>Nenad Tešić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/who-approaches-strategically-profits"><small>JANUARY</small><span><b>Who approaches strategically - profits</b><p>Marina Perošević</p></span><span class="arrow" aria-hidden="true">→</span></a>
+    </div></div>
+    <div class="aw-month ins-year" id="y2021"><h3>2021</h3><div class="weekly">
+      <a href="/en/insights/six-steps-for-companies-in-serbia-to-overcome-crisis"><small>DECEMBER</small><span><b>6 steps for companies in Serbia to overcome crisis, and 4 scenarios for the economy</b><p>Marko Marković</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/knowledge-is-heritage"><small>DECEMBER</small><span><b>The knowledge is heritage</b><p>Ivana Višnjić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/together-we-are-stronger"><small>DECEMBER</small><span><b>Together we are stronger</b><p>Ljiljana Milić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/great-unutilized-potential"><small>DECEMBER</small><span><b>Great (un)utilized potential</b><p>Marko Dadić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/pandemics-teach-us-better-communication"><small>DECEMBER</small><span><b>Pandemics teach us better communication</b><p>Rajka Šinik Vulić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/leasing-in-the-time-of-corona"><small>DECEMBER</small><span><b>Leasing in the Time of Corona</b><p>Magdalena Pejović</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/process-then-profit"><small>DECEMBER</small><span><b>Process, then profit</b><p>Milos Pavlovic</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/utilize-fertile-serbian-land-to-sow-seeds-of-your-labor"><small>DECEMBER</small><span><b>&quot;Utilize this fertile Serbian land to sow the seeds of your labor.&quot;</b><p>Bojana Šašić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/deep-pockets-fast-growth"><small>DECEMBER</small><span><b>Deep Pockets, Fast Growth</b><p>Stevan Masal</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/made-in-serbia"><small>DECEMBER</small><span><b>Made in Serbia</b><p>Marina Perošević</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/new-unicorn-for-tech-companies-in-financial-services"><small>OCTOBER</small><span><b>The new unicorn for tech companies is in financial services</b><p>Marko Marković</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/economic-covid-crisis-will-last-few-more-years"><small>OCTOBER</small><span><b>The economic 'COVID crisis' will last for a few more years</b><p>Marko Marković</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/even-more-intense-game"><small>OCTOBER</small><span><b>We will watch an even more intense game</b><p>Nenad Tešić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/equations-with-multiple-unknowns"><small>OCTOBER</small><span><b>Equations with multiple unknowns</b><p>Nenad Tešić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/ironing-the-medal"><small>OCTOBER</small><span><b>Ironing the Medal</b><p>Stevan Masal</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/sipping-brain-through-a-green-straw"><small>OCTOBER</small><span><b>Sipping brain through a green straw</b><p>Marina Perošević</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/we-strive-to-continue-developing"><small>AUGUST</small><span><b>We strive to continue developing</b><p>Marko Marković</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/virtual-champions-league"><small>AUGUST</small><span><b>Virtual Champions League</b><p>Milos Pavlovic</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/play-and-win"><small>JUNE</small><span><b>Play and win</b><p>Rajka Šinik Vulić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/ecological-invoice"><small>MAY</small><span><b>Ecological invoice</b><p>Ivana Višnjić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/belgrade-richer-with-prestigious-business-school"><small>MAY</small><span><b>Belgrade has become richer with a prestigious business school</b><p>Ivana Višnjić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/hey-siri-make-me-beautiful"><small>MAY</small><span><b>Hey Siri, make me beautiful!</b><p>Bojana Šašić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/may-the-force-be-with-you"><small>MAY</small><span><b>May the force be with you</b><p>Marko Marković</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/my-precious-bitcoin"><small>MARCH</small><span><b>My precious bitcoin</b><p>Ljiljana Milić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/digitalisation-of-the-cosmetics-industry"><small>MARCH</small><span><b>Digitalization of the Cosmetics Industry</b><p>Bojana Šašić</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/why-serbia-imports-what-it-can-produce"><small>FEBRUARY</small><span><b>Why does Serbia import products it can produce itself?</b><p>Marko Marković</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/the-battle-for-the-digital-iron-throne"><small>FEBRUARY</small><span><b>The battle for the digital iron throne</b><p>Marko Marković</p></span><span class="arrow" aria-hidden="true">→</span></a>
+      <a href="/en/insights/digital-light-at-end-of-optical-fiber"><small>JANUARY</small><span><b>Digital light at the end of the optical fiber – Marko Marković</b><p>Marko Marković</p></span><span class="arrow" aria-hidden="true">→</span></a>
+    </div></div>
+    <div class="aw-month ins-year" id="y2020"><h3>2020</h3><div class="weekly">
+      <a href="/en/insights/step-beyond"><small>NOVEMBER</small><span><b>A step beyond</b><p>Marko Marković</p></span><span class="arrow" aria-hidden="true">→</span></a>
+    </div></div>
+  </div>
+</section>
+<!--ins-all:end-->
 </main>
 
 <footer class="band site-foot" style="padding-block:56px 40px">
   <div class="wrap">
     <div class="foot-cols">
       <div><b>What we do</b><a href="../../en/what-we-do/consulting/index.html">Consulting</a><a href="../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/what-we-do/ai-lab">AI Lab</a><a href="../../en/what-we-do/infrastructure/index.html">AI Infrastructure</a></div>
-      <div><b>Company</b><a href="../../en/about/index.html">About Egzakta</a><a href="../../en/trust/index.html">Trust centre</a><a href="/en/careers">Careers</a><a href="../../en/contact/index.html">Contact</a></div>
+      <div><b>Company</b><a href="../../en/about/index.html">About Egzakta</a><a href="/en/about/leadership">Leadership</a><a href="/en/customers">Clients</a><a href="../../en/trust/index.html">Trust centre</a><a href="/en/careers">Careers</a><a href="/en/about/press">Press</a><a href="../../en/contact/index.html">Contact</a></div>
       <div><b>Offices</b><span>Belgrade · Novi Sad · Ljubljana · Amsterdam · Dubai</span></div>
       <div><b>Egzakta d.o.o.</b><span>Concept design, December 2026. Console answers are written from the site's own content.</span></div>
     </div>
@@ -169,6 +442,7 @@
       <span class="mono">ISO certified</span>
       <span class="iso-chip">42001</span><span class="iso-chip">27001</span><span class="iso-chip">27701</span><span class="iso-chip">22301</span><span class="iso-chip">20000-1</span><span class="iso-chip">9001</span><a href="/en/trust/certifications">+6 more →</a>
     </div>
+    <div class="foot-legal"><a href="/en/legal/privacy">Privacy</a><a href="/en/legal/cookies">Cookies</a><a href="/en/legal/terms">Terms</a><a href="/en/legal/accessibility">Accessibility</a><a href="/en/legal/impressum">Impressum</a></div>
   </div>
 </footer>
 

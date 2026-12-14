@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Find the right solution for your organisation | Egzakta</title>
+<meta name="description" content="Find a primary and secondary Egzakta recommendation based on your goal, data requirements and AI stage, and book a conversation with a partner.">
+<link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../assets/css/style.css">
+<link rel="stylesheet" href="../../../assets/css/pages.css">
+<link rel="stylesheet" href="../../../assets/css/tools.css">
+</head>
+<!-- Shared parts (menu, footer, console) are copied into every page; change them in all pages together.
+     Source: Lovable relaunch /en/insights/find-the-right-solution (hero, questions, options, note) and docs/phase79b/cms-seed.json (labels, comment).
+     Logic ported to assets/js/tools/find-the-right-solution.js: matchSolution() from src/lib/ai-tools/core.ts over the English rules of
+     docs/phase79d/cms-seed.json (the version Lovable runs, per docs/phase79e/solution-transcripts.json). Only the goal decides the result there;
+     the other four answers go to the partner. Tested on all 360 answer combinations against Lovable's function.
+     Partners: as Lovable returned them (Ljiljana Milić for strategy, Aleksandar Radoičić for processes, Marko Dadić for the platform) and,
+     for AI Lab and AI Infrastructure, as the AI team page hands over (Marko Dadić, Mark Tanko); titles from Leadership.
+     Left out: the two sentences Lovable's AI model writes about each recommendation; the result shows each destination page's own description
+     (its meta description on this site). The handoff form is replaced by "Book a conversation", which opens the visitor's email app with the answers. -->
+<body class="pg pg-tool" data-home="../../../index.html">
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="../../../index.html" aria-label="Egzakta home">
+      <svg viewBox="0 0 425.24 83.51" fill="currentColor" aria-hidden="true"><polygon points="83.51 0 45.93 0 45.93 16.7 83.51 16.7 83.51 33.41 16.7 33.41 16.7 16.7 37.58 16.7 37.58 0 0 0 0 83.51 75.16 83.51 75.16 66.81 16.7 66.81 16.7 50.11 83.51 50.11 83.51 83.51 100.21 83.51 100.21 0 83.51 0"/><path d="M138.46,44.94v6.37h25.5v6.37h-31.880v-31.87h31.88v6.37h-25.5v6.37h25.5v6.38h-25.5Z"/><path d="M209.42,57.69h-25.5c-4.25,0-6.380-2.12-6.38-6.37v-19.13c0-4.25,2.12-6.37,6.38-6.37h25.5v6.37h-25.5v19.13h19.12v-6.37h-6.37v-6.38h12.75v19.13Z"/><path d="M254.06,57.69h-31.88l19.13-25.5h-19.13v-6.37h31.88l-19.13,25.5h19.13v6.37Z"/><path d="M275.29,54.51l-1.2,3.19h-7.27l12.75-31.87h6.37l12.75,31.87h-7.47l-1.2-3.19h-14.74ZM287.64,48.13l-4.88-12.75-4.98,12.75h9.86Z"/><path d="M311.46,57.69v-31.87h6.37v12.75l16.24-12.75h9.26l-19.13,16.34,19.13,15.54h-9.36l-16.14-12.75v12.75h-6.37Z"/><path d="M353.79,25.82h31.88v6.37h-12.75v25.5h-6.37v-25.5h-12.75v-6.37Z"/><path d="M401.83,54.51l-1.2,3.19h-7.27l12.75-31.87h6.37l12.75,31.87h-7.47l-1.2-3.19h-14.74ZM414.18,48.13l-4.88-12.75-4.98,12.75h9.86Z"/></svg>
+    </a>
+    <div class="links"><a href="../../../index.html#consulting">What we do</a><a href="../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/industries">Industries</a><a href="/en/insights">Insights</a><a href="/en/about">About</a></div>
+    <div class="nav-acts">
+      <button class="ask" data-open type="button" aria-label="Ask Egzakta"><span class="dot"></span><span class="t">Ask Egzakta</span><span class="kbd">Ctrl K</span></button>
+      <a class="btn btn-p btn-s" href="../../../en/contact/index.html">Book a conversation</a>
+    </div>
+    <button class="burger" id="burger" type="button" aria-label="Open menu">≡</button>
+  </div>
+</nav>
+
+<main id="top">
+<section class="band" aria-labelledby="h1">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../../../index.html">Home</a>/<a href="/en/insights">Insights</a>/<span aria-current="page">Find the right solution</span></nav>
+    <div class="split">
+      <div>
+        <span class="kicker">INSIGHTS · TOOL</span>
+        <h1 id="h1">Find the right solution</h1>
+        <p class="lead">Choose your goal, data requirements and stage. Find the part of Egzakta that fits your organisation.</p>
+        <div class="acts"><a class="btn btn-p" href="#tool">Find the right solution <span class="jump" aria-hidden="true">↓</span></a></div>
+      </div>
+      <figure class="ph"><img src="../../../assets/img/photos/office/pair-tablet-standing.webp" alt=""></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band tband" id="tool" aria-label="Find the right solution">
+  <div class="wrap tcol">
+    <form class="tpanel tf" id="sol-form" novalidate>
+      <div class="fld"><label for="sol-goal">What is the main goal?</label><select id="sol-goal" name="goal" required><option value="">Choose an option</option><option value="strategy">Strategy and governance</option><option value="process">Automate a process</option><option value="platform">AI platform on our own servers</option><option value="research">Our own model or R&amp;D</option><option value="hardware">Hardware for AI</option></select></div>
+      <div class="fld"><label for="sol-regulated">Is your organisation regulated?</label><select id="sol-regulated" name="regulated" required><option value="">Choose an option</option><option value="yes">Yes</option><option value="no">No</option></select></div>
+      <div class="fld"><label for="sol-residency">Where must data stay?</label><select id="sol-residency" name="residency" required><option value="">Choose an option</option><option value="building">Our building</option><option value="eu">EU</option><option value="any">No restriction</option></select></div>
+      <div class="fld"><label for="sol-stage">Where are you with AI today?</label><select id="sol-stage" name="stage" required><option value="">Choose an option</option><option value="explore">Exploring</option><option value="pilot">Pilot</option><option value="production">In production</option></select></div>
+      <div class="fld"><label for="sol-audience">Who is asking?</label><select id="sol-audience" name="audience" required><option value="">Choose an option</option><option value="board">Board</option><option value="it">IT</option><option value="business">Business unit</option><option value="risk">Risk</option></select></div>
+      <p class="hint">Your answers are not saved unless you choose to share them with a partner.</p>
+      <div class="tacts"><button class="btn btn-p" type="submit">See the result <span class="arrow">→</span></button></div>
+    </form>
+    <div class="tpanel tresult" id="sol-result" hidden>
+      <h2 tabindex="-1">Your result</h2>
+      <ol class="recs">
+        <li data-slot="primary"><h3>Primary recommendation</h3><p data-text></p><a class="more" href="/en/what-we-do/consulting"><span>Consulting</span> <span class="arrow">→</span></a></li>
+        <li data-slot="secondary"><h3>Secondary recommendation</h3><p data-text></p><a class="more" href="/en/offers/ai-readiness-assessment"><span>AI readiness assessment</span> <span class="arrow">→</span></a></li>
+      </ol>
+      <p data-slot="offer"><span class="lbl">The offer</span><a class="more" href="/en/offers/ai-readiness-assessment"><span>AI readiness assessment</span> <span class="arrow">→</span></a></p>
+      <div class="tcomm"><p>We can discuss where to start and which part of Egzakta fits the work.</p>
+        <p class="partner" data-partner="ljiljana-milic" hidden><a href="/en/about/people/ljiljana-milic">Ljiljana Milić</a>, Senior Director, Consulting</p>
+        <p class="partner" data-partner="aleksandar-radoicic" hidden><a href="/en/about/people/aleksandar-radoicic">Aleksandar Radoičić</a>, Director, Egzakta Solutions</p>
+        <p class="partner" data-partner="marko-dadic" hidden><a href="/en/about/people/marko-dadic">Marko Dadić</a>, Director, Egzakta AI Lab and Senior Manager, Egzakta Consulting</p>
+        <p class="partner" data-partner="mark-tanko" hidden><a href="/en/about/people/mark-tanko">Mark Tanko</a>, Director and partner, LM TEK</p>
+      </div>
+      <div class="tacts"><a class="btn btn-p" id="sol-talk" href="mailto:office@egzakta.com?subject=Website%3A%20Find%20the%20right%20solution">Book a conversation <span class="arrow">→</span></a><button class="btn btn-g" type="button" id="sol-reset">Start again</button></div>
+      <p class="tsent" id="sol-sent" role="status" hidden>Your email app opened with the message ready. Send it from there.</p>
+      <p class="hint end">Your answers are not saved unless you choose to share them with a partner.</p>
+      <ul hidden>
+        <li><a data-dest="/en/what-we-do/consulting" data-text="Strategy, operating model and AI readiness for regulated institutions. The firm that writes the plan stays for its delivery." href="/en/what-we-do/consulting">Consulting</a></li>
+        <li><a data-dest="/en/what-we-do/solutions" data-text="Processes and documents in controlled, recorded workflows on TubeIQ BPM and eDocumentus, with proven products on top." href="/en/what-we-do/solutions">Solutions</a></li>
+        <li><a data-dest="/en/what-we-do/kvark" data-text="AI assistant, enterprise search and agents on your own documents and systems, on your premises or fully air-gapped." href="/en/what-we-do/kvark">KVARK platform</a></li>
+        <li><a data-dest="/en/what-we-do/ai-lab" data-text="The KVARK platform, the products that grow out of it and the research behind them. Everything is built to run on your own servers, under your rules." href="/en/what-we-do/ai-lab">AI Lab</a></li>
+        <li><a data-dest="/en/what-we-do/infrastructure" data-text="LM TEK liquid-cooled AI servers, engineered and assembled in Slovenia, for a standard server room." href="/en/what-we-do/infrastructure">AI Infrastructure</a></li>
+        <li><a data-dest="/en/offers/ai-readiness-assessment" data-text="Know which AI use cases you can put into production, what stands in the way and what it will cost, before you fund a pilot. Fixed scope, fixed fee." href="/en/offers/ai-readiness-assessment">AI readiness assessment</a></li>
+        <li><a data-dest="/en/offers/kvark-pilot-to-production" data-text="One AI use case running on your premises, on your documents and with your permissions, in six weeks." href="/en/offers/kvark-pilot-to-production">KVARK pilot-to-production</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="contact">
+  <div class="wrap close">
+    <div><h2>Discuss this with a partner</h2><p>A partner replies within one working day.</p></div>
+    <div><a class="btn btn-g" href="/en/contact">Book a conversation <span class="arrow">→</span></a></div>
+  </div>
+</section>
+</main>
+
+<footer class="band site-foot" style="padding-block:56px 40px">
+  <div class="wrap">
+    <div class="foot-cols">
+      <div><b>What we do</b><a href="../../../en/what-we-do/consulting/index.html">Consulting</a><a href="../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/what-we-do/ai-lab">AI Lab</a><a href="../../../en/what-we-do/infrastructure/index.html">AI Infrastructure</a></div>
+      <div><b>Company</b><a href="../../../en/about/index.html">About Egzakta</a><a href="/en/about/leadership">Leadership</a><a href="/en/customers">Clients</a><a href="../../../en/trust/index.html">Trust centre</a><a href="/en/careers">Careers</a><a href="/en/about/press">Press</a><a href="../../../en/contact/index.html">Contact</a></div>
+      <div><b>Offices</b><span>Belgrade · Novi Sad · Ljubljana · Amsterdam · Dubai</span></div>
+      <div><b>Egzakta d.o.o.</b><span>Concept design, December 2026. Console answers are written from the site's own content.</span></div>
+    </div>
+    <div class="foot-iso">
+      <span class="mono">ISO certified</span>
+      <span class="iso-chip">42001</span><span class="iso-chip">27001</span><span class="iso-chip">27701</span><span class="iso-chip">22301</span><span class="iso-chip">20000-1</span><span class="iso-chip">9001</span><a href="/en/trust/certifications">+6 more →</a>
+    </div>
+    <div class="foot-legal"><a href="/en/legal/privacy">Privacy</a><a href="/en/legal/cookies">Cookies</a><a href="/en/legal/terms">Terms</a><a href="/en/legal/accessibility">Accessibility</a><a href="/en/legal/impressum">Impressum</a></div>
+  </div>
+</footer>
+
+<div class="con" id="con" hidden role="dialog" aria-modal="true" aria-label="Ask Egzakta">
+  <div class="box">
+    <form id="qf"><span class="dot"></span><input id="qi" autocomplete="off" placeholder="Ask about Egzakta, KVARK, your data…" aria-label="Your question"><span class="kbd">Esc</span></form>
+    <div class="sug" id="sug"></div>
+    <div class="ans" id="ans" hidden></div>
+    <div class="note">Concept: answers come from egzakta.com content. A live version would run on KVARK.</div>
+  </div>
+</div>
+
+<div class="sheet" id="sheet" hidden>
+  <button class="burger" id="closeSheet" type="button" aria-label="Close menu" style="display:block">✕</button>
+  <a href="../../../index.html#consulting">What we do</a><a href="../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/industries">Industries</a><a href="/en/insights">Insights</a><a href="/en/about">About</a>
+  <a class="btn btn-p" href="../../../en/contact/index.html">Book a conversation <span class="arrow">→</span></a>
+</div>
+
+<script src="../../../assets/js/main.js" defer></script>
+<script src="../../../assets/js/tools/find-the-right-solution.js" defer></script>
+</body>
+</html>

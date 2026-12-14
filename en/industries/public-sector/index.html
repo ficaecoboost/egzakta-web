@@ -14,11 +14,17 @@
 </head>
 <!-- Shared parts (menu, footer, console) are copied into every page; change them in all pages together.
      Copy: egzakta.com/en/public-sector (wins: hero, problem, how we work, what we do, the case in focus, the experts).
-     From the Lovable relaunch (option C): client logos, the four layers, relevant products, ways to start, the closing call.
+     From the Lovable relaunch: client logos, the four layers, relevant products, ways to start, the closing call.
      Cases: wording from en/customers.
-     Left out: Lovable's legal-deadline section (Official Gazette, UN e-government ranking, AI strategy, EU AI Act Annex III),
-     the Belgrade Waterworks and UNDP captions, "Who we work with" (egzakta.com's three segments used instead), the FAQ,
-     the related-links block (guides, reports, AI statistics: no pages), TubeIQ's "10 to 12 weeks" figure.
+     Added from Lovable on 14 Dec 2026 (Filip's source rule: egzakta.com text stays, Lovable's extra text is added):
+     the legal-deadline section (Official Gazette 80/2026, UN e-government ranking, AI strategy, PIFC report, EU AI Act
+     Annex III), the TubeIQ, eDocumentus and KVARK paragraph in "Order first", "Who we work with" (its lines under
+     egzakta.com's state administration and local government cards, plus social insurance funds as card 04),
+     TubeIQ's "10 to 12 weeks", the Ministry of Finance case link, Petar Sutara among the experts (names link to their
+     pages), the four questions and the related links (three more cases, PIFC guide, one article).
+     Conflict: egzakta.com puts the excise result as "22% year over year in its first full year"; Lovable as "22% in
+     Q1 2024 compared with Q1 2023". Lovable's wording is used everywhere on the page.
+     Left out: Lovable's hero (egzakta.com's stays), the Belgrade Waterworks and UNDP photo captions (the photos are not used).
      Photos: Egzakta office (Lovable copy of the old egzakta.com risk register page; careers set).
      Visual pass 10 Dec 2026 (light bands removed later that day; photos now dissolve into the background): light bands on the four layers and ways to start; photo strip before the case (scene/columns, stock, background only). -->
 <body class="pg pg-ind" data-home="../../../index.html">
@@ -72,6 +78,16 @@
   </div>
 </section>
 
+<section class="band sec" aria-labelledby="h-reg" style="padding-top:0">
+  <div class="wrap ed-split">
+    <h2 id="h-reg">The law sets the deadlines.</h2>
+    <div>
+      <p class="lead">In Serbia, amendments to the Law on Electronic Government were published in the Official Gazette (No. 80/2026) at the end of August 2026, with deadlines running to 2030. Public bodies may use the state e-Registry office or integrate their own systems with it. Rules on public internal financial control still require an annual report to the Ministry of Finance, and every new investment goes through the Public Procurement Law.</p>
+      <p style="color:var(--mute);margin-top:16px">Serbia ranks 39th of 193 countries on the UN E-Government Development Index (UN DESA, 2024), and adopted its AI development strategy for 2025 to 2030 in January 2025. For institutions aligning with EU rules there is one more test: AI that decides eligibility for public benefits and services is high-risk under the EU AI Act (Annex III), with obligations for the institution that uses it.</p>
+    </div>
+  </div>
+</section>
+
 <section class="band sec" aria-labelledby="h-order" style="padding-top:0">
   <div class="wrap cr-how">
     <div class="sec-head" style="margin-bottom:0">
@@ -79,6 +95,7 @@
       <p>Our work starts with a strategic look at how administrative processes actually run, from the flow of cases and documents to how decisions are made and where bottlenecks occur. Through process optimisation and an improved operating model, we define how systems should work to deliver greater efficiency, clear accountability and full alignment with regulatory requirements.</p>
       <p>We don't treat technology as the goal. It is a tool for improvement, and it begins with replacing fragmented, manually run procedures with a single, controlled flow, where case and document management, process steps and responsibilities are clearly defined and visible at every stage.</p>
       <p>Once procedures are digitised and records are structured, the institution's accumulated documentation becomes something AI can work with. On that foundation, it can power semantic search across archives, assist in drafting documents, classify and route cases, and surface what would otherwise stay buried in files, while every action remains recorded and auditable. The order matters: structure the records first, and AI becomes a tool a public institution can actually stand behind.</p>
+      <p>We start with how cases, documents and decisions actually move: who decides, where the control points sit and which deadline applies. Then the procedure runs on TubeIQ BPM, documents live in eDocumentus, and every step is recorded. KVARK runs on servers in your building, under the access rights you already manage, and a civil servant makes every decision with legal effect.</p>
     </div>
     <figure class="ph"><img src="../../../assets/img/careers/review-tablets.webp" alt="Two colleagues reviewing work on their tablets" loading="lazy"></figure>
   </div>
@@ -99,10 +116,11 @@
 <section class="band sec" aria-labelledby="h-what" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head"><h2 id="h-what">What we do</h2></div>
-    <div class="promises stagger">
-      <article><small>01</small><h3>State administration</h3><p>Case and document management as the backbone of institutional work.</p></article>
+    <div class="promises x4 stagger">
+      <article><small>01</small><h3>State administration</h3><p>Case and document management as the backbone of institutional work.</p><p>For ministries and administrations: case and document management, public revenue and excise, public debt management and inspection.</p></article>
       <article><small>02</small><h3>Justice institutions</h3><p>Tracking proceedings through every phase of the process.</p></article>
-      <article><small>03</small><h3>Local government</h3><p>Digitising procedures and bringing control to everyday administration.</p></article>
+      <article><small>03</small><h3>Local government</h3><p>Digitising procedures and bringing control to everyday administration.</p><p>For governments, assemblies and local government: electronic sessions with agendas and voting, electronic registry offices and procurement.</p></article>
+      <article><small>04</small><h3>Social insurance funds</h3><p>Central registries, benefit decisions, procurement and links with healthcare institutions and suppliers.</p></article>
     </div>
   </div>
 </section>
@@ -116,7 +134,7 @@
       <li class="on"><a href="/en/products/risk-register"><b>Risk register</b><p>Every organisational unit identifies, assesses and documents its risks against concrete, time-bound objectives, with controls and the integrity plan in the same place.</p><span class="go">See Risk register <span class="arrow">→</span></span></a></li>
       <li class="on"><a href="/en/products/e-registry-office"><b>e-Registry office</b><p>An electronic registry office for public institutions: a document is registered on receipt, the case reaches the case officer through the system, and every step stays on record all the way to the archive.</p><span class="go">See e-Registry office <span class="arrow">→</span></span></a></li>
       <li class="on"><a href="/en/products/e-sessions"><b>e-Sessions</b><p>Runs government, assembly and board sessions without paper: agendas, materials, speaker lists, electronic voting and quorum, on web and tablet apps.</p><span class="go">See e-Sessions <span class="arrow">→</span></span></a></li>
-      <li class="on"><a href="/en/products/tubeiq-bpm"><b>TubeIQ BPM</b><p>Runs credit, case and approval processes in one recorded workflow, next to your systems.</p><span class="go">See TubeIQ BPM <span class="arrow">→</span></span></a></li>
+      <li class="on"><a href="/en/products/tubeiq-bpm"><b>TubeIQ BPM</b><p>Runs credit, case and approval processes in one recorded workflow. A core process typically goes live in 10 to 12 weeks, next to your systems. Longer for more complex processes.</p><span class="go">See TubeIQ BPM <span class="arrow">→</span></span></a></li>
       <li class="on"><a href="/en/products/edocumentus"><b>eDocumentus</b><p>Runs documents from creation to archive with version control, e-signatures, retention rules and a full audit trail. Works with TubeIQ, ERP and SEF.</p><span class="go">See eDocumentus <span class="arrow">→</span></span></a></li>
     </ul>
   </div>
@@ -132,12 +150,13 @@
       <span class="kicker">CASE IN FOCUS</span>
       <h2 id="h-case">Twenty institutions. Systems that outlast administrations.</h2>
       <p>Public institutions carry more digital load with each year. They administer healthcare and pensions, collect taxes, prosecute crimes, manage debt, run market inspections and process the decisions of governments and parliaments. Each function needs software fitted to its mandate, its regulation and the reality of the users behind it.</p>
-      <p>Over the past two decades, our teams have built and maintained core information systems for more than twenty public institutions across the region. A prison administration platform now used by 1,650 users across 30 penitentiary units. An excise tax redesign built from BPMN 2.0 up, with track-and-trace mechanisms and a pilot approved by more than twenty market and government stakeholders; state revenue from the redesigned process rose by 22% year over year in its first full year of operation. A public debt management system that replaced Excel workflows with a central, auditable core. A digital transformation platform for a national health insurance fund, integrating ministries, medical institutions and suppliers through unified APIs. A core system rebuild for a national pension fund that delivered twenty-seven core applications aligned with business and regulatory requirements. A public procurement platform for an air traffic control authority that cut procurement costs by 20% in its first year. An electronic parliament for local assemblies. Anti-corruption information systems in two countries.</p>
+      <p>Over the past two decades, our teams have built and maintained core information systems for more than twenty public institutions across the region. A prison administration platform now used by 1,650 users across 30 penitentiary units. An excise tax redesign built from BPMN 2.0 up, with track-and-trace mechanisms and a pilot approved by more than twenty market and government stakeholders; revenue rose 22% in Q1 2024 compared with Q1 2023 after the process was redesigned. A public debt management system that replaced Excel workflows with a central, auditable core. A digital transformation platform for a national health insurance fund, integrating ministries, medical institutions and suppliers through unified APIs. A core system rebuild for a national pension fund that delivered twenty-seven core applications aligned with business and regulatory requirements. A public procurement platform for an air traffic control authority that cut procurement costs by 20% in its first year. An electronic parliament for local assemblies. Anti-corruption information systems in two countries.</p>
       <p>Each was built to its mandate, integrated into national frameworks and handed over for the institution to run. Some of these systems have been in production for over a decade. When public sector software is built to be owned by the institution, it outlasts the administrations that commissioned it.</p>
+      <div class="acts"><a class="btn btn-g" href="/en/customers/ministry-of-finance-eexcise">Read the Ministry of Finance case <span class="arrow">→</span></a></div>
     </div>
     <dl>
       <div><dt>20+</dt><dd>institutions: ministries, agencies, funds</dd></div>
-      <div><dt>22%</dt><dd>rise in state revenue from the redesigned excise process in its first full year</dd></div>
+      <div><dt>22%</dt><dd>rise in revenue in Q1 2024 compared with Q1 2023, after the excise process was redesigned</dd></div>
       <div><dt>1,650</dt><dd>users across 30 penitentiary units on the prison administration platform</dd></div>
       <div><dt>27</dt><dd>core applications for a national pension fund</dd></div>
       <div><dt>20%</dt><dd>lower procurement costs in the first year for an air traffic control authority</dd></div>
@@ -152,7 +171,7 @@
       <a class="btn btn-g" href="/en/customers">All clients <span class="arrow">→</span></a>
     </div>
     <div class="ind-index">
-      <article><small>01</small><div><span class="case-client">Ministry of Finance of the Republic of Serbia</span><h3>+22% revenue from a redesigned excise process.</h3></div><p>The excise process redesigned in BPMN 2.0, a track-and-trace design and an IT architecture for the future eExcise system, validated in a pilot approved by more than twenty stakeholders. Revenue rose 22% in Q1 2024 against Q1 2023.</p></article>
+      <article><small>01</small><div><span class="case-client">Ministry of Finance of the Republic of Serbia</span><h3>+22% revenue from a redesigned excise process.</h3></div><p>The excise process redesigned in BPMN 2.0, a track-and-trace design and an IT architecture for the future eExcise system, validated in a pilot approved by more than twenty stakeholders. Revenue rose 22% in Q1 2024 compared with Q1 2023.</p></article>
       <article><small>02</small><div><span class="case-client">Pension and Disability Insurance Fund (RF PIO)</span><h3>27 core applications, approved by the regulator.</h3></div><p>Process re-engineering, a new IT architecture and core system modules for the central registry and pension decisions at one of the largest pension funds in the region, rolled out in phases with staff training.</p></article>
       <article><small>03</small><div><span class="case-client">Public Debt Administration, Ministry of Finance</span><h3>From spreadsheets to one source of debt data.</h3></div><p>A public debt management system replaced Excel files and paper forms with a central database, automated workflows and real-time reporting, connected to regulatory and stakeholder systems.</p></article>
       <article><small>04</small><div><span class="case-client">Ministry of Internal and Foreign Trade</span><h3>One market surveillance system for every inspection body.</h3></div><p>MIMIS took inspections from paper to digital and connected the national inspection bodies. NEPRO-plus shares alerts on dangerous products across authorities as they happen.</p></article>
@@ -175,12 +194,39 @@
 <section class="band sec" aria-labelledby="h-experts" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head"><h2 id="h-experts">Experts</h2></div>
-    <div class="experts stagger">
-      <div><span class="pf"><img src="../../../assets/img/people/marko-markovic-lg.webp" alt="Portrait of Marko Marković" loading="lazy"></span><b>Marko Marković</b><span>Managing Partner</span></div>
-      <div><span class="pf"><img src="../../../assets/img/people/zoran-radisavljevic-lg.webp" alt="Portrait of Zoran Radisavljević" loading="lazy"></span><b>Zoran Radisavljević</b><span>Partner, Business Development and Sales</span></div>
-      <div><span class="pf"><img src="../../../assets/img/people/ivana-visnjic.webp" alt="Portrait of Ivana Višnjić" loading="lazy"></span><b>Ivana Višnjić</b><span>Junior Partner, Netherlands</span></div>
-      <div><span class="pf"><img src="../../../assets/img/people/ljiljana-milic.webp" alt="Portrait of Ljiljana Milić" loading="lazy"></span><b>Ljiljana Milić</b><span>Senior Director, Consulting</span></div>
-      <div><span class="pf"><img src="../../../assets/img/people/jovana-trifunovic.webp" alt="Portrait of Jovana Trifunović" loading="lazy"></span><b>Jovana Trifunović</b><span>Consultant</span></div>
+    <div class="experts x6 stagger">
+      <div><span class="pf"><img src="../../../assets/img/people/marko-markovic-lg.webp" alt="Portrait of Marko Marković" loading="lazy"></span><b><a href="/en/about/people/marko-markovic">Marko Marković</a></b><span>Managing Partner</span></div>
+      <div><span class="pf"><img src="../../../assets/img/people/zoran-radisavljevic-lg.webp" alt="Portrait of Zoran Radisavljević" loading="lazy"></span><b><a href="/en/about/people/zoran-radisavljevic">Zoran Radisavljević</a></b><span>Partner, Business Development and Sales</span></div>
+      <div><span class="pf"><img src="../../../assets/img/people/ivana-visnjic.webp" alt="Portrait of Ivana Višnjić" loading="lazy"></span><b><a href="/en/about/people/ivana-visnjic">Ivana Višnjić</a></b><span>Junior Partner, Netherlands</span></div>
+      <div><span class="pf"><img src="../../../assets/img/people/ljiljana-milic.webp" alt="Portrait of Ljiljana Milić" loading="lazy"></span><b><a href="/en/about/people/ljiljana-milic">Ljiljana Milić</a></b><span>Senior Director, Consulting</span></div>
+      <div><span class="pf"><img src="../../../assets/img/people/jovana-trifunovic.webp" alt="Portrait of Jovana Trifunović" loading="lazy"></span><b><a href="/en/about/people/jovana-trifunovic">Jovana Trifunović</a></b><span>Consultant</span></div>
+      <div><span class="pf"><img src="../../../assets/img/people/petar-sutara.webp" alt="Portrait of Petar Sutara" loading="lazy"></span><b><a href="/en/about/people/petar-sutara">Petar Sutara</a></b><span>Corporate and Business Development Specialist</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-faq" style="padding-top:0">
+  <div class="wrap faq">
+    <div class="sec-head"><h2 id="h-faq">Questions</h2></div>
+    <div>
+      <details><summary>Do we have to replace the state e-Registry office?</summary><p>No. The amended Law on Electronic Government lets public bodies use the state solution or integrate their own systems with it. Our products connect to state systems, so you decide what stays.</p></details>
+      <details><summary>How can we engage you through public procurement?</summary><p>Through a procedure under the Public Procurement Law. We prepare our reference list and our current ISO certificates, including ISO 9001 and ISO/IEC 27001, for your tender documentation.</p></details>
+      <details><summary>Where is our data processed when we use AI?</summary><p>KVARK runs on servers inside your institution and can operate with no connection to the internet. It inherits access rights from your systems and logs every query and answer.</p></details>
+      <details><summary>What happens to the system when leadership changes?</summary><p>The system belongs to the institution. Procedures are documented in BPMN 2.0 and we train your staff to run and change the system, so the knowledge stays in-house.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-rel" style="padding-top:0">
+  <div class="wrap connect">
+    <div><h2 id="h-rel">Related</h2><div class="acts"><a class="btn btn-g btn-s" href="/en/insights/reports">Reports</a><a class="btn btn-g btn-s" href="/en/insights/guides">Guides</a><a class="btn btn-g btn-s" href="/en/insights/ai-statistics">AI statistics</a><a class="btn btn-g btn-s" href="/en/insights/glossary">Glossary</a></div></div>
+    <div class="layer-links">
+      <a href="/en/customers/ministry-of-finance-eexcise"><small>CASE STUDY</small>Ministry of Finance of the Republic of Serbia<span class="arrow">→</span></a>
+      <a href="/en/customers/public-debt-administration"><small>CASE STUDY</small>Public Debt Administration, Ministry of Finance<span class="arrow">→</span></a>
+      <a href="/en/customers/mimis-market-surveillance"><small>CASE STUDY</small>Ministry of Internal and Foreign Trade<span class="arrow">→</span></a>
+      <a href="/en/customers/ap-vojvodina-e-sessions"><small>CASE STUDY</small>Government and Assembly of AP Vojvodina<span class="arrow">→</span></a>
+      <a href="/en/insights/guides/pifc"><small>GUIDE</small>Public internal financial control (PIFC) guide<span class="arrow">→</span></a>
+      <a href="/en/insights/market-is-not-a-pie-its-dough-that-rises"><small>ARTICLE</small>A Market Is Not a Pie: It’s Dough That Rises<span class="arrow">→</span></a>
     </div>
   </div>
 </section>
@@ -192,7 +238,7 @@
       <a class="btn btn-g" href="/en/insights">All articles <span class="arrow">→</span></a>
     </div>
     <div class="ins stagger">
-      <a class="ins-card" href="https://www.egzakta.com/en/press-media/How-artificial-intelligence-is-changing-tenders/" target="_blank" rel="noopener">
+      <a class="ins-card" href="/en/insights/how-ai-is-changing-tenders">
         <span class="ins-img"><img src="../../../assets/img/insights/how-ai-is-changing-tenders.webp" alt="" loading="lazy"></span>
         <span class="ins-meta">Petar Sutara · July 2026</span>
         <h3>How artificial intelligence is changing tenders</h3>
@@ -204,7 +250,7 @@
         <h3>How Ready Is Your IT for What You Expect from AI?</h3>
         <p>Artificial intelligence has become an unavoidable topic in business conversations. Companies are looking for concrete use cases, launching pilot projects, testing AI assistants and agents.</p>
       </a>
-      <a class="ins-card" href="https://www.egzakta.com/en/press-media/a-serbian-company-building-europes-ai-infrastructure/" target="_blank" rel="noopener">
+      <a class="ins-card" href="/en/insights/serbian-company-building-europes-ai-infrastructure">
         <span class="ins-img"><img src="../../../assets/img/insights/serbian-company-ai-infrastructure.webp" alt="" loading="lazy"></span>
         <span class="ins-meta">Nenad Tešić · March 2026</span>
         <h3>A Serbian Company Building Europe’s AI Infrastructure</h3>
@@ -227,7 +273,7 @@
   <div class="wrap">
     <div class="foot-cols">
       <div><b>What we do</b><a href="../../../en/what-we-do/consulting/index.html">Consulting</a><a href="../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/what-we-do/ai-lab">AI Lab</a><a href="../../../en/what-we-do/infrastructure/index.html">AI Infrastructure</a></div>
-      <div><b>Company</b><a href="../../../en/about/index.html">About Egzakta</a><a href="../../../en/trust/index.html">Trust centre</a><a href="/en/careers">Careers</a><a href="../../../en/contact/index.html">Contact</a></div>
+      <div><b>Company</b><a href="../../../en/about/index.html">About Egzakta</a><a href="/en/about/leadership">Leadership</a><a href="/en/customers">Clients</a><a href="../../../en/trust/index.html">Trust centre</a><a href="/en/careers">Careers</a><a href="/en/about/press">Press</a><a href="../../../en/contact/index.html">Contact</a></div>
       <div><b>Offices</b><span>Belgrade · Novi Sad · Ljubljana · Amsterdam · Dubai</span></div>
       <div><b>Egzakta d.o.o.</b><span>Concept design, December 2026. Console answers are written from the site's own content.</span></div>
     </div>
@@ -235,6 +281,7 @@
       <span class="mono">ISO certified</span>
       <span class="iso-chip">42001</span><span class="iso-chip">27001</span><span class="iso-chip">27701</span><span class="iso-chip">22301</span><span class="iso-chip">20000-1</span><span class="iso-chip">9001</span><a href="/en/trust/certifications">+6 more →</a>
     </div>
+    <div class="foot-legal"><a href="/en/legal/privacy">Privacy</a><a href="/en/legal/cookies">Cookies</a><a href="/en/legal/terms">Terms</a><a href="/en/legal/accessibility">Accessibility</a><a href="/en/legal/impressum">Impressum</a></div>
   </div>
 </footer>
 

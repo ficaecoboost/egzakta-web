@@ -18,7 +18,15 @@
 <!-- Shared parts (menu, footer, console) are copied into every page; change them in all pages together.
      Visual pass 10 Dec 2026 (light bands removed later that day; photos now dissolve into the background): "Good AI strategy still needs somewhere to run" as a photo band (scene/architecture-hall.webp, mood only).
      11 Dec 2026 (Filip): the hero is the AI Infrastructure room from the doors page, with the LM TEK badge render in its far door;
-     the rest of the page is unchanged, with tags on its five parts. -->
+     the rest of the page is unchanged, with tags on its five parts.
+     Added from the Lovable relaunch on 14 Dec 2026 (Filip's rule: Lovable's extra text is added; hero, room and section order unchanged):
+     the datasheet and 4U8GPU10KW product links under the spec table, Components and Custom engineering (EK-Pro components, the
+     NVIDIA DGX Station A100 cooling and the five named projects, links to lmtek.com), the tender documents line in "Engineered and
+     assembled in the EU", "twenty-five years of EK liquid-cooling engineering" in the proof, the per-rack capacity line and the
+     "Size your AI infrastructure" link in the sizing steps, the partner programme (two partner types, what partners get, how a deal
+     flows, sales@lmtek.com and the lmtek.com partner links), the four questions, and Lovable's related links in "How it connects".
+     Still left out: Lovable's component, workstation and server renders and the LM TEK video (LM TEK assets, not cleared for
+     publication), its hero text (the hero stays as designed). -->
 <body class="pg pg-infrastructure" data-home="../../../index.html">
 <nav class="nav" aria-label="Main">
   <div class="wrap">
@@ -103,6 +111,7 @@
       <tr><th scope="row">Dimensions, weight</th><td>760 × 482 × 178 mm; about 38 kg barebone; 4U, 19-inch rack chassis</td></tr>
     </table>
   </div>
+  <div class="wrap"><div class="acts"><a class="btn btn-g" href="https://cdn.sanity.io/files/5gtqpiph/production/0bc2e86f34215074fab64c95ec639b1d526364bc.pdf?dl=LM-TEK_4U8GPU10KW_Datasheet_v2.1.pdf" target="_blank" rel="noopener">Download the datasheet (PDF, Rev 2.1) <span class="arrow">↗</span></a><a class="btn btn-g" href="/en/products/lmtek-ai-server">4U8GPU10KW AI server <span class="arrow">→</span></a></div></div>
 </section>
 
 <section class="band sec" aria-labelledby="h-ws">
@@ -119,18 +128,39 @@
   </div>
 </section>
 
+<section class="band sec" aria-labelledby="h-comp">
+  <div class="wrap ed-split">
+    <h2 id="h-comp">Components</h2>
+    <div>
+      <p class="lead">EK-Pro water blocks, radiators, pumps, manifolds and coolant, CNC-machined in Slovenia.</p>
+      <div class="acts"><a class="btn btn-g" href="https://www.lmtek.com/components" target="_blank" rel="noopener">Explore components <span class="arrow">↗</span></a></div>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-custom" style="padding-top:0">
+  <div class="wrap ed-split">
+    <h2 id="h-custom">Custom engineering</h2>
+    <div>
+      <p class="lead">Cooling engineered for NVIDIA DGX Station A100 (cooling system designed by EK engineers).</p>
+      <p style="color:var(--mute);margin-top:16px">Zoox · 2CRSi · Connect Tech · Revolve NTNU · X-Zell</p>
+      <div class="acts"><a class="btn btn-g" href="https://www.lmtek.com/custom-engineering" target="_blank" rel="noopener">Explore custom engineering <span class="arrow">↗</span></a></div>
+    </div>
+  </div>
+</section>
+
 <section class="band sec" aria-labelledby="h-eu">
   <div class="wrap">
     <div class="made">
       <div class="pin">Komenda, Slovenia<small>ENGINEERED AND ASSEMBLED IN THE EU</small></div>
-      <p id="h-eu">LM TEK platforms are engineered and assembled in Komenda, Slovenia, on the engineering and manufacturing base LM TEK shares with EK. For a tender, that means you can name where the hardware was designed, where it was built and which company answers for it, inside the EU and inside the same group that delivers your AI. Main components are sourced separately from the open enterprise market, with second sources.</p>
+      <p id="h-eu">LM TEK platforms are engineered and assembled in Komenda, Slovenia, on the engineering and manufacturing base LM TEK shares with EK. For a tender, that means you can name where the hardware was designed, where it was built and which company answers for it, inside the EU and inside the same group that delivers your AI. Main components are sourced separately from the open enterprise market, with second sources. Manufacturing origin, component sourcing and compliance documents are available for public-sector and regulated-industry tenders.</p>
     </div>
   </div>
 </section>
 
 <section class="band sec" id="proof" aria-labelledby="h-where">
   <div class="wrap">
-    <div class="sec-head"><p class="room-tag"><i aria-hidden="true"></i>Proof</p><h2 id="h-where">Where LM TEK platforms run</h2></div>
+    <div class="sec-head"><p class="room-tag"><i aria-hidden="true"></i>Proof</p><h2 id="h-where">Where LM TEK platforms run</h2><p>Twenty-five years of EK liquid-cooling engineering.</p></div>
     <div class="cols3 stagger">
       <article><h3>Inference in a bank's own server room</h3><p>KVARK and open-weight models run on 4U8GPU10KW servers in the room the bank already has, with no facility plumbing to install and no data leaving the building.</p></article>
       <article><h3>One delivery, from platform to server</h3><p>A single delivery from Egzakta with an LM TEK server and KVARK pre-installed, for an institution that wants one group accountable from AI platform to hardware.</p></article>
@@ -144,10 +174,11 @@
     <div class="sec-head"><h2 id="h-size">How we size your infrastructure</h2><p class="note-src">Illustrative planning guidance, not a quote or benchmark.</p></div>
     <ol class="num-steps">
       <li><h3>Your workloads</h3><p>Which models you plan to run, for how many users, and whether you only run them or also fine-tune them on your data.</p></li>
-      <li><h3>Your room</h3><p>Power per rack, room temperature up to 30 °C, floor load (about 38 kg per server before GPUs), and service access at the front.</p></li>
+      <li><h3>Your room</h3><p>The power and cooling capacity available per rack in the server room you already have. Plan for the heat: power per rack, room temperature up to 30 °C, floor load (about 38 kg per server before GPUs), and service access at the front.</p></li>
       <li><h3>Your growth</h3><p>How usage is expected to grow over the life of the hardware. A planning horizon of 3 to 5 years.</p></li>
       <li><h3>Our answer</h3><p>A configuration you can take to procurement: how many platforms, how many GPUs in each, and the power and space they need.</p></li>
     </ol>
+    <div class="acts"><a class="btn btn-g" href="../../../en/contact/index.html">Size your AI infrastructure <span class="arrow">→</span></a></div>
   </div>
 </section>
 
@@ -180,6 +211,52 @@
       <a href="../../../en/what-we-do/consulting/index.html"><small>LAYER 1</small>Consulting<span class="arrow">→</span></a>
       <a href="../../../en/what-we-do/solutions/index.html"><small>LAYER 2</small>Solutions<span class="arrow">→</span></a>
       <a href="../../../en/what-we-do/kvark/index.html"><small>LAYER 3</small>AI Lab<span class="arrow">→</span></a>
+      <a href="/en/industries/public-sector"><small>INDUSTRY</small>Public sector<span class="arrow">→</span></a>
+      <a href="/en/industries/energy-utilities"><small>INDUSTRY</small>Energy &amp; utilities<span class="arrow">→</span></a>
+      <a href="/en/insights/guides/on-prem-vs-cloud-ai-tco"><small>GUIDE</small>On-premise versus cloud AI: the five-year cost<span class="arrow">→</span></a>
+      <a href="/en/insights/reports/liquid-cooling-gpu-density-2026"><small>RESEARCH</small>Liquid cooling decides how much AI compute a room can actually run<span class="arrow">→</span></a>
+      <a href="/en/trust/data-protection"><small>TRUST</small>Data protection<span class="arrow">→</span></a>
+      <a href="/en/trust/certifications"><small>TRUST</small>Certifications<span class="arrow">→</span></a>
+      <a href="/en/offers/kvark-pilot-to-production"><small>START HERE</small>KVARK pilot-to-production<span class="arrow">→</span></a>
+      <a href="/en/offers"><small>START HERE</small>Ways to start<span class="arrow">→</span></a>
+      <a href="/en/faq"><small>START HERE</small>FAQ<span class="arrow">→</span></a>
+      <a href="/en/customers"><small>CUSTOMERS</small>See all customers<span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-partners">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-partners">LM TEK sells through partners</h2><p>LM TEK supplies the liquid-cooled platform and the engineering behind it. Partners complete the solution and own the customer relationship. LM TEK supplies the barebone platform and the cooling; partners specify and source GPUs, CPUs, memory and storage with the customer.</p></div>
+    <div class="two-lists">
+      <div><h3>For system integrators: deliver the hardware layer</h3><p style="color:var(--mute)">Specify, integrate and deliver dense GPU infrastructure on LM TEK's barebone platform, with a validated thermal envelope and water blocks.</p></div>
+      <div><h3>For AI consultancies: build on it</h3><p style="color:var(--mute)">Deliver the model, orchestration and adoption layers on LM TEK hardware, together with an integration partner. This is where Egzakta's consulting and the KVARK platform work.</p></div>
+    </div>
+    <div class="ed-split" style="margin-top:clamp(40px,5vw,64px)">
+      <div><h3 style="margin-bottom:18px">What partners get</h3><ul class="tick-list">
+        <li>A customer republish pack (product content and visuals)</li>
+        <li>Reference configurations as scoping tools</li>
+        <li>Engineering access for validation</li>
+        <li>Measurement reports under NDA</li>
+        <li>Qualified leads routed from LM TEK's solutions advisory</li></ul></div>
+      <div><h3 style="margin-bottom:18px">How a deal flows</h3><ol class="steps-v">
+        <li data-n="01"><h3>Enquiry</h3></li>
+        <li data-n="02"><h3>Scoping</h3></li>
+        <li data-n="03"><h3>Check against the validation specs</h3></li>
+        <li data-n="04"><h3>Quote</h3></li></ol></div>
+    </div>
+    <div class="acts"><a class="btn btn-g" href="https://www.lmtek.com/partners#become-a-partner" target="_blank" rel="noopener">Become an LM TEK partner <span class="arrow">↗</span></a><a class="btn btn-g" href="https://www.lmtek.com/partners#partner-network" target="_blank" rel="noopener">See the partner network <span class="arrow">↗</span></a><a class="btn btn-g" href="mailto:sales@lmtek.com">sales@lmtek.com</a></div>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-faq" style="padding-top:0">
+  <div class="wrap faq">
+    <div class="sec-head"><h2 id="h-faq">Questions</h2></div>
+    <div>
+      <details><summary>What hardware do we need to run AI on our premises?</summary><p>KVARK installs on suitable existing infrastructure, or arrives pre-installed on LM TEK servers. The LM TEK 4U8GPU10KW carries up to eight GPUs in a closed in-chassis liquid loop and fits a standard server room, with no external coolant distribution unit. We size the compute to the workloads your AI strategy actually needs, so you do not buy capacity you will not use.</p></details>
+      <details><summary>Is on-premise AI cheaper than cloud AI?</summary><p>It depends on volume and data. When usage is high and steady and the data is sensitive, owned infrastructure usually costs less over five years. When usage is low or irregular and the data is not sensitive, a cloud API can cost less. We model both options for you in the AI readiness assessment.</p></details>
+      <details><summary>What is the difference between on-premise, air-gapped, private cloud and hybrid AI?</summary><p>On-premise means the AI runs on servers in your own facility. Air-gapped is on-premise with no connection to the internet at all. Private cloud runs on infrastructure dedicated to you but managed elsewhere. Hybrid keeps sensitive services on-site and runs the rest in the cloud. KVARK supports all four, and we recommend the one your data and regulators require.</p></details>
+      <details><summary>How is this different from a sovereign AI factory hosted in my country?</summary><p>A hosted AI factory keeps data in the country, in the provider's data centre, on the provider's hardware. KVARK runs in your own server room, on servers you own, under the access rights you already manage. You keep the logs, the models and the hardware.</p></details>
     </div>
   </div>
 </section>
@@ -197,7 +274,7 @@
   <div class="wrap">
     <div class="foot-cols">
       <div><b>What we do</b><a href="../../../en/what-we-do/consulting/index.html">Consulting</a><a href="../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/what-we-do/ai-lab">AI Lab</a><a href="../../../en/what-we-do/infrastructure/index.html">AI Infrastructure</a></div>
-      <div><b>Company</b><a href="../../../en/about/index.html">About Egzakta</a><a href="../../../en/trust/index.html">Trust centre</a><a href="/en/careers">Careers</a><a href="../../../en/contact/index.html">Contact</a></div>
+      <div><b>Company</b><a href="../../../en/about/index.html">About Egzakta</a><a href="/en/about/leadership">Leadership</a><a href="/en/customers">Clients</a><a href="../../../en/trust/index.html">Trust centre</a><a href="/en/careers">Careers</a><a href="/en/about/press">Press</a><a href="../../../en/contact/index.html">Contact</a></div>
       <div><b>Offices</b><span>Belgrade · Novi Sad · Ljubljana · Amsterdam · Dubai</span></div>
       <div><b>Egzakta d.o.o.</b><span>Concept design, December 2026. Console answers are written from the site's own content.</span></div>
     </div>
@@ -205,6 +282,7 @@
       <span class="mono">ISO certified</span>
       <span class="iso-chip">42001</span><span class="iso-chip">27001</span><span class="iso-chip">27701</span><span class="iso-chip">22301</span><span class="iso-chip">20000-1</span><span class="iso-chip">9001</span><a href="/en/trust/certifications">+6 more →</a>
     </div>
+    <div class="foot-legal"><a href="/en/legal/privacy">Privacy</a><a href="/en/legal/cookies">Cookies</a><a href="/en/legal/terms">Terms</a><a href="/en/legal/accessibility">Accessibility</a><a href="/en/legal/impressum">Impressum</a></div>
   </div>
 </footer>
 

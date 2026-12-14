@@ -51,7 +51,7 @@ Read this first, then `CLAUDE.md` and `docs/roadmap.md`. Full handoff with paths
 
 ## The 39 remaining linked pages (2026-12-10)
 - Products hub and 14 products, 4 consulting subpages, AI Lab hub and 4 pages, 4 industries, 3 offers, AI Weekly / Guides / Reports / Glossary, the two home-page articles, Press, Events. All in `BUILT`. Product breadcrumbs are Home / Products; footer "AI Lab" links to the AI Lab page; inline styles moved into `pages.css`.
-- Not built: the other 185 Insights articles, five products listed on the hub without pages, AI Lab innovations (GEPA).
+- Not built: the other 185 Insights articles (since 2026-12-14 generated, see below), five products listed on the hub without pages, AI Lab innovations (GEPA).
 - Details, sources and open questions: `C:\Users\FilipNikolic\.claude\handbook\handoffs\2026-12-10-egzakta-web-pages-4.md`.
 
 ## Visual pass: light bands and photos (2026-12-10)
@@ -108,7 +108,22 @@ Read this first, then `CLAUDE.md` and `docs/roadmap.md`. Full handoff with paths
 ## Portraits: plain photos (2026-12-11)
 - Filip: no glow around the heads. The portrait spotlight is gone: `.pf` in style.css and `.apply .ph` in pages.css now show the photo as it is, full colour, 16px corners, thin border, no bottom fade. Leadership names got their 18px gap back above 600px wide. Wrappers in the HTML unchanged. Handbook: `handoffs/2026-12-11-egzakta-web-portraits-plain.md`.
 
+## Insights articles from egzakta.com (2026-12-14)
+- `tools/insights-gen.mjs` builds `en/insights/<slug>/` for every English post on egzakta.com/en/press-media: 143 generated + the 2 hand-made articles = 145. Text, author, date and cover as published (em dashes as hyphens). Skipped: 4 posts empty on egzakta.com, 5 written in Serbian in the English list (for `sr/`), 1 duplicate merged.
+- Article paths go into BUILT in main.js between `/*ins:start*/` and `/*ins:end*/`; egzakta.com article links on other pages (35 on 12 pages) now open the local page. Ask index keeps only title + description of generated articles (350 KB, tests 29/29).
+- New posts later: `node tools/insights-gen.mjs --refresh`, then `node tools/ask-index.mjs`. Do not edit generated pages by hand.
+- "All articles" on the Insights hub (Filip's OK, same day): years with counts, then every article by year (sticky year, rows: month, title, author), written by the generator between `<!--ins-all:start-->` and `<!--ins-all:end-->`; "Latest articles" button jumps there. The 12 "Latest articles" cards are still hand-written. AI Weekly issue pages not generated.
+- Details: `C:\Users\FilipNikolic\.claude\handbook\handoffs\2026-12-14-egzakta-web-insights-generator.md`.
+
+## Every sitemap page + Lovable text (2026-12-14, evening)
+- Filip's new source rule: what Lovable says is ADDED (egzakta.com text stays; Lovable wins on contradicting facts). CLAUDE.md and docs/product-pages.md updated.
+- Every English sitemap page now exists (353 pages) except 4 posts egzakta.com publishes in Serbian. Built by 8 parallel groups: products, offers hub, What we do, GEPA, Middle East, FAQ; 14 consulting subpages; 7 industries + 7 cases; 32 people + Facts, Group, Enablers; trust, legal, events; 21 reports, 5 guides, AI statistics, EU AI Act checklist; 11 tool pages (5 run in the browser on Lovable's logic, 6 text only). Lovable text added on ~40 existing pages.
+- Generator: article slugs follow the sitemap; 23 AI Weekly issue pages (en/insights/ai-weekly/<end date>); Insights hub has Lovable's Guides, Reports, Who writes here, Five themes, Resources.
+- Footer on all pages: Leadership, Clients, Press in Company; legal links row. Group CSS merged into pages.css; tool CSS in assets/css/tools.css, tool JS in assets/js/tools/.
+- Many content questions for Filip (ISO 27701/22301 status, legal texts, stock photos in case heroes, former colleagues, figures to confirm): full list in `C:\Users\FilipNikolic\.claude\handbook\handoffs\2026-12-14-egzakta-web-page-wave.md`.
+
 ## Open for Filip
+- Mark Pro font files are in the PUBLIC repo with a Preview & Print licence: web licence or remove (Outfit fallback).
 - How to share with colleagues: ZIP, office LAN server, or online (Vercel/Netlify).
 - Contact form backend (now mailto to office@egzakta.com).
 - ISO count (Lovable shows 10 and 12; site uses 12).

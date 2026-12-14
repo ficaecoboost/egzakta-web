@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI governance | Egzakta</title>
+<meta name="description" content="How KVARK supports EU AI Act logging, human oversight and deployer duties, DORA third-party registers and incident reporting, on servers you own. ISO/IEC 42001.">
+<link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../assets/css/style.css">
+<link rel="stylesheet" href="../../../assets/css/pages.css">
+</head>
+<!-- Shared parts (menu, footer, console) are copied into every page; change them in all pages together.
+     Copy: Lovable relaunch /en/trust/ai-governance (the page exists only there), as published on 14 Dec 2026, including the status note dated 5 October 2026.
+     The regulatory map keeps Lovable's empty cell (DORA register: no KVARK support stated). Scope list of ISO/IEC 42001 split into lines as on the Certifications page.
+     Left out: Lovable's "Guide" menu (About, Group, Leadership), newsletter and footer.
+     Photos: hero office/pair-computer-help (the same egzakta.com office photo Lovable uses), strip office/meeting-laptop. -->
+<body class="pg pg-trust-sub" data-home="../../../index.html">
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="../../../index.html" aria-label="Egzakta home">
+      <svg viewBox="0 0 425.24 83.51" fill="currentColor" aria-hidden="true"><polygon points="83.51 0 45.93 0 45.93 16.7 83.51 16.7 83.51 33.41 16.7 33.41 16.7 16.7 37.58 16.7 37.58 0 0 0 0 83.51 75.16 83.51 75.16 66.81 16.7 66.81 16.7 50.11 83.51 50.11 83.51 83.51 100.21 83.51 100.21 0 83.51 0"/><path d="M138.46,44.94v6.37h25.5v6.37h-31.880v-31.87h31.88v6.37h-25.5v6.37h25.5v6.38h-25.5Z"/><path d="M209.42,57.69h-25.5c-4.25,0-6.380-2.12-6.38-6.37v-19.13c0-4.25,2.12-6.37,6.38-6.37h25.5v6.37h-25.5v19.13h19.12v-6.37h-6.37v-6.38h12.75v19.13Z"/><path d="M254.06,57.69h-31.88l19.13-25.5h-19.13v-6.37h31.88l-19.13,25.5h19.13v6.37Z"/><path d="M275.29,54.51l-1.2,3.19h-7.27l12.75-31.87h6.37l12.75,31.87h-7.47l-1.2-3.19h-14.74ZM287.64,48.13l-4.88-12.75-4.98,12.75h9.86Z"/><path d="M311.46,57.69v-31.87h6.37v12.75l16.24-12.75h9.26l-19.13,16.34,19.13,15.54h-9.36l-16.14-12.75v12.75h-6.37Z"/><path d="M353.79,25.82h31.88v6.37h-12.75v25.5h-6.37v-25.5h-12.75v-6.37Z"/><path d="M401.83,54.51l-1.2,3.19h-7.27l12.75-31.87h6.37l12.75,31.87h-7.47l-1.2-3.19h-14.74ZM414.18,48.13l-4.88-12.75-4.98,12.75h9.86Z"/></svg>
+    </a>
+    <div class="links"><a href="../../../index.html#consulting">What we do</a><a href="../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/industries">Industries</a><a href="/en/insights">Insights</a><a href="/en/about">About</a></div>
+    <div class="nav-acts">
+      <button class="ask" data-open type="button" aria-label="Ask Egzakta"><span class="dot"></span><span class="t">Ask Egzakta</span><span class="kbd">Ctrl K</span></button>
+      <a class="btn btn-p btn-s" href="../../../en/contact/index.html">Book a conversation</a>
+    </div>
+    <button class="burger" id="burger" type="button" aria-label="Open menu">≡</button>
+  </div>
+</nav>
+
+<main id="top">
+<section class="band" aria-labelledby="h1">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../../../index.html">Home</a>/<a href="/en/trust">Trust and compliance</a>/<span aria-current="page">AI governance</span></nav>
+    <div class="split">
+      <div>
+        <span class="kicker">TRUST AND COMPLIANCE · AI GOVERNANCE</span>
+        <h1 id="h1">The evidence your regulator will ask for, kept on your own servers.</h1>
+        <p class="lead">Under the EU AI Act, obligations fall on the organisations that use AI as well as on those that build it. If you use AI in credit, insurance or public services, you will need to show what the system recorded, who oversaw each decision and how you manage the suppliers behind it. KVARK is built to produce that record inside your perimeter. This page shows where it helps and which duties stay with you.</p>
+        <div class="acts">
+          <a class="btn btn-p" href="/en/offers/eu-ai-act-review">Book an EU AI Act readiness review <span class="arrow">→</span></a>
+          <a class="btn btn-g" href="/en/insights/eu-ai-act-checklist">Get the EU AI Act checklist</a>
+        </div>
+        <p class="note-src">We give you an operational plan and the evidence. Legal opinions come from your lawyers.</p>
+      </div>
+      <figure class="ph"><img src="../../../assets/img/photos/office/pair-computer-help.webp" alt="Colleagues working together at a computer"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-label="Status of the rules" style="padding-top:0;padding-bottom:0">
+  <div class="wrap">
+    <div class="f-note"><small>Status as of 5 October 2026</small><p>The Digital Omnibus on AI, in force since 27 July 2026, moved the Annex III high-risk obligations to 2 December 2027 and the Annex I obligations to 2 August 2028. The Article 50 transparency duties apply since 2 August 2026, and the prohibited practices and GPAI rules were already in force. We update this note when the rules change.</p></div>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-four">
+  <div class="wrap ed-split">
+    <h2 id="h-four">Four rulebooks, one set of controls</h2>
+    <div class="f-text"><p>A bank or insurer that deploys AI answers to several regimes at once. The EU AI Act asks for logs and human oversight. DORA asks for a register of ICT third-party arrangements and for incident reporting. NIS2 and GDPR add their own security, breach and notification duties. In Serbia, the NBS decision on minimum ICT management standards has applied since 1 January 2026. The same few controls answer most of these questions: complete logs, people who can intervene, a clear record of suppliers and one account of what happened when something goes wrong.</p><p>The EU AI Act also reaches beyond EU borders: it applies when the output of an AI system is used in the EU, wherever the institution is based.</p></div>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-map" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-map">Where KVARK helps, and what stays yours</h2></div>
+    <table class="f-table">
+      <thead><tr><th scope="col">Obligation</th><th scope="col">What it asks for</th><th scope="col">How KVARK supports it</th><th scope="col">What stays with you</th></tr></thead>
+      <tbody>
+        <tr><td><b>Record-keeping</b>, EU AI Act Article 12</td><td data-l="What it asks for">High-risk AI systems log events automatically, so their operation can be traced.</td><td data-l="How KVARK supports it">Every prompt, answer and agent action is logged with the user and the sources used, on your servers, in a tamper-evident audit trail.</td><td data-l="What stays with you">Deciding which of your systems are high-risk.</td></tr>
+        <tr><td><b>Log retention</b>, Article 26</td><td data-l="What it asks for">Deployers keep the logs under their control for at least six months.</td><td data-l="How KVARK supports it">Logs stay on your infrastructure, under your retention policy.</td><td data-l="What stays with you">Setting and enforcing the retention period.</td></tr>
+        <tr><td><b>Human oversight</b>, Article 14</td><td data-l="What it asks for">People with the right competence can understand, monitor, step in and override.</td><td data-l="How KVARK supports it">Each answer shows its source, so a reviewer can check it. Agents run with a person confirming each decision, and decisions with financial or legal effect go to a person for approval.</td><td data-l="What stays with you">Naming competent staff and giving them the authority to act.</td></tr>
+        <tr><td><b>Deployer duties</b>, Article 26</td><td data-l="What it asks for">Use the system as instructed, assign oversight, monitor it and inform the people affected.</td><td data-l="How KVARK supports it">Documentation for EU AI Act, GDPR and NIS2 reviews of each use case, and real-time monitoring of activity.</td><td data-l="What stays with you">Informing workers and affected people, and a fundamental rights impact assessment (Article 27) where it applies.</td></tr>
+        <tr><td><b>Changing your role</b>, Article 25</td><td data-l="What it asks for">Substantially modifying a high-risk system can make the deployer its provider.</td><td data-l="How KVARK supports it">A model lifecycle record: which model gave which answer, and when it was replaced. Fine-tuning runs on your servers, with your data.</td><td data-l="What stays with you">Assessing your role with your lawyers before you modify a model.</td></tr>
+        <tr><td><b>Right to an explanation</b>, Article 86 and GDPR Article 22</td><td data-l="What it asks for">People affected by certain AI-assisted decisions can ask how the decision was reached.</td><td data-l="How KVARK supports it">Sources, model and approver are recorded for each decision.</td><td data-l="What stays with you">Answering the request.</td></tr>
+        <tr><td><b>DORA register of information</b></td><td data-l="What it asks for">Financial entities keep a register of all ICT third-party arrangements.</td><td data-l="How KVARK supports it"></td><td data-l="What stays with you">Classifying whether KVARK supports a critical or important function, and your exit plan.</td></tr>
+        <tr><td><b>Incident reporting</b>, EU AI Act Article 73, DORA, NIS2, GDPR Article 33</td><td data-l="What it asks for">Each regime has its own trigger, deadline and authority.</td><td data-l="How KVARK supports it">One log of what happened, who was involved and what the system returned, to support every report you file.</td><td data-l="What stays with you">Filing the notifications.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<div class="band pstrip" aria-hidden="true">
+  <div class="wrap pb-frame" data-par><img class="pb-img" src="../../../assets/img/photos/office/meeting-laptop.webp" alt="" loading="lazy"></div>
+</div>
+
+<section class="band sec" aria-labelledby="h-event" style="padding-top:0">
+  <div class="wrap ed-split">
+    <h2 id="h-event">One event, several reports</h2>
+    <div class="f-text"><p>A single incident can mean separate notifications under the EU AI Act, DORA or NIS2, and GDPR, each with its own clock: under GDPR, a personal data breach goes to the supervisory authority within 72 hours. What slows teams down is rebuilding the same facts for each report. When KVARK runs in your building, every prompt, answer, source and approval is already recorded in one place you control.</p></div>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-own" style="padding-top:0">
+  <div class="wrap ai-cert">
+    <div class="sec-head" style="margin-bottom:0">
+      <h2 id="h-own">How we govern our own AI</h2>
+      <p>Egzakta's AI management system is certified to ISO/IEC 42001 and audited every year. A named person is accountable for every model we deploy, and people approve the decisions that carry financial or legal effect.</p>
+      <div class="acts"><a class="btn btn-g" href="/en/trust/certifications">See current certificates <span class="arrow">→</span></a></div>
+    </div>
+    <div class="scope">
+      <small>SCOPE: CONSULTING SERVICES, INCLUDING</small>
+      <ul>
+        <li>AI Strategy Development</li>
+        <li>AI Transformation Support</li>
+        <li>AI Governance and Operating Model establishment</li>
+        <li>AI Workshops and Strategy Sessions</li>
+        <li>Implementation and Scaling of AI Tools and AI-Powered Systems</li>
+        <li>Development of Customized AI Solutions (PoC, MVP, full scale tools)</li>
+        <li>Technical Support for AI Solutions</li>
+        <li>Development and Launch of AI Powered Products and Platforms (Knowledge Management Systems, AI Assistants, Agents Workspaces, Business Health Check Advisors)</li>
+        <li>Research and Testing of AI Technologies and Architectures</li>
+        <li>Publication of AI Market Insights</li>
+        <li>Participation in AI Conferences and Roundtables</li>
+        <li>Delivery of AI Education and Training Programs</li>
+        <li>MBA-Level AI Module</li>
+      </ul>
+      <dl><dt>Initial certification</dt><dd>15 April 2026</dd></dl>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-dates" style="padding-top:0">
+  <div class="wrap ed-split">
+    <h2 id="h-dates">Why the dates matter</h2>
+    <div class="f-text"><p>For high-risk systems such as credit scoring, fines for breaching these obligations reach €15 million or 3% of global annual turnover (Article 99). The EU's Digital Omnibus moved the deadlines for high-risk obligations, so check the current dates before you plan.</p></div>
+  </div>
+</section>
+
+<section class="band" id="contact" style="padding-top:0">
+  <div class="wrap close">
+    <div><h2>Know where you stand in three weeks.</h2><p style="margin-top:16px;max-width:52ch">An inventory of every AI system you use, a risk classification and a gap plan your board and auditors can sign off.</p><p style="margin-top:12px">3 weeks. Fixed scope, fixed fee.</p></div>
+    <div style="justify-self:end"><a class="btn btn-g" href="/en/offers/eu-ai-act-review">Book an EU AI Act readiness review <span class="arrow">→</span></a></div>
+  </div>
+</section>
+</main>
+
+<footer class="band site-foot" style="padding-block:56px 40px">
+  <div class="wrap">
+    <div class="foot-cols">
+      <div><b>What we do</b><a href="../../../en/what-we-do/consulting/index.html">Consulting</a><a href="../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/what-we-do/ai-lab">AI Lab</a><a href="../../../en/what-we-do/infrastructure/index.html">AI Infrastructure</a></div>
+      <div><b>Company</b><a href="../../../en/about/index.html">About Egzakta</a><a href="/en/about/leadership">Leadership</a><a href="/en/customers">Clients</a><a href="../../../en/trust/index.html">Trust centre</a><a href="/en/careers">Careers</a><a href="/en/about/press">Press</a><a href="../../../en/contact/index.html">Contact</a></div>
+      <div><b>Offices</b><span>Belgrade · Novi Sad · Ljubljana · Amsterdam · Dubai</span></div>
+      <div><b>Egzakta d.o.o.</b><span>Concept design, December 2026. Console answers are written from the site's own content.</span></div>
+    </div>
+    <div class="foot-iso">
+      <span class="mono">ISO certified</span>
+      <span class="iso-chip">42001</span><span class="iso-chip">27001</span><span class="iso-chip">27701</span><span class="iso-chip">22301</span><span class="iso-chip">20000-1</span><span class="iso-chip">9001</span><a href="/en/trust/certifications">+6 more →</a>
+    </div>
+    <div class="foot-legal"><a href="/en/legal/privacy">Privacy</a><a href="/en/legal/cookies">Cookies</a><a href="/en/legal/terms">Terms</a><a href="/en/legal/accessibility">Accessibility</a><a href="/en/legal/impressum">Impressum</a></div>
+  </div>
+</footer>
+
+<div class="con" id="con" hidden role="dialog" aria-modal="true" aria-label="Ask Egzakta">
+  <div class="box">
+    <form id="qf"><span class="dot"></span><input id="qi" autocomplete="off" placeholder="Ask about Egzakta, KVARK, your data…" aria-label="Your question"><span class="kbd">Esc</span></form>
+    <div class="sug" id="sug"></div>
+    <div class="ans" id="ans" hidden></div>
+    <div class="note">Concept: answers come from egzakta.com content. A live version would run on KVARK.</div>
+  </div>
+</div>
+
+<div class="sheet" id="sheet" hidden>
+  <button class="burger" id="closeSheet" type="button" aria-label="Close menu" style="display:block">✕</button>
+  <a href="../../../index.html#consulting">What we do</a><a href="../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/industries">Industries</a><a href="/en/insights">Insights</a><a href="/en/about">About</a>
+  <a class="btn btn-p" href="../../../en/contact/index.html">Book a conversation <span class="arrow">→</span></a>
+</div>
+
+<script src="../../../assets/js/main.js" defer></script>
+</body>
+</html>

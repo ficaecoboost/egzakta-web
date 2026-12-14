@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sovereign AI: on-premise, local cloud or hyperscaler? | Egzakta</title>
+<meta name="description" content="Where should AI run in a regulated institution? On-premise, local cloud and hyperscaler AI compared on control, cost, audit and the way out.">
+<link rel="icon" href="../../../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../../assets/css/style.css">
+<link rel="stylesheet" href="../../../../assets/css/pages.css">
+</head>
+<!-- Shared parts (menu, footer, console) are copied into every page; change them in all pages together.
+     Copy: Lovable relaunch /en/insights/guides/sovereign-ai (the page exists only there): hero, every section, questions, sources and related links, as shown.
+     Left out: Lovable's photograph (AI-generated; office photo office/desk-plant.webp instead), the hero buttons "Book an AI readiness conversation" (no booking buttons in heroes; no newsletter).
+     Lovable has no closing band here: the site's standard one is used. Built by Group G, 14 Dec 2026 (generator: scratchpad wG/gen.mjs). -->
+<body class="pg pg-article pg-guide" data-home="../../../../index.html">
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="../../../../index.html" aria-label="Egzakta home">
+      <svg viewBox="0 0 425.24 83.51" fill="currentColor" aria-hidden="true"><polygon points="83.51 0 45.93 0 45.93 16.7 83.51 16.7 83.51 33.41 16.7 33.41 16.7 16.7 37.58 16.7 37.58 0 0 0 0 83.51 75.16 83.51 75.16 66.81 16.7 66.81 16.7 50.11 83.51 50.11 83.51 83.51 100.21 83.51 100.21 0 83.51 0"/><path d="M138.46,44.94v6.37h25.5v6.37h-31.880v-31.87h31.88v6.37h-25.5v6.37h25.5v6.38h-25.5Z"/><path d="M209.42,57.69h-25.5c-4.25,0-6.380-2.12-6.38-6.37v-19.13c0-4.25,2.12-6.37,6.38-6.37h25.5v6.37h-25.5v19.13h19.12v-6.37h-6.37v-6.38h12.75v19.13Z"/><path d="M254.06,57.69h-31.88l19.13-25.5h-19.13v-6.37h31.88l-19.13,25.5h19.13v6.37Z"/><path d="M275.29,54.51l-1.2,3.19h-7.27l12.75-31.87h6.37l12.75,31.87h-7.47l-1.2-3.19h-14.74ZM287.64,48.13l-4.88-12.75-4.98,12.75h9.86Z"/><path d="M311.46,57.69v-31.87h6.37v12.75l16.24-12.75h9.26l-19.13,16.34,19.13,15.54h-9.36l-16.14-12.75v12.75h-6.37Z"/><path d="M353.79,25.82h31.88v6.37h-12.75v25.5h-6.37v-25.5h-12.75v-6.37Z"/><path d="M401.83,54.51l-1.2,3.19h-7.27l12.75-31.87h6.37l12.75,31.87h-7.47l-1.2-3.19h-14.74ZM414.18,48.13l-4.88-12.75-4.98,12.75h9.86Z"/></svg>
+    </a>
+    <div class="links"><a href="../../../../index.html#consulting">What we do</a><a href="../../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/industries">Industries</a><a href="/en/insights">Insights</a><a href="/en/about">About</a></div>
+    <div class="nav-acts">
+      <button class="ask" data-open type="button" aria-label="Ask Egzakta"><span class="dot"></span><span class="t">Ask Egzakta</span><span class="kbd">Ctrl K</span></button>
+      <a class="btn btn-p btn-s" href="../../../../en/contact/index.html">Book a conversation</a>
+    </div>
+    <button class="burger" id="burger" type="button" aria-label="Open menu">≡</button>
+  </div>
+</nav>
+
+<main id="top">
+<article class="band art" aria-labelledby="h1">
+  <div class="wrap">
+    <div class="art-col">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="../../../../index.html">Home</a>/<a href="/en/insights">Insights</a>/<a href="/en/insights/guides">Guides</a>/<span aria-current="page">Sovereign AI guide: on-premise, local cloud or hyperscaler</span></nav>
+      <header class="art-head">
+        <span class="kicker">GUIDE</span>
+        <h1 id="h1">Sovereign AI in your own building: on-premise, local cloud or hyperscaler?</h1>
+        <p class="lead">Three places your AI can run, and what each one means for control, cost and audit.</p>
+        <div class="acts"><a class="btn btn-p" href="/en/offers/kvark-business-analysis">Start with KVARK business analysis <span class="arrow">→</span></a></div>
+      </header>
+    </div>
+    <figure class="art-cover"><img src="../../../../assets/img/photos/office/desk-plant.webp" alt=""></figure>
+    <div class="art-col">
+      
+      <nav class="g-toc" aria-label="On this page"><small>ON THIS PAGE</small><ol><li><a href="#the-short-answer">The short answer</a></li><li><a href="#three-places-your-ai-can-run">Three places your AI can run</a></li><li><a href="#how-the-three-options-compare">How the three options compare</a></li><li><a href="#when-the-cloud-is-the-right-answer">When the cloud is the right answer</a></li><li><a href="#what-regulators-actually-ask">What regulators actually ask</a></li><li><a href="#what-it-costs-over-five-years">What it costs over five years</a></li><li><a href="#what-running-ai-in-your-building-asks-of-you">What running AI in your building asks of you</a></li><li><a href="#five-questions-for-every-ai-workload">Five questions for every AI workload</a></li><li><a href="#how-egzakta-helps">How Egzakta helps</a></li><li><a href="#where-this-fits-in-the-stack">Where this fits in the stack</a></li><li><a href="#questions">Questions</a></li><li><a href="#sources">Sources</a></li></ol></nav>
+      <div class="art-body">
+<h2 id="the-short-answer">The short answer</h2>
+<p>Sovereign AI means running artificial intelligence on infrastructure your institution owns or controls, so that no data leaves an environment you govern. In practice there are three places AI can run: a hyperscaler's cloud, a hosted AI service in your country, or your own building. Keeping data in the country is not the same as keeping it under your control.</p>
+<p>Most regulated institutions end up using more than one. The useful question is not which option is best in general, but which of your workloads must stay inside your perimeter and which can safely run elsewhere.</p>
+<h2 id="three-places-your-ai-can-run">Three places your AI can run</h2>
+<ul><li><strong>Hyperscaler cloud AI.</strong> You reach the models through an API in the provider's data centres, usually outside your country. You pay per token, the newest frontier models arrive there first and there is nothing to install. Every request takes data outside your perimeter.</li><li><strong>Hosted AI in your country.</strong> A local provider runs the models in its own data centre, so data stays within national borders. You pay per token or per GPU hour. The hardware, the facility and the people who operate them belong to the provider.</li><li><strong>AI in your building.</strong> The platform and the models run on servers in your own server room, or in a facility you control, and can operate with no internet connection at all. The hardware is an asset on your balance sheet and the logs stay with you.</li></ul>
+<p>Between these sit private cloud, which runs on infrastructure dedicated to you but managed elsewhere, and hybrid set-ups, which keep sensitive services on-site and run the rest in the cloud.</p>
+<h2 id="how-the-three-options-compare">How the three options compare</h2>
+<div class="g-tbl"><table>
+<thead><tr><td></td><th scope="col">Hyperscaler cloud AI</th><th scope="col">Hosted AI in your country</th><th scope="col">AI in your building</th></tr></thead>
+<tbody>
+<tr><th scope="row">Where data is processed</th><td data-l="Hyperscaler cloud AI">The provider's data centres</td><td data-l="Hosted AI in your country">The provider's data centre, in your country</td><td data-l="AI in your building">Your server room, air-gapped if needed</td></tr>
+<tr><th scope="row">Who owns the hardware</th><td data-l="Hyperscaler cloud AI">The provider</td><td data-l="Hosted AI in your country">The provider</td><td data-l="AI in your building">You</td></tr>
+<tr><th scope="row">How you pay</th><td data-l="Hyperscaler cloud AI">Per token, growing with use</td><td data-l="Hosted AI in your country">Per token or per GPU hour</td><td data-l="AI in your building">An owned asset with a known cost</td></tr>
+<tr><th scope="row">Access rights</th><td data-l="Hyperscaler cloud AI">Set up again in a new tool</td><td data-l="Hosted AI in your country">Set up again in a new tool</td><td data-l="AI in your building">Inherited from your existing systems</td></tr>
+<tr><th scope="row">Who holds the logs</th><td data-l="Hyperscaler cloud AI">The provider and you</td><td data-l="Hosted AI in your country">The provider and you</td><td data-l="AI in your building">You</td></tr>
+</tbody></table></div>
+<p>Data residency rules ask where your data sits. Your regulator, your board and your clients ask a second question: who controls it. Only the third column gives the same answer to both.</p>
+<h2 id="when-the-cloud-is-the-right-answer">When the cloud is the right answer</h2>
+<p>We sell on-premise AI, so it is worth saying plainly where it loses. A cloud API is usually the better choice when usage is low or irregular, when the data is not sensitive and when you need the newest frontier model the week it is released. It is also the fastest way to find out whether a use case is worth pursuing at all.</p>
+<p>Hosted AI in your country fits when your rules require data to stay within national borders but allow processing in a provider's facility, and when you would rather rent capacity than run it. For many companies and public bodies that is enough. Test it against your regulator's expectations, your contracts and your own policies, not against a marketing claim.</p>
+<p>Owning the infrastructure wins when usage is high and steady, when data cannot leave your perimeter and when every query has to be logged under your own control.</p>
+<h2 id="what-regulators-actually-ask">What regulators actually ask</h2>
+<p>The EU AI Act does not require AI to run on your premises. What regulators ask, across the rules below, is whether you can show that you have kept control.</p>
+<ul><li><strong>EU AI Act:</strong> there is no data residency rule, but deployers of high-risk systems must keep the logs those systems generate under their own control for at least six months, and assign competent people to oversee them.</li><li><strong>GDPR:</strong> personal data may be transferred outside the EU only with safeguards (Chapter V).</li><li><strong>DORA:</strong> financial entities keep a register of their ICT third-party arrangements and assess concentration and exit risk for those providers.</li><li><strong>National Bank of Serbia:</strong> the decision on minimum standards for managing the ICT system of a financial institution has applied since 1 January 2026.</li></ul>
+<p>Each of these is easier to satisfy when the logs, the hardware and the access rights are yours. Each can be satisfied in the cloud as well, with more contracts, more evidence and more reliance on someone else's answers.</p>
+<p>The market is moving the same way. Gartner found that 61% of CIOs in Western Europe expect to use more local or regional cloud providers because of geopolitics (2025, 241 respondents), and McKinsey reports that 71% of senior executives see sovereign AI as an existential or strategic imperative (300 respondents).</p>
+<h2 id="what-it-costs-over-five-years">What it costs over five years</h2>
+<p>The honest answer is that it depends on the scenario. Three variables decide most of it: how much the AI is used, how steady that use is, and how sensitive the data is. Cloud AI is priced per token, so the bill grows with every user and every agent you add. Owned infrastructure costs more on day one and then behaves like any other asset: you know what it costs to run, and new users change the bill only when you need more capacity.</p>
+<p>Budget overruns are common either way. Gartner expects at least half of generative AI initiatives to exceed their budget by 2028. A cost model you can defend therefore starts from your volumes, your data classification and a five-year horizon, not from a vendor's average.</p>
+<p>Until our calculator is published, we model both options for you in the AI readiness assessment. <a href="/en/tools/ai-tco-calculator">Open the 5-year TCO calculator</a> and <a href="/en/insights/guides/on-prem-vs-cloud-ai-tco">read its methodology</a>.</p>
+<h2 id="what-running-ai-in-your-building-asks-of-you">What running AI in your building asks of you</h2>
+<p>Owning the stack means owning its operation. Three questions deserve an answer before you commit.</p>
+<ol><li><strong>Do you have the room?</strong> Dense GPU servers produce heat that conventional server rooms were not built for. Liquid-cooled platforms such as the LM TEK 4U8GPU10KW carry up to eight GPUs and fit a standard server room, with no external coolant distribution unit.</li><li><strong>Will the models keep up?</strong> Open-weight models have closed most of the gap. The Stanford AI Index measured the difference between the best closed model and the best open-weight model falling from 8.04% to 1.70% between January 2024 and February 2025. A platform that runs several models side by side lets you replace one without rebuilding the rest.</li><li><strong>Who will run it?</strong> Someone has to size the compute, update the platform and watch the logs. Decide whether that is your team, a partner or both, and write it into the plan before the hardware arrives.</li></ol>
+<h2 id="five-questions-for-every-ai-workload">Five questions for every AI workload</h2>
+<p>Classify each AI workload on its own, not the institution as a whole:</p>
+<ol><li>Does the workload touch personal, client or classified data?</li><li>Would your regulator, your auditor or your board accept that data being processed in a facility you do not control?</li><li>Is usage high and steady, or low and irregular?</li><li>Do you need the newest frontier model, or a capable model you control?</li><li>How long would it take you to leave the provider if you had to?</li></ol>
+<p>If the first two answers point inside, the workload belongs in your building. If usage is low, the data is not sensitive and speed matters most, the cloud is a sensible place to start. Most institutions end up with a hybrid: sensitive services on-site, everything else wherever it runs best.</p>
+<h2 id="how-egzakta-helps">How Egzakta helps</h2>
+<p><a href="/en/what-we-do/kvark">KVARK</a> runs assistants, enterprise search and agents on your premises or fully air-gapped. It inherits the access rights you already manage, shows the source behind every answer and logs every query, so the evidence your regulator asks for stays with you. It runs on <a href="/en/what-we-do/infrastructure">LM TEK servers</a> engineered by our own group, or on suitable infrastructure you already have, and it supports private cloud and hybrid set-ups when part of the work can run outside.</p>
+<p>We start with the decision, not the hardware. In an AI readiness conversation, a partner helps you sort out which workloads must stay inside. A six-week KVARK pilot then puts one use case to work on your premises, with success criteria agreed on day one.</p>
+<h2 id="where-this-fits-in-the-stack">Where this fits in the stack</h2>
+<ul><li><strong>Consulting:</strong> decides which workloads must stay inside your perimeter and builds the business case for each one.</li><li><strong>Solutions:</strong> puts the processes and documents in order, so the AI works on clean, recorded data.</li><li><strong>KVARK:</strong> runs the assistants, search and agents inside your perimeter and logs every query.</li><li><strong>LM TEK, an Egzakta company:</strong> supplies liquid-cooled servers, sized to your workloads, for a standard server room.</li></ul>
+<h2 id="questions">Questions</h2>
+<div class="faq g-faq">
+<details><summary>What is sovereign AI?</summary><p>Sovereign AI means running AI on infrastructure your institution owns or controls, so that no data leaves an environment you govern. Data processed in a provider's data centre in your own country stays in the country, but not under your control.</p></details>
+<details><summary>What is the difference between on-premise, air-gapped, private cloud and hybrid AI?</summary><p>On-premise means the AI runs on servers in your own facility. Air-gapped is on-premise with no connection to the internet at all. Private cloud runs on infrastructure dedicated to you but managed elsewhere. Hybrid keeps sensitive services on-site and runs the rest in the cloud.</p></details>
+<details><summary>Is on-premise AI cheaper than cloud AI?</summary><p>It depends on volume and data. When usage is high and steady and the data is sensitive, owned infrastructure usually costs less over five years. When usage is low or irregular and the data is not sensitive, a cloud API can cost less. We model both options for you in the AI readiness assessment.</p></details>
+<details><summary>Does the EU AI Act require AI to run on-premise?</summary><p>No. The EU AI Act has no data residency rule. It does require deployers of high-risk systems to keep the logs under their own control for at least six months and to assign competent people to oversee them, which is easier when the system runs on your own servers.</p></details>
+<details><summary>Are open-weight models good enough for production?</summary><p>For most enterprise work, yes. The Stanford AI Index measured the gap between the best closed model and the best open-weight model falling from 8.04% to 1.70% between January 2024 and February 2025. When the newest frontier model matters more than control, the cloud remains the better fit.</p></details>
+<details><summary>Do we need a new data centre to run AI on our premises?</summary><p>Not necessarily. Liquid-cooled platforms such as the LM TEK 4U8GPU10KW carry up to eight GPUs and fit a standard server room, with no external coolant distribution unit. Sizing the compute to your actual workloads keeps you from paying for capacity you will not use.</p></details>
+<details><summary>Can we use cloud AI and on-premise AI together?</summary><p>Yes, and most institutions do. Sensitive workloads run inside your perimeter, and work on data that is not sensitive can run in the cloud. Classify each workload on its own rather than choosing one model for the whole institution.</p></details>
+</div>
+<h2 id="sources">Sources</h2>
+<ul class="g-src"><li>Gartner survey of CIOs on cloud sovereignty, 2025, 241 respondents, via <a href="https://www.theregister.com/2025/11/13/gartner_cio_cloud_sovereignty/" target="_blank" rel="noopener">The Register</a></li><li>McKinsey, sovereign AI research presented by Ruben Schaubroeck, 2025 and 2026, via <a href="https://www.jbs.cam.ac.uk/wp-content/uploads/2026/07/Ruben-Schaubroeck-Sovereign-AI.pdf" target="_blank" rel="noopener">Cambridge Judge Business School</a></li><li>Gartner forecast on generative AI budgets, 2026, via <a href="https://thejournal.com/articles/2026/06/22/report-half-of-gen-ai-projects-could-exceed-budget-by-2028.aspx" target="_blank" rel="noopener">THE Journal</a></li><li>Stanford HAI, <a href="https://hai.stanford.edu/ai-index/2025-ai-index-report/technical-performance" target="_blank" rel="noopener">AI Index Report 2025, technical performance</a></li><li>EU AI Act, <a href="https://artificialintelligenceact.eu/article/26/" target="_blank" rel="noopener">Article 26</a>, and the <a href="/en/insights/guides/eu-ai-act">Egzakta EU AI Act guide</a> for GDPR Chapter V and DORA</li><li>National Bank of Serbia, <a href="https://nbs.rs/export/sites/NBS_site/documents/propisi/propisi-sis/min_standardi_upravljanja_IT_sistemom_2026.pdf" target="_blank" rel="noopener">decision on minimum standards for managing the ICT system of a financial institution</a>, Official Gazette 102/2024</li><li><a href="/en/what-we-do/infrastructure">LM TEK 4U8GPU10KW</a>, Egzakta product specification</li></ul>
+      </div>
+      <div class="art-foot">
+        <nav class="layer-links" aria-label="Related pages">
+          <a href="/en/insights"><small>INSIGHTS</small><span>Insights</span><span class="arrow">→</span></a>
+          <a href="/en/insights/ai-statistics"><small>STATISTICS</small><span>AI statistics</span><span class="arrow">→</span></a>
+          <a href="/en/insights/glossary"><small>GLOSSARY</small><span>Glossary</span><span class="arrow">→</span></a>
+          <a href="/en/insights/guides"><small>GUIDES</small><span>Guides</span><span class="arrow">→</span></a>
+          <a href="/en/insights/guides/ai-pilot-to-production"><small>GUIDE</small><span>From AI pilot to production</span><span class="arrow">→</span></a>
+        </nav>
+      </div>
+    </div>
+  </div>
+</article>
+
+<section class="band" id="contact" style="padding-top:0">
+  <div class="wrap close">
+    <div><h2>Tell us where you want to go.</h2><p style="margin-top:16px;max-width:52ch">A partner reads every message and replies within one business day.</p></div>
+    <div style="justify-self:end"><a class="btn btn-g" href="/en/contact">Book a conversation <span class="arrow">→</span></a></div>
+  </div>
+</section>
+</main>
+</main>
+
+<footer class="band site-foot" style="padding-block:56px 40px">
+  <div class="wrap">
+    <div class="foot-cols">
+      <div><b>What we do</b><a href="../../../../en/what-we-do/consulting/index.html">Consulting</a><a href="../../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/what-we-do/ai-lab">AI Lab</a><a href="../../../../en/what-we-do/infrastructure/index.html">AI Infrastructure</a></div>
+      <div><b>Company</b><a href="../../../../en/about/index.html">About Egzakta</a><a href="/en/about/leadership">Leadership</a><a href="/en/customers">Clients</a><a href="../../../../en/trust/index.html">Trust centre</a><a href="/en/careers">Careers</a><a href="/en/about/press">Press</a><a href="../../../../en/contact/index.html">Contact</a></div>
+      <div><b>Offices</b><span>Belgrade · Novi Sad · Ljubljana · Amsterdam · Dubai</span></div>
+      <div><b>Egzakta d.o.o.</b><span>Concept design, December 2026. Console answers are written from the site's own content.</span></div>
+    </div>
+    <div class="foot-iso">
+      <span class="mono">ISO certified</span>
+      <span class="iso-chip">42001</span><span class="iso-chip">27001</span><span class="iso-chip">27701</span><span class="iso-chip">22301</span><span class="iso-chip">20000-1</span><span class="iso-chip">9001</span><a href="/en/trust/certifications">+6 more →</a>
+    </div>
+    <div class="foot-legal"><a href="/en/legal/privacy">Privacy</a><a href="/en/legal/cookies">Cookies</a><a href="/en/legal/terms">Terms</a><a href="/en/legal/accessibility">Accessibility</a><a href="/en/legal/impressum">Impressum</a></div>
+  </div>
+</footer>
+
+<div class="con" id="con" hidden role="dialog" aria-modal="true" aria-label="Ask Egzakta">
+  <div class="box">
+    <form id="qf"><span class="dot"></span><input id="qi" autocomplete="off" placeholder="Ask about Egzakta, KVARK, your data…" aria-label="Your question"><span class="kbd">Esc</span></form>
+    <div class="sug" id="sug"></div>
+    <div class="ans" id="ans" hidden></div>
+    <div class="note">Concept: answers come from egzakta.com content. A live version would run on KVARK.</div>
+  </div>
+</div>
+
+<div class="sheet" id="sheet" hidden>
+  <button class="burger" id="closeSheet" type="button" aria-label="Close menu" style="display:block">✕</button>
+  <a href="../../../../index.html#consulting">What we do</a><a href="../../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/industries">Industries</a><a href="/en/insights">Insights</a><a href="/en/about">About</a>
+  <a class="btn btn-p" href="../../../../en/contact/index.html">Book a conversation <span class="arrow">→</span></a>
+</div>
+
+<script src="../../../../assets/js/main.js" defer></script>
+</body>
+</html>

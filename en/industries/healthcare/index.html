@@ -14,10 +14,13 @@
 </head>
 <!-- Shared parts (menu, footer, console) are copied into every page; change them in all pages together.
      Copy: egzakta.com/en/healthcare (wins: hero, problem, what we do, the case in focus, the experts).
-     From the Lovable relaunch (option C): client logo, "Order first, intelligence second" (egzakta.com has no "How we work" here),
+     From the Lovable relaunch: client logo, "Order first, intelligence second" (egzakta.com has no "How we work" here),
      the four layers, relevant products, ways to start, the closing call.
-     Left out: Lovable's health-data section (GDPR Article 9, NIS2, EU AI Act Annex III), "By segment" (egzakta.com's three
-     segments used instead), the FAQ, the related-links block, TubeIQ's "10 to 12 weeks" figure.
+     Added from Lovable on 14 Dec 2026 (Filip's source rule: egzakta.com text stays, Lovable's extra text is added):
+     the health-data section (GDPR Article 9, NIS2, EU AI Act Annex III), "By segment" (its hospitals line under
+     egzakta.com's hospitals card, plus health insurance funds and ministries and health agencies as cards 04 and 05),
+     TubeIQ's "10 to 12 weeks", the RFZO case link, links to the experts' pages, the three questions and the related links.
+     Left out: Lovable's hero (egzakta.com's stays).
      Photos: Egzakta office (egzakta.com healthcare page; careers set). The surgeon photo is stock and is not used.
      Visual pass 10 Dec 2026 (light bands removed later that day; photos now dissolve into the background): light bands on the four layers and ways to start; photo strip before the case (scene/clinician-tablet, stock, background only). -->
 <body class="pg pg-ind" data-home="../../../index.html">
@@ -68,6 +71,16 @@
   </div>
 </section>
 
+<section class="band sec" aria-labelledby="h-reg" style="padding-top:0">
+  <div class="wrap ed-split">
+    <h2 id="h-reg">Health data needs the strictest handling.</h2>
+    <div>
+      <p class="lead">Data about health is a special category of personal data under the GDPR (Article 9) and the Serbian Law on Personal Data Protection, which means stricter grounds for processing and stronger safeguards. Healthcare providers fall under NIS2 as a sector of high criticality.</p>
+      <p style="color:var(--mute);margin-top:16px">Under the EU AI Act, AI that public authorities use to decide eligibility for healthcare services and benefits is high-risk (Annex III). For most health institutions, sending patient or claims data to an external AI service is often the step the DPO will not sign.</p>
+    </div>
+  </div>
+</section>
+
 <section class="band sec" aria-labelledby="h-order" style="padding-top:0">
   <div class="wrap cr-how">
     <div class="sec-head" style="margin-bottom:0">
@@ -94,10 +107,12 @@
 <section class="band sec" aria-labelledby="h-what" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head"><h2 id="h-what">What we do</h2></div>
-    <div class="promises stagger">
-      <article><small>01</small><h3>Hospitals and clinical centres</h3><p>Optimising operational processes, reducing costs and introducing technology that improves service quality without threatening financial stability.</p></article>
+    <div class="promises x5 stagger">
+      <article><small>01</small><h3>Hospitals and clinical centres</h3><p>Optimising operational processes, reducing costs and introducing technology that improves service quality without threatening financial stability.</p><p>Procurement from request to pay, document management, and maintenance of medical equipment with a full asset registry and audit trail.</p></article>
       <article><small>02</small><h3>Private healthcare providers</h3><p>Building a business model that balances service quality and profitability, with a clear strategy for growth and market positioning.</p></article>
       <article><small>03</small><h3>Pharmaceutical and medtech companies</h3><p>Improving the operating model, aligning with regulatory requirements and defining a strategy for entering new markets.</p></article>
+      <article><small>04</small><h3>Health insurance funds</h3><p>Central procurement of medicines and equipment, links with medical institutions and suppliers, invoicing and financial control.</p></article>
+      <article><small>05</small><h3>Ministries and health agencies</h3><p>Case and document management, financial management and control, and AI over regulations and archives.</p></article>
     </div>
   </div>
 </section>
@@ -106,7 +121,7 @@
   <div class="wrap">
     <div class="sec-head"><h2 id="h-prod">Relevant products</h2></div>
     <ul class="prod-list stagger">
-      <li class="on"><a href="/en/products/tubeiq-bpm"><b>TubeIQ BPM</b><p>Runs credit, case and approval processes in one recorded workflow, next to your systems.</p><span class="go">See TubeIQ BPM <span class="arrow">→</span></span></a></li>
+      <li class="on"><a href="/en/products/tubeiq-bpm"><b>TubeIQ BPM</b><p>Runs credit, case and approval processes in one recorded workflow. A core process typically goes live in 10 to 12 weeks, next to your systems. Longer for more complex processes.</p><span class="go">See TubeIQ BPM <span class="arrow">→</span></span></a></li>
       <li class="on"><a href="/en/products/edocumentus"><b>eDocumentus</b><p>Runs documents from creation to archive with version control, e-signatures, retention rules and a full audit trail. Works with TubeIQ, ERP and SEF.</p><span class="go">See eDocumentus <span class="arrow">→</span></span></a></li>
       <li class="on"><a href="/en/products/pifc"><b>PIFC (eFUK)</b><p>Builds approval limits and mandatory checks into everyday workflows and generates the annual report to the Ministry of Finance from live data.</p><span class="go">See PIFC <span class="arrow">→</span></span></a></li>
       <li class="on"><a href="/en/products/ibm-maximo"><b>IBM Maximo / MAS</b><p>Egzakta, an IBM partner, implements and upgrades IBM Maximo and MAS: asset registry, maintenance planning and work orders, integrated with ERP and finance.</p><span class="go">See IBM Maximo / MAS <span class="arrow">→</span></span></a></li>
@@ -127,7 +142,7 @@
       <p>National health systems carry a specific kind of digital burden. A single fund often oversees insurance eligibility for millions of citizens, procures medicines and equipment for public hospitals and clinics, adjudicates claims and manages the flow of money among ministries, providers and suppliers. Every piece of that has its own rules, its own data model and its own tolerance for error.</p>
       <p>Our engagements in the sector centre on one such institution: a national health insurance fund whose platform runs eligibility, spend, procurement and stakeholder integration across the health system. The work began with an ICT strategy and software architecture assessment. From there, twenty successful projects were delivered over a two-year PMO engagement, replacing an outdated ERP and fragmented systems with a unified platform. New modules were built for e-invoicing, a finance portal and SAP integration. Ministries, medical institutions and suppliers were connected through unified APIs. Beyond that fund, we have supported clinical institutions with document management and workflow platforms, extending the same discipline to hospital operations.</p>
       <p>The platform has been live for over three years and operates almost entirely paperless. When health-system software is built to be owned by the institution, it works as long as the mandate does.</p>
-      <div class="acts"><a class="btn btn-g" href="/en/customers">See all clients <span class="arrow">→</span></a></div>
+      <div class="acts"><a class="btn btn-g" href="/en/customers/rfzo">Read the case <span class="arrow">→</span></a><a class="btn btn-g" href="/en/customers">See all clients <span class="arrow">→</span></a></div>
     </div>
     <dl>
       <div><dt>20</dt><dd>projects delivered in 24 months</dd></div>
@@ -152,11 +167,34 @@
   <div class="wrap">
     <div class="sec-head"><h2 id="h-experts">Experts</h2></div>
     <div class="experts stagger">
-      <div><span class="pf"><img src="../../../assets/img/people/marko-markovic-lg.webp" alt="Portrait of Marko Marković" loading="lazy"></span><b>Marko Marković</b><span>Managing Partner</span></div>
-      <div><span class="pf"><img src="../../../assets/img/people/ivana-visnjic.webp" alt="Portrait of Ivana Višnjić" loading="lazy"></span><b>Ivana Višnjić</b><span>Junior Partner, Netherlands</span></div>
-      <div><span class="pf"><img src="../../../assets/img/people/ljiljana-milic.webp" alt="Portrait of Ljiljana Milić" loading="lazy"></span><b>Ljiljana Milić</b><span>Senior Director, Consulting</span></div>
-      <div><span class="pf"><img src="../../../assets/img/people/marko-dadic.webp" alt="Portrait of Marko Dadić" loading="lazy"></span><b>Marko Dadić</b><span>Director, Egzakta AI Lab and Senior Manager, Egzakta Consulting</span></div>
-      <div><span class="pf"><img src="../../../assets/img/people/jovana-trifunovic.webp" alt="Portrait of Jovana Trifunović" loading="lazy"></span><b>Jovana Trifunović</b><span>Consultant</span></div>
+      <div><span class="pf"><img src="../../../assets/img/people/marko-markovic-lg.webp" alt="Portrait of Marko Marković" loading="lazy"></span><b><a href="/en/about/people/marko-markovic">Marko Marković</a></b><span>Managing Partner</span></div>
+      <div><span class="pf"><img src="../../../assets/img/people/ivana-visnjic.webp" alt="Portrait of Ivana Višnjić" loading="lazy"></span><b><a href="/en/about/people/ivana-visnjic">Ivana Višnjić</a></b><span>Junior Partner, Netherlands</span></div>
+      <div><span class="pf"><img src="../../../assets/img/people/ljiljana-milic.webp" alt="Portrait of Ljiljana Milić" loading="lazy"></span><b><a href="/en/about/people/ljiljana-milic">Ljiljana Milić</a></b><span>Senior Director, Consulting</span></div>
+      <div><span class="pf"><img src="../../../assets/img/people/marko-dadic.webp" alt="Portrait of Marko Dadić" loading="lazy"></span><b><a href="/en/about/people/marko-dadic">Marko Dadić</a></b><span>Director, Egzakta AI Lab and Senior Manager, Egzakta Consulting</span></div>
+      <div><span class="pf"><img src="../../../assets/img/people/jovana-trifunovic.webp" alt="Portrait of Jovana Trifunović" loading="lazy"></span><b><a href="/en/about/people/jovana-trifunovic">Jovana Trifunović</a></b><span>Consultant</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-faq" style="padding-top:0">
+  <div class="wrap faq">
+    <div class="sec-head"><h2 id="h-faq">Questions</h2></div>
+    <div>
+      <details><summary>Does patient data leave our institution when we use AI?</summary><p>No. KVARK runs on servers inside your institution and can operate with no connection to the internet. It inherits access rights from your systems and logs every query and answer.</p></details>
+      <details><summary>Can the platform connect to suppliers and other institutions?</summary><p>Yes. RFZO's platform connects medical institutions and suppliers through APIs, and the same approach works with your ERP and finance systems.</p></details>
+      <details><summary>Do you build clinical decision tools?</summary><p>Our work covers administration, procurement, documents and AI over your own records. Decisions about patients stay with clinicians.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-rel" style="padding-top:0">
+  <div class="wrap connect">
+    <div><h2 id="h-rel">Related</h2><div class="acts"><a class="btn btn-g btn-s" href="/en/insights/reports">Reports</a><a class="btn btn-g btn-s" href="/en/insights/guides">Guides</a><a class="btn btn-g btn-s" href="/en/insights/ai-statistics">AI statistics</a><a class="btn btn-g btn-s" href="/en/insights/glossary">Glossary</a></div></div>
+    <div class="layer-links">
+      <a href="/en/customers/rfzo"><small>CASE STUDY</small>Republic Health Insurance Fund (RFZO)<span class="arrow">→</span></a>
+      <a href="/en/insights/guides/eu-ai-act"><small>GUIDE</small>EU AI Act guide for regulated institutions<span class="arrow">→</span></a>
+      <a href="/en/trust/ai-governance"><small>TRUST</small>AI governance<span class="arrow">→</span></a>
+      <a href="/en/offers/eu-ai-act-review"><small>START HERE</small>EU AI Act readiness review<span class="arrow">→</span></a>
     </div>
   </div>
 </section>
@@ -174,13 +212,13 @@
         <h3>How Ready Is Your IT for What You Expect from AI?</h3>
         <p>Artificial intelligence has become an unavoidable topic in business conversations. Companies are looking for concrete use cases, launching pilot projects, testing AI assistants and agents.</p>
       </a>
-      <a class="ins-card" href="https://www.egzakta.com/en/press-media/sovereign-artificial-intelligence-in-the-age-of-digital-distrust/" target="_blank" rel="noopener">
+      <a class="ins-card" href="/en/insights/sovereign-ai-digital-distrust">
         <span class="ins-img"><img src="../../../assets/img/insights/sovereign-ai-digital-distrust.webp" alt="" loading="lazy"></span>
         <span class="ins-meta">Goran Golubović · April 2026</span>
         <h3>Sovereign Artificial Intelligence in the Age of Digital Distrust</h3>
         <p>While companies on professional networks compete to showcase how they use artificial intelligence, trust in the digital space, and in AI-related content itself, is simultaneously eroding.</p>
       </a>
-      <a class="ins-card" href="https://www.egzakta.com/en/press-media/The-Path-to-a-High-Value-Added-Economy-1/" target="_blank" rel="noopener">
+      <a class="ins-card" href="/en/insights/the-path-to-a-high-value-added-economy">
         <span class="ins-img"><img src="../../../assets/img/insights/formula-35-35-15.webp" alt="" loading="lazy"></span>
         <span class="ins-meta">Stevan Masal · October 2026</span>
         <h3>Formula 35-35-15: The Path to a High Value-Added Economy</h3>
@@ -203,7 +241,7 @@
   <div class="wrap">
     <div class="foot-cols">
       <div><b>What we do</b><a href="../../../en/what-we-do/consulting/index.html">Consulting</a><a href="../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/what-we-do/ai-lab">AI Lab</a><a href="../../../en/what-we-do/infrastructure/index.html">AI Infrastructure</a></div>
-      <div><b>Company</b><a href="../../../en/about/index.html">About Egzakta</a><a href="../../../en/trust/index.html">Trust centre</a><a href="/en/careers">Careers</a><a href="../../../en/contact/index.html">Contact</a></div>
+      <div><b>Company</b><a href="../../../en/about/index.html">About Egzakta</a><a href="/en/about/leadership">Leadership</a><a href="/en/customers">Clients</a><a href="../../../en/trust/index.html">Trust centre</a><a href="/en/careers">Careers</a><a href="/en/about/press">Press</a><a href="../../../en/contact/index.html">Contact</a></div>
       <div><b>Offices</b><span>Belgrade · Novi Sad · Ljubljana · Amsterdam · Dubai</span></div>
       <div><b>Egzakta d.o.o.</b><span>Concept design, December 2026. Console answers are written from the site's own content.</span></div>
     </div>
@@ -211,6 +249,7 @@
       <span class="mono">ISO certified</span>
       <span class="iso-chip">42001</span><span class="iso-chip">27001</span><span class="iso-chip">27701</span><span class="iso-chip">22301</span><span class="iso-chip">20000-1</span><span class="iso-chip">9001</span><a href="/en/trust/certifications">+6 more →</a>
     </div>
+    <div class="foot-legal"><a href="/en/legal/privacy">Privacy</a><a href="/en/legal/cookies">Cookies</a><a href="/en/legal/terms">Terms</a><a href="/en/legal/accessibility">Accessibility</a><a href="/en/legal/impressum">Impressum</a></div>
   </div>
 </footer>
 

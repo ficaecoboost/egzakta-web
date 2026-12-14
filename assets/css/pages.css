@@ -832,3 +832,296 @@
   background:linear-gradient(90deg,rgba(19,37,68,.9) 0%,rgba(19,37,68,.64) 46%,rgba(19,37,68,.18) 84%),linear-gradient(180deg,rgba(19,37,68,.45) 0%,rgba(19,37,68,0) 26%,rgba(19,37,68,0) 64%,#132544 100%)}
 .vhero .vh-pause{top:auto;bottom:20px;right:var(--edge);z-index:2}
 @media(max-width:700px){.vhero::before{background:linear-gradient(180deg,rgba(19,37,68,.5) 0%,rgba(19,37,68,.66) 38%,rgba(19,37,68,.9) 74%,#132544 100%)}}
+/* ---------- Insights articles from tools/insights-gen.mjs (14 Dec 2026): what egzakta.com articles use besides p, h2, ol ---------- */
+.art-body ul{margin:0;padding-left:1.4em;display:grid;gap:.5em}
+.art-body ul li::marker{color:var(--cyan)}
+.art-body p+ul,.art-body ul+p,.art-body ul+ul{margin-top:1.15em}
+.art-body h3{font-size:clamp(20px,1.8vw,24px);line-height:1.25;color:var(--ink);max-width:32ch;margin:1.8em 0 .6em}
+.art-body a{color:var(--cyan);text-decoration:underline;text-underline-offset:3px}
+.art-body img{display:block;height:auto;border-radius:10px;margin-top:1.15em}
+/* Insights hub "All articles" (written by tools/insights-gen.mjs): the AI Weekly month groups, by year, with tighter rows */
+.ins-years{display:flex;flex-wrap:wrap;gap:4px 22px;margin:-12px 0 clamp(28px,3vw,40px)}
+.ins-years a{font:600 13px/1 var(--mono);letter-spacing:.08em;color:var(--ink);text-decoration:underline;text-decoration-color:transparent;text-underline-offset:6px;padding:12px 0;transition:color .2s,text-decoration-color .2s}
+.ins-years a span{color:var(--mute);font-weight:400;margin-left:4px}
+.ins-years a:hover,.ins-years a:focus-visible{color:var(--cyan);text-decoration-color:var(--cyan)}
+.ins-years a:hover span,.ins-years a:focus-visible span{color:var(--cyan)}
+.ins-year{scroll-margin-top:96px}
+.ins-all .weekly a{padding:18px 0}
+.ins-all .weekly b{font-size:clamp(17px,1.35vw,19px);margin-bottom:4px;text-wrap:balance}
+.ins-all .weekly p{font-size:15px}
+.ins-all .aw-month h3{padding-top:18px}
+#all-articles{scroll-margin-top:72px}
+
+/* ========== Merged 14 Dec 2026 from the per-group files of the page wave (pages-A1 ... pages-G.css) ========== */
+
+/* ----- from pages-A1.css ----- */
+/* A1, product pages with the Lovable text restored (14 Dec 2026). Merge into pages.css later. */
+/* a second paragraph in an offer or case band, or beside a list, needs the same gap as elsewhere */
+.offer p+p,.connect p+p,.sec-head p+p{margin-top:12px}
+/* two case bands in one "In production" section */
+.offer+.offer{margin-top:16px}
+
+/* ----- from pages-A2.css ----- */
+/* Group A2 (14 Dec 2026): Lovable text restored on industries, offers, consulting, AI Lab and company pages.
+   Small additions to pages.css; linked after pages.css on those pages only. To be merged into pages.css. */
+
+/* industries: four or five segment cards (egzakta.com segments plus Lovable's), six experts, four ways to start */
+@media(min-width:901px){
+  .promises.x4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .promises.x5{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .promises.x5>*{grid-column:span 2}
+  .promises.x5>:nth-child(n+4){grid-column:span 3}
+}
+@media(min-width:1101px){.promises.x4{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.promises p+p{margin-top:10px}
+@media(min-width:1001px){
+  .experts.x6{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .start3.x4{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media(min-width:701px) and (max-width:1000px){.start3.x4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* expert names link to their people pages */
+.experts b a{text-decoration:none}
+.experts b a:hover{color:var(--cyan)}
+
+/* ----- from pages-B.css ----- */
+/* Group B pages (14 Dec 2026), to be merged into pages.css. Tokens from style.css :root. */
+/* Middle East: the one person next to the Dubai office (portrait column as wide as a Leadership card) */
+.me-people{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
+@media(max-width:600px){.me-people{grid-template-columns:minmax(0,1fr)}}
+/* FAQ: jump links to the four question groups under the hero; the groups clear the sticky header */
+.faq-jump{margin-top:30px}
+.faq-jump .chip{text-decoration:none;padding:11px 14px;transition:border-color .2s,color .2s,background-color .2s}
+.faq-jump .chip:hover{border-color:var(--cyan);color:#fff;background:rgba(49,196,191,.06)}
+.pg-faq .faq h2{scroll-margin-top:96px}
+/* KVARK business analysis: five phases, duration on top, the phase name and its detail at the bottom */
+.five.ba li{min-height:156px}
+.five.ba li>span{font-size:19px;line-height:1.3}
+.five.ba li i{display:block;margin-top:6px;font-style:normal;font-weight:400;font-size:15px;line-height:1.45;color:var(--mute)}
+
+/* ----- from pages-C.css ----- */
+/* Group C, 14 Dec 2026: consulting group pages (Finance, cost and risk; M&A) and the Consulting page. Small additions to pages.css, to be merged into it.
+   .start3.two: the "Services" cards when a group page has two services instead of three. */
+.start3.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:700px){.start3.two{grid-template-columns:minmax(0,1fr)}}
+/* .layer-links.two: the related-links block on the Consulting page, in two columns. */
+.layer-links.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:700px){.layer-links.two{grid-template-columns:minmax(0,1fr)}}
+
+/* ----- from pages-D.css ----- */
+/* Group D, 14 Dec 2026: seven industry pages and seven case studies. Small additions to pages.css; merge into pages.css later. */
+.res-row{display:flex;flex-wrap:wrap;gap:28px clamp(32px,5vw,72px)}
+.res-row .ed-stat p{max-width:34ch}
+.did3.d2{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:900px){.did3.d2{grid-template-columns:minmax(0,1fr)}}
+.did1 p{color:var(--mute)}.did1 p+p{margin-top:14px}.did1 .lead{color:var(--ink)}
+.experts b a{color:inherit;text-decoration:none}
+.experts b a:hover{color:var(--cyan)}
+:is(.pg-case,.pg-ind) .cr-how h3{font-size:20px;margin:28px 0 10px}
+
+/* ----- from pages-E.css ----- */
+/* Group E (14 Dec 2026): people profiles, Facts, Group, Enablers, links on Leadership. Linked after pages.css; to be merged into it. */
+
+/* profile hero: portrait | name, role, area, bio */
+.prof{display:grid;grid-template-columns:clamp(180px,22vw,300px) minmax(0,1fr);gap:clamp(24px,4.5vw,72px);align-items:start}
+.prof .pf img{display:block;width:100%;height:100%;object-fit:cover}
+.prof h1{max-width:none}
+.prof .role{color:var(--ink);font-weight:600;font-size:clamp(18px,1.5vw,21px);line-height:1.35;margin-top:16px;max-width:48ch}
+.prof .lead{margin-top:10px}
+.prof .bio{display:grid;gap:14px;margin-top:26px}
+.prof .bio p{color:var(--mute);max-width:66ch}
+.prof .acts{margin-top:30px}
+@media(max-width:600px){.prof{grid-template-columns:minmax(0,1fr);gap:24px}.prof .pf{width:160px}}
+
+/* Leadership cards: the name links to the profile; the whole card is the link area */
+.pg-leadership .person{position:relative}
+.pg-leadership .person h3 a{text-decoration:none}
+.pg-leadership .person h3 a::after{content:"";position:absolute;inset:0;border-radius:16px}
+.pg-leadership .person:hover h3 a{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+
+/* three figures in the numbers strip (Facts) */
+.strip.s3{grid-template-columns:repeat(3,minmax(0,1fr))}
+
+/* Group: the four layers as four panels (.two-lists) with a legal or proof line and a button at the foot */
+.layers-co>div{display:flex;flex-direction:column}
+.layers-co h3{margin-bottom:12px}
+.layers-co p{color:var(--mute)}
+.layers-co .co-meta{font-size:14px;color:var(--dim);margin-top:14px}
+.layers-co .co-meta b{color:var(--mute);font-weight:500}
+.layers-co .co-meta a{color:var(--cyan);text-decoration:none}
+.layers-co .acts{margin-top:auto;padding-top:24px}
+
+/* lists of named links (Facts: leadership; Group: the four layers' links) */
+:is(.pg-facts,.pg-group,.pg-enablers) .brief a{color:var(--ink);text-underline-offset:3px}
+:is(.pg-facts,.pg-group,.pg-enablers) .brief a:hover{color:var(--cyan)}
+:is(.pg-facts,.pg-group,.pg-enablers) .group a{color:var(--ink);text-underline-offset:3px}
+:is(.pg-facts,.pg-group,.pg-enablers) .group a:hover{color:var(--cyan)}
+
+/* ----- from pages-F.css ----- */
+/* F, trust subpages, legal pages and event pages (14 Dec 2026). Merge into pages.css later. */
+/* text beside a heading (.ed-split) and card text */
+:is(.pg-event,.pg-legal,.pg-trust-sub) :is(.f-text,.two-lists) p{color:var(--mute)}
+:is(.pg-event,.pg-legal,.pg-trust-sub) :is(.f-text,.two-lists) p+p{margin-top:16px}
+:is(.pg-event,.pg-legal,.pg-trust-sub) .two-lists h2{font-size:22px;font-weight:500;letter-spacing:-.01em;line-height:1.2;max-width:none;margin-bottom:14px}
+:is(.pg-event,.pg-legal,.pg-trust-sub) .two-lists .checks{margin-top:4px}
+/* tables: regulatory map, deployment options, legal tables; on a phone each row becomes a block with its column labels */
+.f-table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.5}
+.f-table th{text-align:left;vertical-align:bottom;font:600 12px/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--dim);padding:0 20px 14px 0;border-bottom:1px solid var(--line2)}
+.f-table td{padding:18px 20px 18px 0;border-bottom:1px solid var(--line);vertical-align:top;color:var(--mute)}
+.f-table td:first-child{color:var(--ink)}
+.f-table b{font-weight:600;color:var(--ink)}
+.art-body .f-table{margin-top:1.15em;font-size:16px}
+.art-body .f-table+p{margin-top:1.15em}
+@media(max-width:760px){
+  .f-table thead{display:none}
+  .f-table,.f-table tbody,.f-table tr,.f-table td{display:block}
+  .f-table tr{padding:16px 0;border-bottom:1px solid var(--line)}
+  .f-table td{padding:0;border:0}
+  .f-table td+td{margin-top:10px}
+  .f-table td[data-l]::before{content:attr(data-l);display:block;font:600 11px/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin-bottom:4px}
+  .f-table td:empty{display:none}
+}
+/* long closing-band buttons wrap on a phone instead of running off the left edge */
+@media(max-width:600px){.pg-trust-sub .close>div:last-child{justify-self:stretch!important}.pg-trust-sub .close .btn{width:100%;justify-content:center;white-space:normal;text-align:center;height:auto;min-height:52px;padding-block:12px;line-height:1.3}}
+/* dated status note */
+.f-note{padding:clamp(20px,3vw,28px);border:1px solid var(--line2);border-left:3px solid var(--cyan);border-radius:12px;background:rgba(255,255,255,.02);max-width:860px}
+.f-note small{display:block;font:600 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--cyan);margin-bottom:12px}
+.f-note p{color:var(--mute)}
+/* legal pages: date under the lead, inline code, impressum list */
+.art-meta{font:500 13px/1.4 var(--mono);color:var(--dim);margin-top:22px}
+.art-body code{font:500 .86em var(--mono);color:var(--ink);background:rgba(255,255,255,.06);padding:2px 6px;border-radius:4px}
+.f-dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px 28px;margin:0;align-items:baseline}
+.f-dl dt{font:500 13px/1.7 var(--mono);color:var(--dim)}
+.f-dl dd{margin:0}
+@media(max-width:520px){.f-dl{grid-template-columns:minmax(0,1fr);gap:4px}.f-dl dd+dt{margin-top:14px}}
+/* event pages: smaller title, facts under the lead, "has taken place" line */
+.pg-event .split h1{font-size:clamp(32px,3.6vw,50px);max-width:20ch}
+.pg-event .split .ev-facts{margin-top:32px}
+.ev-done{margin-top:clamp(36px,4vw,52px);padding:18px 22px;border:1px solid var(--line2);border-radius:12px;color:var(--mute)}
+.ev-done a{color:var(--cyan);font-weight:600}
+
+/* ----- from pages-G.css ----- */
+/* Group G (14 Dec 2026): report summaries, guides, AI statistics, EU AI Act checklist, and the links on the
+   Reports and Guides hubs. Loaded after pages.css on those pages only; to be merged into pages.css later.
+   Only tokens from style.css :root; reuses .split, .nums, .ed-split, .ev-facts, .layer-links, .rep-list, .faq, .steps-v. */
+
+/* report page: long titles, meta line, three key figures, summary in full colour */
+.pg-rep .split h1{font-size:clamp(32px,3.6vw,50px);line-height:1.08;max-width:22ch;text-wrap:balance}
+.rep-meta{font:500 13px/1.5 var(--mono);letter-spacing:.04em;color:var(--dim);margin-top:18px}
+.nums.n3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.nums.n3 b{font-size:clamp(34px,3.6vw,52px);line-height:1.05;margin-bottom:10px}
+.rep-sum .lead,.g-ink{color:var(--ink)}
+.rep-sum .ev-facts,.rep-sum .layer-links{margin-top:32px}
+@media(max-width:900px){.nums.n3{grid-template-columns:minmax(0,1fr)}.nums.n3>div,.nums.n3>div+div{padding:22px 0;border-left:0;border-bottom:0}.nums.n3>div+div{border-top:1px solid var(--line)}}
+
+/* report cards (hub and "More reports"): the whole card is the link */
+.rep-list li{position:relative;transition:translate .35s cubic-bezier(.23,1,.32,1),border-color .2s}
+.rep-list h3 a{color:inherit;text-decoration:none}
+.rep-list h3 a::after{content:"";position:absolute;inset:0;border-radius:16px}
+.rep-list h3 a:focus-visible{outline:none}
+.rep-list li:has(a:focus-visible){outline:2px solid var(--cyan);outline-offset:3px}
+@media(hover:hover){.rep-list li:hover{translate:0 -2px;border-color:var(--cyan)}.rep-list li:hover .arrow{transform:translateX(4px)}}
+.rep-go{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;color:var(--dim)}
+.rep-go .go{margin:0}
+
+/* reports hub: theme filter (radio buttons, CSS only; without :has() every report stays visible) */
+.rep-filter{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px;padding:0;border:0}
+.rep-filter input{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+.rep-filter label{font:500 13px/1 var(--mono);border:1px solid var(--line2);border-radius:10px;padding:11px 14px;color:var(--mute);cursor:pointer;transition:border-color .2s,color .2s,background-color .2s}
+.rep-filter label:hover{color:var(--ink);border-color:var(--cyan)}
+.rep-filter input:checked+label{color:#132544;background:var(--cyan);border-color:var(--cyan)}
+.rep-filter input:focus-visible+label{outline:2px solid var(--cyan);outline-offset:3px}
+.pg-reports:has(#th-building:checked) .rep-list li:not([data-theme="ai-in-your-building"]),
+.pg-reports:has(#th-governance:checked) .rep-list li:not([data-theme="ai-governance"]),
+.pg-reports:has(#th-order:checked) .rep-list li:not([data-theme="order-first"]),
+.pg-reports:has(#th-fi:checked) .rep-list li:not([data-theme="financial-institutions"]),
+.pg-reports:has(#th-gov:checked) .rep-list li:not([data-theme="digital-government"]),
+.pg-reports:has(#th-cross:checked) .rep-list li:not([data-theme="cross-industry"]),
+.pg-reports:has(#th-health:checked) .rep-list li:not([data-theme="healthcare"]),
+.pg-reports:has(#th-telecom:checked) .rep-list li:not([data-theme="telecom"]){display:none}
+.pg-reports:has(.rep-filter input:not(#th-all):checked) .rep-list li.atlas{grid-column:auto}
+
+/* guides hub: title and "Read the guide" link */
+.guide-list h3 a{color:inherit;text-decoration:none;transition:color .2s}
+.guide-list h3 a:hover{color:var(--cyan)}
+.guide-list .more{margin:14px 28px 0 0}
+
+/* guide pages: contents, tables, steps, questions, sources */
+.art-head .acts{margin-top:0;margin-bottom:20px}
+.art-head .lead{margin-bottom:28px}
+.g-toc{margin-top:clamp(32px,4vw,48px);padding:22px 0;border-block:1px solid var(--line2)}
+.g-toc small{display:block;font:600 12px/1 var(--mono);letter-spacing:.12em;color:var(--cyan);margin-bottom:14px}
+.g-toc ol{list-style:none;margin:0;padding:0;columns:2;column-gap:32px}
+.g-toc li{break-inside:avoid;padding:5px 0}
+.g-toc a{color:var(--mute);text-decoration:none;font-size:15px;line-height:1.4;transition:color .2s}
+.g-toc a:hover{color:var(--ink)}
+.art-body h2{scroll-margin-top:96px}
+.g-tbl{margin-top:1.4em}
+.g-tbl table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.5;font-variant-numeric:tabular-nums}
+.g-tbl th,.g-tbl td{text-align:left;vertical-align:top;padding:12px 16px 12px 0;border-bottom:1px solid var(--line)}
+.g-tbl thead th{font:600 12px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--dim);border-bottom-color:var(--line2)}
+.g-tbl tbody th{color:var(--ink);font-weight:500}
+.g-tbl td{color:var(--mute)}
+.g-tbl strong{color:var(--ink);font-weight:500;letter-spacing:0}
+/* tables with five or more columns widen to the cover width, centred on the reading column */
+@media(min-width:900px){.art-body .g-tbl.w{--tw:min(1040px,calc(100vw - 2 * max(5vw,16px)));width:var(--tw);margin-left:calc((100% - var(--tw)) / 2)}}
+.art-body :is(.g-tbl,.steps-v,ul,ol)+:is(p,ul,ol){margin-top:1.15em}
+.art-body .steps-v{padding-left:46px;gap:24px;margin-top:1.4em}
+.art-body .steps-v h3{margin:0 0 4px;font-size:20px}
+.art-body .g-faq{display:block;margin-top:1em}
+.g-faq summary{font-size:18px;line-height:1.4}
+.art-body .g-src{font-size:15px;color:var(--mute)}
+.g-cta{margin-top:1.15em}
+.g-cta .more,.art-body a.more{margin-top:0;text-decoration:none}
+.g-micro{margin-top:10px;font:500 13px/1.5 var(--mono)}
+
+/* AI statistics: one row per figure, its source under it */
+.g-stats{list-style:none;margin:0;padding:0;border-top:1px solid var(--line2)}
+.g-stats li{padding:18px 0;border-bottom:1px solid var(--line);font-size:clamp(17px,1.3vw,19px);line-height:1.55}
+.g-stats strong{color:var(--cyan);font-weight:500}
+.g-stats em{display:block;margin-top:6px;font:500 13px/1.5 var(--mono);font-style:normal;color:var(--dim)}
+
+/* EU AI Act checklist: one table per group, a real checkbox in each row, nothing saved */
+.g-chk+.g-chk{margin-top:clamp(48px,6vw,80px)}
+.pg .g-chk h2{font-size:clamp(24px,2.4vw,32px);max-width:none;margin-bottom:0}
+.g-chk table{table-layout:fixed}
+.g-chk thead th:nth-child(1){width:36%}.g-chk thead th:nth-child(2){width:15%}.g-chk thead th:nth-child(3){width:18%}
+.g-tbl label{display:flex;align-items:flex-start;gap:12px;cursor:pointer}
+.g-tbl input[type=checkbox]{flex:none;width:20px;height:20px;margin:2px 0 0;accent-color:var(--cyan);cursor:pointer}
+.g-chk tbody tr{transition:background-color .2s}
+@media(hover:hover){.g-chk tbody tr:hover{background:rgba(255,255,255,.03)}}
+.g-tbl tr:has(input:checked){background:rgba(49,196,191,.06)}
+.g-tbl tr:has(input:checked) th span{color:var(--mute)}
+.g-prose p{color:var(--mute);max-width:62ch}
+.g-prose p+p{margin-top:1em}
+.g-prose .layer-links{margin-top:32px}
+
+@media(max-width:700px){
+  .g-toc ol{columns:1}
+  .g-tbl thead{display:none}
+  .g-tbl table,.g-tbl tbody,.g-tbl tr,.g-tbl th,.g-tbl td{display:block}
+  .g-tbl tr{padding:14px 0;border-bottom:1px solid var(--line)}
+  .g-tbl th,.g-tbl td{border:0;padding:3px 0}
+  .g-tbl td[data-l]::before{content:attr(data-l);display:block;margin-top:6px;font:600 11px/1.6 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+  .g-tbl td[data-l=""]::before{display:none}
+  .g-chk .g-tbl td{padding-left:32px}
+}
+/* closing band: long button labels ("Book an EU AI Act readiness review") wrap instead of running off a phone screen */
+@media(max-width:600px){.close .btn{white-space:normal;height:auto;min-height:52px;padding-block:14px;line-height:1.3}}
+
+/* Footer legal links (14 Dec 2026, as in Lovable's footer bar): a quiet row under the ISO row */
+.foot-legal{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:18px;font-size:14px}
+.foot-legal a{display:inline-block;padding:8px 0;color:var(--mute);text-decoration:none;transition:color .2s}
+.foot-legal a:hover,.foot-legal a:focus-visible{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+
+/* Insights hub (14 Dec 2026, Lovable's hub): five themes as cards, "Who writes here" as two columns of rows */
+.ins-themes{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.ins-themes li{padding:24px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.02)}
+.ins-themes h3{font-size:19px;line-height:1.25;margin-bottom:10px;text-wrap:balance}
+.ins-themes p{color:var(--mute);font-size:15px}
+@media(max-width:1100px){.ins-themes{grid-template-columns:repeat(6,minmax(0,1fr))}.ins-themes li{grid-column:span 2}.ins-themes li:nth-child(n+4){grid-column:span 3}}
+@media(max-width:640px){.ins-themes{grid-template-columns:minmax(0,1fr)}.ins-themes li,.ins-themes li:nth-child(n+4){grid-column:auto}}
+.ins-authors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(24px,4vw,56px)}
+.ins-authors a{grid-template-columns:110px minmax(0,1fr) 28px;padding:18px 0}
+.ins-authors b{font-size:clamp(17px,1.35vw,19px);margin-bottom:4px}
+.ins-authors p{font-size:15px}
+@media(max-width:900px){.ins-authors{grid-template-columns:minmax(0,1fr)}.ins-authors a{grid-template-columns:minmax(0,1fr) 28px}}

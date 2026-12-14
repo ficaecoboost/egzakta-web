@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EU AI Act guide for banks, insurers and public institutions | Egzakta</title>
+<meta name="description" content="What the EU AI Act asks of deployers: high-risk uses, provider or deployer roles, logs, oversight, incidents, fines and overlaps with GDPR, DORA and NIS2.">
+<link rel="icon" href="../../../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../../assets/css/style.css">
+<link rel="stylesheet" href="../../../../assets/css/pages.css">
+</head>
+<!-- Shared parts (menu, footer, console) are copied into every page; change them in all pages together.
+     Copy: Lovable relaunch /en/insights/guides/eu-ai-act (the page exists only there): hero, status line, every section, questions, sources and related links, as shown.
+     Left out: Lovable's photograph (AI-generated; office photo office/team-computers-wide.webp instead).
+     Built by Group G, 14 Dec 2026 (generator: scratchpad wG/gen.mjs). -->
+<body class="pg pg-article pg-guide" data-home="../../../../index.html">
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="../../../../index.html" aria-label="Egzakta home">
+      <svg viewBox="0 0 425.24 83.51" fill="currentColor" aria-hidden="true"><polygon points="83.51 0 45.93 0 45.93 16.7 83.51 16.7 83.51 33.41 16.7 33.41 16.7 16.7 37.58 16.7 37.58 0 0 0 0 83.51 75.16 83.51 75.16 66.81 16.7 66.81 16.7 50.11 83.51 50.11 83.51 83.51 100.21 83.51 100.21 0 83.51 0"/><path d="M138.46,44.94v6.37h25.5v6.37h-31.880v-31.87h31.88v6.37h-25.5v6.37h25.5v6.38h-25.5Z"/><path d="M209.42,57.69h-25.5c-4.25,0-6.380-2.12-6.38-6.37v-19.13c0-4.25,2.12-6.37,6.38-6.37h25.5v6.37h-25.5v19.13h19.12v-6.37h-6.37v-6.38h12.75v19.13Z"/><path d="M254.06,57.69h-31.88l19.13-25.5h-19.13v-6.37h31.88l-19.13,25.5h19.13v6.37Z"/><path d="M275.29,54.51l-1.2,3.19h-7.27l12.75-31.87h6.37l12.75,31.87h-7.47l-1.2-3.19h-14.74ZM287.64,48.13l-4.88-12.75-4.98,12.75h9.86Z"/><path d="M311.46,57.69v-31.87h6.37v12.75l16.24-12.75h9.26l-19.13,16.34,19.13,15.54h-9.36l-16.14-12.75v12.75h-6.37Z"/><path d="M353.79,25.82h31.88v6.37h-12.75v25.5h-6.37v-25.5h-12.75v-6.37Z"/><path d="M401.83,54.51l-1.2,3.19h-7.27l12.75-31.87h6.37l12.75,31.87h-7.47l-1.2-3.19h-14.74ZM414.18,48.13l-4.88-12.75-4.98,12.75h9.86Z"/></svg>
+    </a>
+    <div class="links"><a href="../../../../index.html#consulting">What we do</a><a href="../../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/industries">Industries</a><a href="/en/insights">Insights</a><a href="/en/about">About</a></div>
+    <div class="nav-acts">
+      <button class="ask" data-open type="button" aria-label="Ask Egzakta"><span class="dot"></span><span class="t">Ask Egzakta</span><span class="kbd">Ctrl K</span></button>
+      <a class="btn btn-p btn-s" href="../../../../en/contact/index.html">Book a conversation</a>
+    </div>
+    <button class="burger" id="burger" type="button" aria-label="Open menu">≡</button>
+  </div>
+</nav>
+
+<main id="top">
+<article class="band art" aria-labelledby="h1">
+  <div class="wrap">
+    <div class="art-col">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="../../../../index.html">Home</a>/<a href="/en/insights">Insights</a>/<a href="/en/insights/guides">Guides</a>/<span aria-current="page">EU AI Act guide for regulated institutions</span></nav>
+      <header class="art-head">
+        <span class="kicker">INSIGHTS · GUIDE</span>
+        <h1 id="h1">The EU AI Act, for institutions that use AI.</h1>
+        <p class="lead">A practical guide for boards, compliance teams and CIOs in banks, insurers and public institutions: what the regulation covers, when you count as a deployer or a provider, what you must be able to show, and how it fits with GDPR, DORA and NIS2.</p>
+        <div class="acts"><a class="btn btn-p" href="/en/insights/eu-ai-act-checklist">Get the EU AI Act checklist <span class="arrow">→</span></a><a class="btn btn-g" href="/en/offers/eu-ai-act-review">Book an EU AI Act readiness review <span class="arrow">→</span></a></div>
+        <p class="note-src">Not legal advice.</p>
+      </header>
+    </div>
+    <figure class="art-cover"><img src="../../../../assets/img/photos/office/team-computers-wide.webp" alt=""></figure>
+    <div class="art-col">
+      <p class="hw"><span><b style="color:var(--ink)">Status as of 5 October 2026.</b> The Digital Omnibus on AI, in force since 27 July 2026, moved the Annex III high-risk obligations to 2 December 2027 and the Annex I obligations to 2 August 2028. The Article 50 transparency duties apply since 2 August 2026, and the prohibited practices and GPAI rules were already in force. We update this note when the rules change.</span></p>
+      <nav class="g-toc" aria-label="On this page"><small>ON THIS PAGE</small><ol><li><a href="#the-short-answer">The short answer</a></li><li><a href="#what-the-regulation-is">What the regulation is</a></li><li><a href="#does-it-apply-to-you">Does it apply to you?</a></li><li><a href="#provider-or-deployer-why-the-role-matters">Provider or deployer: why the role matters</a></li><li><a href="#what-deployers-of-high-risk-ai-must-do">What deployers of high-risk AI must do</a></li><li><a href="#when-something-goes-wrong">When something goes wrong</a></li><li><a href="#how-the-eu-ai-act-overlaps-with-gdpr-dora-and-nis2">How the EU AI Act overlaps with GDPR, DORA and NIS2</a></li><li><a href="#what-non-compliance-costs">What non-compliance costs</a></li><li><a href="#when-it-applies">When it applies</a></li><li><a href="#where-to-start-a-sequence-that-works">Where to start: a sequence that works</a></li><li><a href="#where-running-ai-on-your-own-servers-helps">Where running AI on your own servers helps</a></li><li><a href="#questions">Questions</a></li><li><a href="#sources">Sources</a></li></ol></nav>
+      <div class="art-body">
+<h2 id="the-short-answer">The short answer</h2>
+<p>The EU AI Act regulates AI by risk. Most AI uses carry few or no obligations, some practices are banned outright, and systems used in sensitive decisions, such as assessing creditworthiness or eligibility for public benefits, are classed as high-risk and carry the heaviest duties. Those duties fall on two parties: the <strong>provider</strong> that develops or places a system on the market, and the <strong>deployer</strong> that uses it under its own authority. Most banks, insurers and public institutions are deployers, and many will become providers without planning to.</p>
+<h2 id="what-the-regulation-is">What the regulation is</h2>
+<p>The EU AI Act is a regulation, so it applies directly in every member state without being transposed into national law. It sorts AI into four groups:</p>
+<ul><li><strong>Prohibited practices:</strong> uses the EU considers unacceptable, such as manipulative techniques that cause harm or social scoring. They are banned.</li><li><strong>High-risk systems:</strong> AI used as a safety component of regulated products, and AI used in the areas listed in Annex III, including access to essential private and public services, employment, education, law enforcement and the administration of justice. AI used as a safety component in the management and operation of critical infrastructure (road traffic, and the supply of water, gas, heating and electricity) is high-risk.</li><li><strong>Transparency obligations:</strong> people must know when they are talking to an AI system, and AI-generated content must be identifiable in certain cases.</li><li><strong>Minimal risk:</strong> everything else, with voluntary codes of conduct.</li></ul>
+<p>General-purpose AI models, the large models behind most assistants, have their own set of obligations for the companies that provide them.</p>
+<h2 id="does-it-apply-to-you">Does it apply to you?</h2>
+<p>Probably, even outside the EU. The regulation applies to deployers located in the EU, and to providers and deployers elsewhere when the output of their AI system is used in the EU. A bank in Serbia that belongs to an EU group, serves EU clients or uses AI whose results reach the EU is in scope. Western Balkan candidate countries are also aligning their financial and data protection rules with EU law, so the same controls are becoming the regional standard.</p>
+<p>For financial institutions, two Annex III uses matter most: <strong>evaluating the creditworthiness of natural persons or establishing their credit score</strong>, and <strong>risk assessment and pricing for life and health insurance</strong>. For public institutions, AI that evaluates eligibility for public assistance, benefits or services is high-risk. Fraud detection in financial services is treated differently from credit scoring, so classify each use case on its own.</p>
+<h2 id="provider-or-deployer-why-the-role-matters">Provider or deployer: why the role matters</h2>
+<p>A deployer uses a high-risk system as the provider intended. A provider carries the full set of duties: a risk management system, data governance, technical documentation, logging by design, accuracy and robustness, a conformity assessment and post-market monitoring.</p>
+<p>The line moves more easily than many institutions expect. Under Article 25, a deployer becomes the provider of a high-risk system if it puts its own name or trademark on it, makes a substantial modification to it, or changes its intended purpose so that it becomes high-risk. Fine-tuning an open-weight model and putting it to work in credit decisions is the kind of change that can make a bank a provider. Decide your role for each system before you modify a model, with your lawyers.</p>
+<h2 id="what-deployers-of-high-risk-ai-must-do">What deployers of high-risk AI must do</h2>
+<p>Article 26 and the articles around it set out the deployer's duties. In practice they come down to eight things:</p>
+<ol><li><strong>Use the system according to the provider's instructions</strong>, and keep those instructions on file.</li><li><strong>Assign human oversight</strong> to people with the competence, training and authority to understand the system, monitor it, step in and override it (Article 14).</li><li><strong>Make sure input data is relevant</strong> and sufficiently representative for the intended purpose, where you control it.</li><li><strong>Monitor the system in operation</strong> and inform the provider and the authorities if it presents a risk.</li><li><strong>Keep the logs</strong> the system generates, under your control, for at least six months unless other law requires otherwise (Articles 12, 19 and 26).</li><li><strong>Inform workers and their representatives</strong> before using a high-risk system at work, and inform people when a high-risk system makes or assists decisions about them.</li><li><strong>Carry out a fundamental rights impact assessment</strong> before first use if you are a public body, a private entity providing public services, or a deployer using AI for credit scoring or life and health insurance pricing (Article 27).</li><li><strong>Explain decisions on request:</strong> people affected by a decision based on a high-risk system can ask for a clear explanation of the role the AI played (Article 86), which sits alongside the GDPR rules on automated decisions (Article 22).</li></ol>
+<p>Two duties reach beyond high-risk systems. Organisations must take measures to ensure a sufficient level of <strong>AI literacy</strong> among staff who operate AI (Article 4), and they must tell people when they are <strong>interacting with an AI system</strong>, such as a chatbot, unless it is obvious (Article 50).</p>
+<h2 id="when-something-goes-wrong">When something goes wrong</h2>
+<p>Serious incidents involving high-risk AI must be reported to the market surveillance authority, within deadlines that range from 2 to 15 days depending on the incident (Article 73). The same event can trigger other reports: an ICT-related incident under DORA, a significant incident under NIS2, and a personal data breach under GDPR, which goes to the supervisory authority within 72 hours.</p>
+<p>Financial entities that already report under DORA are partly relieved from general AI Act incident reporting, but violations of fundamental rights must still be reported under the AI Act. An institution can end up maintaining up to four incident-handling procedures for one underlying event. The practical fix is one record of what happened, who was involved and what the system returned, from which every report is built.</p>
+<h2 id="how-the-eu-ai-act-overlaps-with-gdpr-dora-and-nis2">How the EU AI Act overlaps with GDPR, DORA and NIS2</h2>
+<div class="g-tbl"><table>
+<thead><tr><th scope="col">Control</th><th scope="col">EU AI Act</th><th scope="col">GDPR</th><th scope="col">DORA and NIS2</th></tr></thead>
+<tbody>
+<tr><th scope="row"><strong>Logging and traceability</strong></th><td data-l="EU AI Act">Automatic event logs for high-risk systems; deployers keep them at least six months</td><td data-l="GDPR">Records that show lawful processing, authorised access and accountability</td><td data-l="DORA and NIS2">ICT auditability and records that support incident analysis</td></tr>
+<tr><th scope="row"><strong>Human oversight</strong></th><td data-l="EU AI Act">Competent people who can monitor, intervene and override (Art. 14)</td><td data-l="GDPR">Safeguards and the right to human intervention in automated decisions (Art. 22)</td><td data-l="DORA and NIS2">A management body accountable for the ICT risk management framework</td></tr>
+<tr><th scope="row"><strong>Suppliers</strong></th><td data-l="EU AI Act">Duties along the value chain; modifying a system can make you its provider (Art. 25)</td><td data-l="GDPR">Processor agreements and transfer safeguards</td><td data-l="DORA and NIS2">DORA register of ICT third-party arrangements; EBA guidelines add a separate view of critical functions</td></tr>
+<tr><th scope="row"><strong>Incidents</strong></th><td data-l="EU AI Act">Serious incidents reported in 2 to 15 days (Art. 73)</td><td data-l="GDPR">Personal data breaches reported within 72 hours (Art. 33)</td><td data-l="DORA and NIS2">ICT-related and significant incidents reported to the financial or NIS2 authority</td></tr>
+<tr><th scope="row"><strong>Data location</strong></th><td data-l="EU AI Act">No residency rule, but logs and oversight must stay under the deployer's control</td><td data-l="GDPR">Transfers outside the EU only with safeguards (Chapter V)</td><td data-l="DORA and NIS2">Concentration and exit risk assessed for ICT providers</td></tr>
+</tbody></table></div>
+<h2 id="what-non-compliance-costs">What non-compliance costs</h2>
+<p>Article 99 sets three levels of administrative fines, each up to the higher of a fixed amount or a share of worldwide annual turnover:</p>
+<ul><li>up to <strong>€35 million or 7%</strong> for prohibited practices only</li><li>up to <strong>€15 million or 3%</strong> for breaches of most other obligations, including the duties of providers and deployers of high-risk systems</li><li>up to <strong>€7.5 million or 1%</strong> for supplying incorrect, incomplete or misleading information to authorities</li></ul>
+<p>For most regulated institutions, the realistic exposure is the 3% level, and the larger cost is a high-risk system that has to be withdrawn because nobody can show how it reached its decisions.</p>
+<h2 id="when-it-applies">When it applies</h2>
+<p>The AI Act applies in phases. Some provisions, including the prohibitions and the AI literacy duty, already apply. The obligations for high-risk systems come later, and the EU's Digital Omnibus has moved those deadlines, so check the current dates in the Official Journal before you plan around them.</p>
+<p>Whatever the final date, the work is not quick. Implementing the high-risk requirements typically takes 12 to 18 months of dedicated effort: an inventory, classification, contracts with suppliers, logging, oversight roles, training and the evidence to show all of it. Institutions that wait for the deadline to settle will start late.</p>
+<h2 id="where-to-start-a-sequence-that-works">Where to start: a sequence that works</h2>
+<ol class="steps-v">
+<li data-n="01"><h3>Inventory</h3><p>List every AI system you use or are building, including features inside software you buy and tools staff use on their own.</p></li>
+<li data-n="02"><h3>Classify</h3><p>For each system, decide whether it is prohibited, high-risk, subject to transparency duties or minimal risk, and record why.</p></li>
+<li data-n="03"><h3>Decide your role</h3><p>Provider or deployer, system by system, and what would change your role.</p></li>
+<li data-n="04"><h3>Close the gaps</h3><p>Compare what each duty requires with what you can show today: instructions, oversight, logs, data, notices, impact assessments.</p></li>
+<li data-n="05"><h3>Build the evidence</h3><p>Logs, oversight records, supplier documentation and training records that one auditor can follow.</p></li>
+<li data-n="06"><h3>Train and assign</h3><p>Name the people who oversee each system, give them the authority to act and make sure staff who use AI understand it.</p></li>
+</ol>
+<h2 id="where-running-ai-on-your-own-servers-helps">Where running AI on your own servers helps</h2>
+<p>None of these duties requires AI to run on-premise. But several become easier when it does. When KVARK runs on your own servers, every prompt, answer, source and agent action is logged inside your perimeter, under your retention policy. Users see only what their existing access rights allow. Each answer shows its source, so a reviewer can check it, and decisions with financial or legal effect go to a person for approval. Which systems are high-risk, who oversees them and how you answer requests for explanation remain your decisions.</p>
+<p><em>This guide is general information, not legal advice. How the AI Act applies to your institution is a question for your lawyers.</em></p>
+<p class="g-cta"><a class="more" href="/en/trust/ai-governance">See how KVARK supports AI governance <span class="arrow">→</span></a></p>
+<h2 id="questions">Questions</h2>
+<div class="faq g-faq">
+<details><summary>What does the EU AI Act regulate?</summary><p>The EU AI Act regulates AI by risk. Most AI uses carry few or no obligations, some practices are banned outright, and systems used in sensitive decisions, such as assessing creditworthiness or eligibility for public benefits, are classed as high-risk and carry the heaviest duties.</p></details>
+<details><summary>Does the EU AI Act apply to banks and public institutions in Serbia?</summary><p>Probably, even outside the EU. The regulation applies to deployers located in the EU, and to providers and deployers elsewhere when the output of their AI system is used in the EU. A bank in Serbia that belongs to an EU group, serves EU clients or uses AI whose results reach the EU is in scope.</p></details>
+<details><summary>What is the difference between a provider and a deployer?</summary><p>The provider develops a system or places it on the market and carries the full set of duties. The deployer uses it under its own authority, as the provider intended. Under Article 25, a deployer becomes the provider of a high-risk system if it puts its own name or trademark on it, makes a substantial modification to it, or changes its intended purpose so that it becomes high-risk.</p></details>
+<details><summary>What must deployers of high-risk AI do?</summary><p>Use the system according to the provider's instructions, assign human oversight to competent people, make sure input data is relevant where you control it, monitor the system, keep its logs for at least six months, inform workers and the people affected, carry out a fundamental rights impact assessment where Article 27 requires it, and explain decisions on request.</p></details>
+<details><summary>How high are the fines under the EU AI Act?</summary><p>Article 99 sets three levels: up to €35 million or 7% of worldwide annual turnover for prohibited practices only, up to €15 million or 3% for breaches of most other obligations, including the duties of providers and deployers of high-risk systems, and up to €7.5 million or 1% for supplying incorrect, incomplete or misleading information to authorities.</p></details>
+<details><summary>When do the obligations for high-risk systems apply?</summary><p>The AI Act applies in phases. The prohibitions and the AI literacy duty already apply. The obligations for high-risk systems come later, and the EU's Digital Omnibus has moved those deadlines, so check the current dates in the Official Journal before you plan around them. Implementing the high-risk requirements typically takes 12 to 18 months of dedicated effort.</p></details>
+<details><summary>Does the EU AI Act require AI to run on-premise?</summary><p>No. None of the deployer duties requires AI to run on-premise, but several become easier when it does. When KVARK runs on your own servers, every prompt, answer, source and agent action is logged inside your perimeter, under your retention policy.</p></details>
+<details><summary>Where should we start?</summary><p>With an inventory of every AI system you use or are building. Then classify each one, decide whether you are its provider or deployer, compare what each duty requires with what you can show today, build the evidence and name the people who oversee each system.</p></details>
+</div>
+<h2 id="sources">Sources</h2>
+<ul class="g-src"><li>EU AI Act: Articles 4, 12, 14, 19, 25, 26, 27, 50, 73, 86 and 99, and Annex III</li><li>General Data Protection Regulation (GDPR): Articles 22 and 33, and Chapter V</li><li>DORA: ICT incident reporting and the register of ICT third-party arrangements</li><li>NIS2: significant incident reporting</li><li>EBA guidelines, for the separate view of critical functions</li><li>The EU Digital Omnibus and the Official Journal of the European Union, for the current application dates</li></ul>
+      </div>
+      <div class="art-foot">
+        <nav class="layer-links" aria-label="Related pages">
+          <a href="/en/insights"><small>INSIGHTS</small><span>Insights</span><span class="arrow">→</span></a>
+          <a href="/en/insights/ai-statistics"><small>STATISTICS</small><span>AI statistics</span><span class="arrow">→</span></a>
+          <a href="/en/insights/glossary"><small>GLOSSARY</small><span>Glossary</span><span class="arrow">→</span></a>
+          <a href="/en/insights/guides"><small>GUIDES</small><span>Guides</span><span class="arrow">→</span></a>
+          <a href="/en/insights/reports/eu-ai-act-regulated-organisations-2026"><small>RESEARCH</small><span>The EU AI Act: the deadline moved, the obligation did not</span><span class="arrow">→</span></a>
+        </nav>
+      </div>
+    </div>
+  </div>
+</article>
+
+<section class="band" id="contact" style="padding-top:0">
+  <div class="wrap close">
+    <div><h2>Know where you stand in three weeks.</h2><p style="margin-top:16px;max-width:52ch">An inventory of every AI system you use, a risk classification and a gap plan your board and auditors can sign off.</p><p class="g-micro">3 weeks. Fixed scope, fixed fee.</p></div>
+    <div style="justify-self:end"><a class="btn btn-g" href="/en/offers/eu-ai-act-review">Book an EU AI Act readiness review <span class="arrow">→</span></a></div>
+  </div>
+</section>
+</main>
+</main>
+
+<footer class="band site-foot" style="padding-block:56px 40px">
+  <div class="wrap">
+    <div class="foot-cols">
+      <div><b>What we do</b><a href="../../../../en/what-we-do/consulting/index.html">Consulting</a><a href="../../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/what-we-do/ai-lab">AI Lab</a><a href="../../../../en/what-we-do/infrastructure/index.html">AI Infrastructure</a></div>
+      <div><b>Company</b><a href="../../../../en/about/index.html">About Egzakta</a><a href="/en/about/leadership">Leadership</a><a href="/en/customers">Clients</a><a href="../../../../en/trust/index.html">Trust centre</a><a href="/en/careers">Careers</a><a href="/en/about/press">Press</a><a href="../../../../en/contact/index.html">Contact</a></div>
+      <div><b>Offices</b><span>Belgrade · Novi Sad · Ljubljana · Amsterdam · Dubai</span></div>
+      <div><b>Egzakta d.o.o.</b><span>Concept design, December 2026. Console answers are written from the site's own content.</span></div>
+    </div>
+    <div class="foot-iso">
+      <span class="mono">ISO certified</span>
+      <span class="iso-chip">42001</span><span class="iso-chip">27001</span><span class="iso-chip">27701</span><span class="iso-chip">22301</span><span class="iso-chip">20000-1</span><span class="iso-chip">9001</span><a href="/en/trust/certifications">+6 more →</a>
+    </div>
+    <div class="foot-legal"><a href="/en/legal/privacy">Privacy</a><a href="/en/legal/cookies">Cookies</a><a href="/en/legal/terms">Terms</a><a href="/en/legal/accessibility">Accessibility</a><a href="/en/legal/impressum">Impressum</a></div>
+  </div>
+</footer>
+
+<div class="con" id="con" hidden role="dialog" aria-modal="true" aria-label="Ask Egzakta">
+  <div class="box">
+    <form id="qf"><span class="dot"></span><input id="qi" autocomplete="off" placeholder="Ask about Egzakta, KVARK, your data…" aria-label="Your question"><span class="kbd">Esc</span></form>
+    <div class="sug" id="sug"></div>
+    <div class="ans" id="ans" hidden></div>
+    <div class="note">Concept: answers come from egzakta.com content. A live version would run on KVARK.</div>
+  </div>
+</div>
+
+<div class="sheet" id="sheet" hidden>
+  <button class="burger" id="closeSheet" type="button" aria-label="Close menu" style="display:block">✕</button>
+  <a href="../../../../index.html#consulting">What we do</a><a href="../../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/industries">Industries</a><a href="/en/insights">Insights</a><a href="/en/about">About</a>
+  <a class="btn btn-p" href="../../../../en/contact/index.html">Book a conversation <span class="arrow">→</span></a>
+</div>
+
+<script src="../../../../assets/js/main.js" defer></script>
+</body>
+</html>

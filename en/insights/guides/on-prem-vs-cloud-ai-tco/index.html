@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>On-premise vs cloud AI: the five-year cost explained | Egzakta</title>
+<meta name="description" content="What one AI rack costs over five years, how many tokens it serves and where a cloud API costs less. Every price and assumption dated and open to check.">
+<link rel="icon" href="../../../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../../assets/css/style.css">
+<link rel="stylesheet" href="../../../../assets/css/pages.css">
+</head>
+<!-- Shared parts (menu, footer, console) are copied into every page; change them in all pages together.
+     Copy: Lovable relaunch /en/insights/guides/on-prem-vs-cloud-ai-tco (the page exists only there): hero, status line, every section, questions, sources and related links, as shown.
+     Left out: Lovable's photograph (AI-generated; office photo office/meeting-mugs.webp instead), the duplicate closing band (its last section is used as the closing call to action).
+     Built by Group G, 14 Dec 2026 (generator: scratchpad wG/gen.mjs). -->
+<body class="pg pg-article pg-guide" data-home="../../../../index.html">
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="../../../../index.html" aria-label="Egzakta home">
+      <svg viewBox="0 0 425.24 83.51" fill="currentColor" aria-hidden="true"><polygon points="83.51 0 45.93 0 45.93 16.7 83.51 16.7 83.51 33.41 16.7 33.41 16.7 16.7 37.58 16.7 37.58 0 0 0 0 83.51 75.16 83.51 75.16 66.81 16.7 66.81 16.7 50.11 83.51 50.11 83.51 83.51 100.21 83.51 100.21 0 83.51 0"/><path d="M138.46,44.94v6.37h25.5v6.37h-31.880v-31.87h31.88v6.37h-25.5v6.37h25.5v6.38h-25.5Z"/><path d="M209.42,57.69h-25.5c-4.25,0-6.380-2.12-6.38-6.37v-19.13c0-4.25,2.12-6.37,6.38-6.37h25.5v6.37h-25.5v19.13h19.12v-6.37h-6.37v-6.38h12.75v19.13Z"/><path d="M254.06,57.69h-31.88l19.13-25.5h-19.13v-6.37h31.88l-19.13,25.5h19.13v6.37Z"/><path d="M275.29,54.51l-1.2,3.19h-7.27l12.75-31.87h6.37l12.75,31.87h-7.47l-1.2-3.19h-14.74ZM287.64,48.13l-4.88-12.75-4.98,12.75h9.86Z"/><path d="M311.46,57.69v-31.87h6.37v12.75l16.24-12.75h9.26l-19.13,16.34,19.13,15.54h-9.36l-16.14-12.75v12.75h-6.37Z"/><path d="M353.79,25.82h31.88v6.37h-12.75v25.5h-6.37v-25.5h-12.75v-6.37Z"/><path d="M401.83,54.51l-1.2,3.19h-7.27l12.75-31.87h6.37l12.75,31.87h-7.47l-1.2-3.19h-14.74ZM414.18,48.13l-4.88-12.75-4.98,12.75h9.86Z"/></svg>
+    </a>
+    <div class="links"><a href="../../../../index.html#consulting">What we do</a><a href="../../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/industries">Industries</a><a href="/en/insights">Insights</a><a href="/en/about">About</a></div>
+    <div class="nav-acts">
+      <button class="ask" data-open type="button" aria-label="Ask Egzakta"><span class="dot"></span><span class="t">Ask Egzakta</span><span class="kbd">Ctrl K</span></button>
+      <a class="btn btn-p btn-s" href="../../../../en/contact/index.html">Book a conversation</a>
+    </div>
+    <button class="burger" id="burger" type="button" aria-label="Open menu">≡</button>
+  </div>
+</nav>
+
+<main id="top">
+<article class="band art" aria-labelledby="h1">
+  <div class="wrap">
+    <div class="art-col">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="../../../../index.html">Home</a>/<a href="/en/insights">Insights</a>/<a href="/en/insights/guides">Guides</a>/<span aria-current="page">On-premise versus cloud AI: the five-year cost</span></nav>
+      <header class="art-head">
+        <span class="kicker">GUIDE</span>
+        <h1 id="h1">On-premise versus cloud AI: the five-year cost</h1>
+        <p class="lead">We say KVARK on LM TEK servers costs up to 86% less than cloud AI over five years. This guide shows the arithmetic behind that sentence: what one rack costs, how many tokens it serves, what the three cloud tiers charge, and the volume below which the cloud API is the cheaper choice.</p>
+        
+      </header>
+    </div>
+    <figure class="art-cover"><img src="../../../../assets/img/photos/office/meeting-mugs.webp" alt=""></figure>
+    <div class="art-col">
+      <p class="hw"><span><b style="color:var(--ink)">Status as of 5 October 2026.</b> List prices are reviewed quarterly and the review date is updated here.</span></p>
+      <nav class="g-toc" aria-label="On this page"><small>ON THIS PAGE</small><ol><li><a href="#what-we-compare">What we compare</a></li><li><a href="#what-one-rack-costs">What one rack costs</a></li><li><a href="#how-many-tokens-one-rack-serves">How many tokens one rack serves</a></li><li><a href="#what-cloud-charges-per-token">What cloud charges per token</a></li><li><a href="#the-results">The results</a></li><li><a href="#where-cloud-is-cheaper">Where cloud is cheaper</a></li><li><a href="#what-the-comparison-leaves-out">What the comparison leaves out</a></li><li><a href="#how-to-use-the-calculator">How to use the calculator</a></li><li><a href="#questions">Questions</a></li></ol></nav>
+      <div class="art-body">
+<h2 id="what-we-compare">What we compare</h2>
+<p>Two ways of serving the same tokens to the same users over five years. On premises means one LM TEK 4U8GPU10KW server with 8 GPUs in your building, running KVARK, owned by you. Cloud means the same tokens bought from a hosted model API at list price per million tokens, in an EU data region where the provider offers one.</p>
+<p>Both sides carry the same KVARK licence, implementation and user training, so we leave those out. Staff time for prompt design, integration and change management is left out for the same reason. What remains is hardware and inference: the rack and its running costs on one side, the price per token on the other.</p>
+<h2 id="what-one-rack-costs">What one rack costs</h2>
+<div class="g-tbl"><table>
+<thead><tr><th scope="col">Item</th><th scope="col">Amount</th></tr></thead>
+<tbody>
+<tr><th scope="row">Rack, delivered and installed</th><td data-l="Amount">375,018 EUR, once</td></tr>
+<tr><th scope="row">Electricity</th><td data-l="Amount">6 kW, 52,560 kWh a year at 0.14 EUR per kWh: 7,358 EUR a year</td></tr>
+<tr><th scope="row">System administration</th><td data-l="Amount">10,000 EUR a year</td></tr>
+<tr><th scope="row">Lifecycle and operations reserve, optional</th><td data-l="Amount">8% of the rack price a year: 30,001 EUR</td></tr>
+</tbody></table></div>
+<p>Over five years that is 461,808 EUR without the reserve and 611,815 EUR with it. The headline figure uses the base cost. The reserve covers replacement parts and operations beyond basic administration, and the calculator lets you switch it on.</p>
+<h2 id="how-many-tokens-one-rack-serves">How many tokens one rack serves</h2>
+<p>Each GPU serves 1,000 tokens per second, so the rack serves 8,000. We plan for 70% utilisation, because no system runs flat out all year. Two profiles follow.</p>
+<div class="g-tbl"><table>
+<thead><tr><th scope="col">Profile</th><th scope="col">Hours</th><th scope="col">Tokens a year</th></tr></thead>
+<tbody>
+<tr><th scope="row">Business hours</th><td data-l="Hours">10 active hours, 250 working days</td><td data-l="Tokens a year">50.4 billion</td></tr>
+<tr><th scope="row">Around the clock</th><td data-l="Hours">24 hours, 365 days</td><td data-l="Tokens a year">176.6 billion</td></tr>
+</tbody></table></div>
+<p>The business-hours profile fits interactive use: assistants, search and drafting. The around-the-clock profile fits document and process work such as classification, extraction, summarising case files and batch analysis. Regulated institutions run most of their volume in the second group.</p>
+<h2 id="what-cloud-charges-per-token">What cloud charges per token</h2>
+<p>Providers price input and output tokens separately. We assume 80% input and 20% output, convert at 1.08 USD per EUR and group the market into three tiers.</p>
+<div class="g-tbl"><table>
+<thead><tr><th scope="col">Tier</th><th scope="col">Models and list price (USD per 1M input / output)</th><th scope="col">Blended EUR per 1M tokens</th></tr></thead>
+<tbody>
+<tr><th scope="row">Premium, EU data residency</th><td data-l="Models and list price (USD per 1M input / output)">Azure OpenAI GPT-5.5 Data Zone Standard, 5.50 / 33.00</td><td data-l="Blended EUR per 1M tokens">10.19</td></tr>
+<tr><th scope="row">Mid</th><td data-l="Models and list price (USD per 1M input / output)">Claude Sonnet 5, 2.00 / 10.00 and GPT-5.6-terra, 2.00 / 12.00 (average 2.00 / 11.00)</td><td data-l="Blended EUR per 1M tokens">3.52</td></tr>
+<tr><th scope="row">Economy</th><td data-l="Models and list price (USD per 1M input / output)">GPT-5.6-luna, 0.20 / 1.20</td><td data-l="Blended EUR per 1M tokens">0.37</td></tr>
+</tbody></table></div>
+<p>Sources are the Azure OpenAI pricing page and the Anthropic and OpenAI price tables, as published on 5 October 2026. The mid tier is the fair comparison for everyday enterprise work. The premium tier is what you pay when EU data residency is a contractual requirement. The economy tier is for work where a smaller model is good enough.</p>
+<h2 id="the-results">The results</h2>
+<p>Five years, one rack at 70% utilisation, with the on-premises base cost of 461,808 EUR in every row.</p>
+<div class="g-tbl w"><table>
+<thead><tr><th scope="col">Profile</th><th scope="col">Cloud tier</th><th scope="col">Cloud, five years</th><th scope="col">On premises, five years</th><th scope="col">Saving, base</th><th scope="col">Saving, with reserve</th></tr></thead>
+<tbody>
+<tr><th scope="row">Business hours, 50.4 billion tokens a year</th><td data-l="Cloud tier">Premium</td><td data-l="Cloud, five years">2.57 million EUR</td><td data-l="On premises, five years">0.46 million EUR</td><td data-l="Saving, base">82%</td><td data-l="Saving, with reserve">76%</td></tr>
+<tr><th scope="row">Business hours</th><td data-l="Cloud tier">Mid</td><td data-l="Cloud, five years">0.89 million EUR</td><td data-l="On premises, five years">0.46 million EUR</td><td data-l="Saving, base">48%</td><td data-l="Saving, with reserve">31%</td></tr>
+<tr><th scope="row">Business hours</th><td data-l="Cloud tier">Economy</td><td data-l="Cloud, five years">0.09 million EUR</td><td data-l="On premises, five years">0.46 million EUR</td><td data-l="Saving, base">cloud cheaper</td><td data-l="Saving, with reserve">cloud cheaper</td></tr>
+<tr><th scope="row">Around the clock, 176.6 billion tokens a year</th><td data-l="Cloud tier">Premium</td><td data-l="Cloud, five years">8.99 million EUR</td><td data-l="On premises, five years">0.46 million EUR</td><td data-l="Saving, base">95%</td><td data-l="Saving, with reserve">93%</td></tr>
+<tr><th scope="row">Around the clock</th><td data-l="Cloud tier">Mid</td><td data-l="Cloud, five years">3.11 million EUR</td><td data-l="On premises, five years">0.46 million EUR</td><td data-l="Saving, base">85%</td><td data-l="Saving, with reserve">80%</td></tr>
+<tr><th scope="row">Around the clock</th><td data-l="Cloud tier">Economy</td><td data-l="Cloud, five years">0.33 million EUR</td><td data-l="On premises, five years">0.46 million EUR</td><td data-l="Saving, base">cloud cheaper</td><td data-l="Saving, with reserve">cloud cheaper</td></tr>
+<tr><th scope="row">Around the clock, 75% utilisation, 189.2 billion tokens a year</th><td data-l="Cloud tier">Mid</td><td data-l="Cloud, five years">3.33 million EUR</td><td data-l="On premises, five years">0.46 million EUR</td><td data-l="Saving, base">86%</td><td data-l="Saving, with reserve">82%</td></tr>
+</tbody></table></div>
+<p>Over five years, KVARK on LM TEK servers costs up to 86% less than equivalent cloud AI. Scenario: one LM TEK 4U8GPU10KW server at 75% utilisation on document workloads around the clock, 189.2 billion tokens a year, compared with a mid-tier frontier model API at list prices of October 2026, 3.52 EUR per million tokens. Base cost without the lifecycle reserve. With the reserve the saving is 82%. Full method in the guide.</p>
+<h2 id="where-cloud-is-cheaper">Where cloud is cheaper</h2>
+<p>Divide the five-year on-premises cost by the cloud price per token and you get the volume at which both sides cost the same.</p>
+<div class="g-tbl"><table>
+<thead><tr><th scope="col">Cloud tier</th><th scope="col">Break-even over five years</th><th scope="col">Per year</th></tr></thead>
+<tbody>
+<tr><th scope="row">Premium</th><td data-l="Break-even over five years">45 billion tokens</td><td data-l="Per year">9 billion</td></tr>
+<tr><th scope="row">Mid</th><td data-l="Break-even over five years">131 billion tokens</td><td data-l="Per year">26 billion</td></tr>
+<tr><th scope="row">Economy</th><td data-l="Break-even over five years">above the capacity of one rack</td><td data-l="Per year">cloud always cheaper</td></tr>
+</tbody></table></div>
+<p>Below those volumes the cloud API costs less, as it does for any work an economy-tier model handles well with no sensitive data. A rack costs the same whether you use it or not, so the saving exists only if the volume does. If your usage is low or irregular, or you are still finding out which use cases matter, start in the cloud and come back to this page when the invoice grows.</p>
+<h2 id="what-the-comparison-leaves-out">What the comparison leaves out</h2>
+<p>We left out five things on purpose, so that you can add them back for your own case.</p>
+<ul><li>Data residency and audit requirements that rule out cloud regardless of price. They are why most clients come to KVARK, and they are not a cost line.</li><li>Differences in model quality between tiers. The mid tier is the fair comparison for everyday enterprise work.</li><li>Cloud egress, logging, private networking and zero-retention surcharges. They raise the cloud bill, so leaving them out keeps the comparison conservative.</li><li>A second rack or GPU upgrades after year five. Hardware is written off over five years.</li><li>Taxes, financing and leasing. Leasing changes when you pay, not how much.</li></ul>
+<h2 id="how-to-use-the-calculator">How to use the calculator</h2>
+<p>The <a href="/en/tools/ai-tco-calculator">AI TCO calculator</a> runs this model on your own numbers: users, queries a day, calls per query, tokens per call, working days, workload profile, cloud tier, utilisation, years, electricity price and administration cost. It shows tokens a year, racks needed, both costs, the saving, the break-even month and a chart of cumulative cost. Everything runs in your browser and nothing is stored.</p>
+<h2 id="questions">Questions</h2>
+<div class="faq g-faq">
+<details><summary>What scenario gives the 86% saving?</summary><p>Scenario: one LM TEK 4U8GPU10KW server at 75% utilisation on document workloads around the clock, 189.2 billion tokens a year, compared with a mid-tier frontier model API at list prices of October 2026, 3.52 EUR per million tokens. Base cost without the lifecycle reserve. With the reserve the saving is 82%. Full method in the guide.</p></details>
+<details><summary>Why not compare with a model hosted in Serbia?</summary><p>Local hosted AI charges per token or per GPU hour at prices that are quoted, not listed. When a public price list exists we add it as a tier. Until then, enter the quote as a custom price in the calculator.</p></details>
+<details><summary>What happens when cloud prices fall?</summary><p>The break-even volume rises in proportion. We review list prices quarterly and update this page and the calculator on the same day.</p></details>
+<details><summary>Does a rack really run at 70% utilisation?</summary><p>Not from day one. Utilisation grows as use cases move to production. The calculator lets you set it. At 50% utilisation the around-the-clock saving against the mid tier is 79%.</p></details>
+</div>
+      </div>
+      <div class="art-foot">
+        <nav class="layer-links" aria-label="Related pages">
+          <a href="/en/insights/reports/on-prem-vs-cloud-ai-tco-2026"><small>RESEARCH</small><span>On-premises or cloud AI: utilisation, not ideology, decides the five-year bill</span><span class="arrow">→</span></a>
+        </nav>
+      </div>
+    </div>
+  </div>
+</article>
+
+<section class="band" id="contact" style="padding-top:0">
+  <div class="wrap close">
+    <div><h2>One use case, on your premises, in six weeks.</h2><p style="margin-top:16px;max-width:52ch">We agree the success criteria with you on day one.</p></div>
+    <div style="justify-self:end"><a class="btn btn-g" href="/en/offers/kvark-business-analysis">Start with KVARK business analysis <span class="arrow">→</span></a></div>
+  </div>
+</section>
+</main>
+</main>
+
+<footer class="band site-foot" style="padding-block:56px 40px">
+  <div class="wrap">
+    <div class="foot-cols">
+      <div><b>What we do</b><a href="../../../../en/what-we-do/consulting/index.html">Consulting</a><a href="../../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/what-we-do/ai-lab">AI Lab</a><a href="../../../../en/what-we-do/infrastructure/index.html">AI Infrastructure</a></div>
+      <div><b>Company</b><a href="../../../../en/about/index.html">About Egzakta</a><a href="/en/about/leadership">Leadership</a><a href="/en/customers">Clients</a><a href="../../../../en/trust/index.html">Trust centre</a><a href="/en/careers">Careers</a><a href="/en/about/press">Press</a><a href="../../../../en/contact/index.html">Contact</a></div>
+      <div><b>Offices</b><span>Belgrade · Novi Sad · Ljubljana · Amsterdam · Dubai</span></div>
+      <div><b>Egzakta d.o.o.</b><span>Concept design, December 2026. Console answers are written from the site's own content.</span></div>
+    </div>
+    <div class="foot-iso">
+      <span class="mono">ISO certified</span>
+      <span class="iso-chip">42001</span><span class="iso-chip">27001</span><span class="iso-chip">27701</span><span class="iso-chip">22301</span><span class="iso-chip">20000-1</span><span class="iso-chip">9001</span><a href="/en/trust/certifications">+6 more →</a>
+    </div>
+    <div class="foot-legal"><a href="/en/legal/privacy">Privacy</a><a href="/en/legal/cookies">Cookies</a><a href="/en/legal/terms">Terms</a><a href="/en/legal/accessibility">Accessibility</a><a href="/en/legal/impressum">Impressum</a></div>
+  </div>
+</footer>
+
+<div class="con" id="con" hidden role="dialog" aria-modal="true" aria-label="Ask Egzakta">
+  <div class="box">
+    <form id="qf"><span class="dot"></span><input id="qi" autocomplete="off" placeholder="Ask about Egzakta, KVARK, your data…" aria-label="Your question"><span class="kbd">Esc</span></form>
+    <div class="sug" id="sug"></div>
+    <div class="ans" id="ans" hidden></div>
+    <div class="note">Concept: answers come from egzakta.com content. A live version would run on KVARK.</div>
+  </div>
+</div>
+
+<div class="sheet" id="sheet" hidden>
+  <button class="burger" id="closeSheet" type="button" aria-label="Close menu" style="display:block">✕</button>
+  <a href="../../../../index.html#consulting">What we do</a><a href="../../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/industries">Industries</a><a href="/en/insights">Insights</a><a href="/en/about">About</a>
+  <a class="btn btn-p" href="../../../../en/contact/index.html">Book a conversation <span class="arrow">→</span></a>
+</div>
+
+<script src="../../../../assets/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KVARK document demo: summary, data extraction, questions | Egzakta</title>
+<meta name="description" content="See what KVARK does with a contract, an insurance policy and an AML case file: summary, extracted data and cited answers. Fictional samples, no upload.">
+<link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../assets/css/style.css">
+<link rel="stylesheet" href="../../../assets/css/pages.css">
+<link rel="stylesheet" href="../../../assets/css/tools.css">
+</head>
+<!-- Shared parts (menu, footer, console) are copied into every page; change them in all pages together.
+     Source: Lovable relaunch /en/insights/document-demo (hero) and src/lib/demo-tools/documents.ts and copy.ts (the three fictional sample documents,
+     word for word, the task names and the fields KVARK extracts from each). Choices, show/hide and the question field follow DocumentTool.tsx.
+     On Lovable KVARK's model writes the summary, the extracted values and the answers (src/lib/demo-tools/demo.server.ts). No AI runs on this site,
+     so none of them is shown or made up: the request (document, task, question) goes to a partner through the visitor's email app.
+     New wording to confirm with Filip: "KVARK is not connected to this site yet...". Partner: Marko Dadić (Top hands over to him on the AI team page). -->
+<body class="pg pg-tool" data-home="../../../index.html">
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="../../../index.html" aria-label="Egzakta home">
+      <svg viewBox="0 0 425.24 83.51" fill="currentColor" aria-hidden="true"><polygon points="83.51 0 45.93 0 45.93 16.7 83.51 16.7 83.51 33.41 16.7 33.41 16.7 16.7 37.58 16.7 37.58 0 0 0 0 83.51 75.16 83.51 75.16 66.81 16.7 66.81 16.7 50.11 83.51 50.11 83.51 83.51 100.21 83.51 100.21 0 83.51 0"/><path d="M138.46,44.94v6.37h25.5v6.37h-31.880v-31.87h31.88v6.37h-25.5v6.37h25.5v6.38h-25.5Z"/><path d="M209.42,57.69h-25.5c-4.25,0-6.380-2.12-6.38-6.37v-19.13c0-4.25,2.12-6.37,6.38-6.37h25.5v6.37h-25.5v19.13h19.12v-6.37h-6.37v-6.38h12.75v19.13Z"/><path d="M254.06,57.69h-31.88l19.13-25.5h-19.13v-6.37h31.88l-19.13,25.5h19.13v6.37Z"/><path d="M275.29,54.51l-1.2,3.19h-7.27l12.75-31.87h6.37l12.75,31.87h-7.47l-1.2-3.19h-14.74ZM287.64,48.13l-4.88-12.75-4.98,12.75h9.86Z"/><path d="M311.46,57.69v-31.87h6.37v12.75l16.24-12.75h9.26l-19.13,16.34,19.13,15.54h-9.36l-16.14-12.75v12.75h-6.37Z"/><path d="M353.79,25.82h31.88v6.37h-12.75v25.5h-6.37v-25.5h-12.75v-6.37Z"/><path d="M401.83,54.51l-1.2,3.19h-7.27l12.75-31.87h6.37l12.75,31.87h-7.47l-1.2-3.19h-14.74ZM414.18,48.13l-4.88-12.75-4.98,12.75h9.86Z"/></svg>
+    </a>
+    <div class="links"><a href="../../../index.html#consulting">What we do</a><a href="../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/industries">Industries</a><a href="/en/insights">Insights</a><a href="/en/about">About</a></div>
+    <div class="nav-acts">
+      <button class="ask" data-open type="button" aria-label="Ask Egzakta"><span class="dot"></span><span class="t">Ask Egzakta</span><span class="kbd">Ctrl K</span></button>
+      <a class="btn btn-p btn-s" href="../../../en/contact/index.html">Book a conversation</a>
+    </div>
+    <button class="burger" id="burger" type="button" aria-label="Open menu">≡</button>
+  </div>
+</nav>
+
+<main id="top">
+<section class="band" aria-labelledby="h1">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../../../index.html">Home</a>/<a href="/en/insights">Insights</a>/<span aria-current="page">Document demo</span></nav>
+    <div class="split">
+      <div>
+        <span class="kicker">INSIGHTS · TOOL</span>
+        <h1 id="h1">Document demo</h1>
+        <p class="lead">Three fictional sample documents. Pick one and see a summary, extracted data or answers with the section they come from.</p>
+        <div class="acts"><a class="btn btn-p" href="#tool">Try it on a document <span class="jump" aria-hidden="true">↓</span></a></div>
+      </div>
+      <figure class="ph"><img src="../../../assets/img/photos/office/notebook-table.webp" alt=""></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band tband" id="tool" aria-label="Document demo">
+  <div class="wrap tcol">
+    <form class="tpanel tf" id="doc-form" novalidate>
+      <p>Pick one of our sample documents and see what KVARK does with it: a summary, extracted data, or answers to your questions. The documents are fictional; you do not upload anything.</p>
+      <p class="tnote"><a href="/en/what-we-do/kvark">KVARK</a> is not connected to this site yet, so the summary, the extracted data and the answers are not generated here. Ask a partner to show them.</p>
+      <fieldset><legend>Sample document</legend>
+        <div class="choices row">
+          <label class="choice"><input type="radio" name="document" value="contract" checked><span><b>Software maintenance agreement</b><small>Fictional sample document</small></span></label>
+          <label class="choice"><input type="radio" name="document" value="policy"><span><b>Commercial property insurance policy</b><small>Fictional sample document</small></span></label>
+          <label class="choice"><input type="radio" name="document" value="aml"><span><b>AML case file</b><small>Fictional sample document</small></span></label>
+        </div>
+      </fieldset>
+      <div>
+        <button class="linkbtn" type="button" id="doc-toggle" aria-expanded="false" aria-controls="doc-body-contract">Show the document</button>
+        <pre class="docbody" id="doc-body-contract" data-doc-body="contract" tabindex="0" hidden>FICTIONAL SAMPLE. Software maintenance agreement no. SMA-117
+
+1. Parties
+Northbridge Savings Bank (the Client) and Arcadia Systems Ltd (the Supplier). Both companies are fictional.
+
+2. Subject
+The Supplier maintains the Client's loan origination software: corrective maintenance, security updates and second-line support.
+
+3. Term and renewal
+The agreement runs for 24 months from the signature date. It renews for further 12-month periods unless either party gives written notice at least 90 days before the end of the current period.
+
+4. Fees
+The Client pays a fixed fee of EUR 4,800 per month. Work outside the scope is charged at EUR 95 per hour after written approval by the Client.
+
+5. Payment terms
+The Supplier invoices quarterly in advance. Invoices are payable within 30 days of receipt.
+
+6. Service levels
+Response to a critical incident within 2 hours and resolution within 8 hours, around the clock. Monthly availability of at least 99.5%. For each 0.5 percentage points below that level the Client receives a service credit of 5% of the monthly fee, capped at 20%.
+
+7. Data protection
+Client data is processed only in the European Union. The Supplier may engage a subprocessor only with the Client's prior written consent.
+
+8. Liability
+Each party's total liability is capped at the fees paid in the 12 months before the claim. The cap does not apply to gross negligence, wilful misconduct or breach of data protection obligations.
+
+9. Termination
+Either party may terminate for material breach that is not remedied within 30 days of written notice. The Client may also terminate if service levels are missed in three consecutive months.
+
+10. Governing law
+The agreement is governed by the law of the Republic of Serbia. Disputes go to the Commercial Court in Belgrade.</pre>
+        <pre class="docbody" id="doc-body-policy" data-doc-body="policy" tabindex="0" hidden>FICTIONAL SAMPLE. Commercial property insurance policy no. CP-20418
+
+1. Parties
+Insurer: Meridian Insurance plc. Insured: Kestrel Logistics Ltd, warehouse and offices at an invented address. Both companies are fictional.
+
+2. Period
+Twelve months from the start date stated in the schedule.
+
+3. Sums insured
+Buildings EUR 6,200,000. Contents and stock EUR 1,400,000. Business interruption: gross profit with an indemnity period of 12 months.
+
+4. Insured perils
+Fire, lightning, explosion, storm, flood, burst pipes, theft with forced entry and impact by vehicles.
+
+5. Deductibles
+EUR 10,000 per claim. For flood: 10% of the loss, at least EUR 25,000.
+
+6. Exclusions
+War and terrorism, cyber attacks and data loss, wear and tear, gradual deterioration, and goods stored outdoors.
+
+7. Obligations of the insured
+Sprinkler systems are inspected every six months. The alarm system is connected to a monitoring centre.
+
+8. Claim notification
+The insured notifies the insurer within 3 working days of discovering the loss and keeps damaged property for inspection.
+
+9. Premium
+Annual premium EUR 18,600, payable in four equal instalments.</pre>
+        <pre class="docbody" id="doc-body-aml" data-doc-body="aml" tabindex="0" hidden>FICTIONAL SAMPLE. AML case file AML-2291
+
+1. Case
+Case AML-2291, opened by transaction monitoring alert TM-77. Status: open. Priority: high.
+
+2. Customer
+Example Trading Ltd, customer ID C-55810, a fictional wholesaler of building materials. Expected turnover declared at onboarding: about EUR 40,000 per month. The beneficial owner changed two months before the alert.
+
+3. Transaction pattern
+Fourteen incoming transfers in nine days, each between EUR 13,200 and EUR 14,900, just below the internal reporting threshold of EUR 15,000. Total received: EUR 198,400. Within 48 hours, 92% of the funds left in four transfers to one account abroad.
+
+4. Counterparties
+Six senders in three jurisdictions, none of them known suppliers or buyers of the customer. The receiving account abroad belongs to a company registered three weeks before the first transfer.
+
+5. Risk indicators
+Amounts structured below the threshold; turnover five times the declared level in nine days; rapid pass-through of funds; recent change of beneficial owner; counterparties unrelated to the declared business.
+
+6. Analyst assessment
+The pattern is consistent with structuring and layering. No documentation for the underlying trade has been provided.
+
+7. Recommendation
+Apply enhanced due diligence, request evidence of the source of funds and the underlying contracts, and decide on a suspicious transaction report to the financial intelligence unit within the legal deadline. Consider restricting outgoing payments until the review is complete.</pre>
+      </div>
+      <fieldset><legend>What should KVARK do?</legend>
+        <div class="choices row">
+          <label class="choice"><input type="radio" name="task" value="summary" checked><b>Summarise</b></label>
+          <label class="choice"><input type="radio" name="task" value="extract"><b>Extract the key data</b></label>
+          <label class="choice"><input type="radio" name="task" value="ask"><b>Answer a question</b></label>
+        </div>
+      </fieldset>
+      <div data-doc-fields="contract" hidden><span class="lbl">Extract the key data</span><ul class="fields"><li>Parties</li><li>Term and renewal</li><li>Fees</li><li>Payment terms</li><li>Service levels</li><li>Liability cap</li><li>Termination</li><li>Governing law and court</li></ul></div>
+      <div data-doc-fields="policy" hidden><span class="lbl">Extract the key data</span><ul class="fields"><li>Policy number</li><li>Insurer</li><li>Insured</li><li>Sums insured</li><li>Deductibles</li><li>Exclusions</li><li>Claim notification</li><li>Annual premium</li></ul></div>
+      <div data-doc-fields="aml" hidden><span class="lbl">Extract the key data</span><ul class="fields"><li>Case number</li><li>Customer</li><li>Transaction pattern</li><li>Amounts</li><li>Counterparties</li><li>Risk indicators</li><li>Recommendation</li><li>Status and priority</li></ul></div>
+      <div class="fld" id="doc-ask" hidden><label for="doc-question">Your question about this document</label><input type="text" id="doc-question" name="question" minlength="3" maxlength="300"></div>
+      <p class="hint">In your installation KVARK works the same way on your own documents, inside your perimeter, with the access rights your people already have.</p>
+      <div class="tcomm"><p class="partner">Your partner for the next step: <a href="/en/about/people/marko-dadic">Marko Dadić</a>, Director, Egzakta AI Lab and Senior Manager, Egzakta Consulting</p></div>
+      <div class="tacts"><button class="btn btn-p" type="submit">Send to the partner <span class="arrow">→</span></button></div>
+      <p class="tsent" id="doc-sent" role="status" hidden>Your email app opened with the message ready. Send it from there.</p>
+    </form>
+  </div>
+</section>
+
+<section class="band" id="contact">
+  <div class="wrap close">
+    <div><h2>Discuss this with a partner</h2><p>A partner replies within one working day.</p></div>
+    <div><a class="btn btn-g" href="/en/contact">Book a conversation <span class="arrow">→</span></a></div>
+  </div>
+</section>
+</main>
+
+<footer class="band site-foot" style="padding-block:56px 40px">
+  <div class="wrap">
+    <div class="foot-cols">
+      <div><b>What we do</b><a href="../../../en/what-we-do/consulting/index.html">Consulting</a><a href="../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/what-we-do/ai-lab">AI Lab</a><a href="../../../en/what-we-do/infrastructure/index.html">AI Infrastructure</a></div>
+      <div><b>Company</b><a href="../../../en/about/index.html">About Egzakta</a><a href="/en/about/leadership">Leadership</a><a href="/en/customers">Clients</a><a href="../../../en/trust/index.html">Trust centre</a><a href="/en/careers">Careers</a><a href="/en/about/press">Press</a><a href="../../../en/contact/index.html">Contact</a></div>
+      <div><b>Offices</b><span>Belgrade · Novi Sad · Ljubljana · Amsterdam · Dubai</span></div>
+      <div><b>Egzakta d.o.o.</b><span>Concept design, December 2026. Console answers are written from the site's own content.</span></div>
+    </div>
+    <div class="foot-iso">
+      <span class="mono">ISO certified</span>
+      <span class="iso-chip">42001</span><span class="iso-chip">27001</span><span class="iso-chip">27701</span><span class="iso-chip">22301</span><span class="iso-chip">20000-1</span><span class="iso-chip">9001</span><a href="/en/trust/certifications">+6 more →</a>
+    </div>
+    <div class="foot-legal"><a href="/en/legal/privacy">Privacy</a><a href="/en/legal/cookies">Cookies</a><a href="/en/legal/terms">Terms</a><a href="/en/legal/accessibility">Accessibility</a><a href="/en/legal/impressum">Impressum</a></div>
+  </div>
+</footer>
+
+<div class="con" id="con" hidden role="dialog" aria-modal="true" aria-label="Ask Egzakta">
+  <div class="box">
+    <form id="qf"><span class="dot"></span><input id="qi" autocomplete="off" placeholder="Ask about Egzakta, KVARK, your data…" aria-label="Your question"><span class="kbd">Esc</span></form>
+    <div class="sug" id="sug"></div>
+    <div class="ans" id="ans" hidden></div>
+    <div class="note">Concept: answers come from egzakta.com content. A live version would run on KVARK.</div>
+  </div>
+</div>
+
+<div class="sheet" id="sheet" hidden>
+  <button class="burger" id="closeSheet" type="button" aria-label="Close menu" style="display:block">✕</button>
+  <a href="../../../index.html#consulting">What we do</a><a href="../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/industries">Industries</a><a href="/en/insights">Insights</a><a href="/en/about">About</a>
+  <a class="btn btn-p" href="../../../en/contact/index.html">Book a conversation <span class="arrow">→</span></a>
+</div>
+
+<script src="../../../assets/js/main.js" defer></script>
+<script src="../../../assets/js/tools/document-demo.js" defer></script>
+</body>
+</html>

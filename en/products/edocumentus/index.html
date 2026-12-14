@@ -13,9 +13,15 @@
 <link rel="stylesheet" href="../../../assets/css/pages.css">
 </head>
 <!-- Shared parts (menu, footer, console) are copied into every page; change them in all pages together.
-     Product template: docs/product-pages.md. Copy: egzakta.com/en/edokumentus (wins). Structure from the Lovable relaunch.
-     Left out (not on egzakta.com): SEF, HR and CRM integration, the licensed add-ons, "more than 20 installations" and the AP Vojvodina case.
-     From Lovable (option C): who it is for and not for, the demo call, related links. The screen is live HTML with illustrative document codes, not results.
+     Product template: docs/product-pages.md. Copy: egzakta.com/en/edokumentus, plus the Lovable relaunch /en/products/edocumentus
+     (source rule of 14 Dec 2026: Lovable's extra text is added). Structure from Lovable.
+     Added from Lovable: a "What you get" section (its Structure step text, the feature list with SEF, ERP, HR and CRM integration, the
+     licensed add-ons); energy and utility operators (fit); "In production" (more than 20 installations, the energy operators case, the
+     AP Vojvodina case); the FAQ with its visible answers (a repeated integration sentence in one answer is not repeated); related links
+     (IBM Maximo, Healthcare, the energy operators case, Data protection). Kept from egzakta.com: problem text, the four "What eDocumentus
+     does" steps and the list of solutions built on it ("Insurance broker" there is Lovable's broker management platform); no contradictions.
+     Left out: Lovable's photo (stock) and newsletter form.
+     From Lovable: who it is for and not for, the demo call. The screen is live HTML with illustrative document codes, not results.
      Visual pass 10 Dec 2026 (light bands removed later that day; photos now dissolve into the background): the screen stands on a photo (p-stage, scene/docs-on-desk); "What eDocumentus does" and "Who it is for" are light bands. -->
 <body class="pg pg-product" data-home="../../../index.html">
 <nav class="nav" aria-label="Main">
@@ -85,6 +91,23 @@
   </div>
 </section>
 
+<section class="band sec" aria-labelledby="h-get">
+  <div class="wrap connect">
+    <div><h2 id="h-get">What you get</h2>
+      <p>We set up classifications, metadata, access rights and retention rules for your document types, and connect eDocumentus to the systems where documents are created.</p>
+      <p>Licensed add-ons include eArhiva, eDocProcessEditor, eDocumentusSigner and eDocumentus for MS Outlook; they require the eDocumentus platform.</p></div>
+    <ul class="tick-list">
+      <li>One structured repository with metadata, classification and version control</li>
+      <li>Lifecycle rules for creation, review, approval, distribution, archiving and disposal</li>
+      <li>Electronic signatures, role-based access, secure storage and retention policies as part of the core platform</li>
+      <li>Task-based workflows that follow your organisational hierarchy</li>
+      <li>Advanced content search across the whole archive</li>
+      <li>Integration with TubeIQ BPM, ERP, HR and CRM systems and SEF, the Serbian e-invoicing system</li>
+      <li>Complete audit logs for every document and every decision</li>
+    </ul>
+  </div>
+</section>
+
 <section class="band sec" aria-labelledby="h-built">
   <div class="wrap connect">
     <div><h2 id="h-built">Solutions built on eDocumentus</h2>
@@ -107,9 +130,39 @@
     <div class="fit p-fit">
       <div class="yes"><h3>Built for</h3><ul>
         <li>public administration, the judiciary, financial institutions and procurement, where a document carries legal weight</li>
-        <li>contract management, internal policies, HR records and board and committee papers in any regulated organisation</li></ul></div>
+        <li>contract management, internal policies, HR records and board and committee papers in any regulated organisation</li>
+        <li>energy and utility operators, where a document has to be produced years later</li></ul></div>
       <div class="no"><h3>Not the right fit when</h3><ul>
         <li>all you need is shared storage for office files: a general file-sharing tool will cost you less</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" id="production" aria-labelledby="h-prod">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-prod">In production</h2>
+      <p class="lead">More than 20 eDocumentus installations.</p></div>
+    <div class="offer">
+      <div><span class="case-client">Energy &amp; utilities · Serbia and Bosnia and Herzegovina</span><h3>Ten operators. Systems that cannot stop.</h3>
+        <p>Electric utilities and generation companies in Serbia and Bosnia and Herzegovina run document management, electronic mailrooms, procurement planning, invoice processing, grid connection procedures and quality management workflows on eDocumentus.</p></div>
+      <a class="btn btn-p" href="/en/customers/energy-operators">Read the case <span class="arrow">→</span></a>
+    </div>
+    <div class="offer">
+      <div><span class="case-client">Public sector</span><h3>Government and Assembly of AP Vojvodina</h3>
+        <p>e-Sessions, built on eDocumentus, made the Province's session and document work fully digital and paperless, with role-based access and secure archiving.</p></div>
+      <a class="btn btn-p" href="/en/customers/ap-vojvodina-e-sessions">Read the case <span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-faq">
+  <div class="wrap faq">
+    <div><h2 id="h-faq">Questions about eDocumentus</h2></div>
+    <div>
+      <details><summary>How does eDocumentus work with TubeIQ BPM?</summary><p>TubeIQ runs the process and eDocumentus holds the documents. Linked together, a loan application generates its documentation automatically and an approval moves the process to its next step.</p></details>
+      <details><summary>Which systems does it connect to?</summary><p>ERP, HR and CRM systems, SEF and other line-of-business applications.</p></details>
+      <details><summary>Are e-signatures and retention rules extra modules?</summary><p>No. Audit trails, access control, retention policies and electronic signatures are part of the core architecture.</p></details>
+      <details><summary>Is it used by public institutions?</summary><p>Yes. e-Registry office and e-Sessions for public bodies run on eDocumentus, and the Government and Assembly of AP Vojvodina use it for their sessions.</p></details>
     </div>
   </div>
 </section>
@@ -126,9 +179,13 @@
       <a href="/en/products/e-sessions"><small>PRODUCT</small>e-Sessions<span class="arrow">→</span></a>
       <a href="/en/products/pifc"><small>PRODUCT</small>PIFC (eFUK)<span class="arrow">→</span></a>
       <a href="/en/products/risk-register"><small>PRODUCT</small>Risk register<span class="arrow">→</span></a>
+      <a href="/en/products/ibm-maximo"><small>PRODUCT</small>IBM Maximo / MAS<span class="arrow">→</span></a>
       <a href="/en/industries/public-sector"><small>INDUSTRY</small>Public sector<span class="arrow">→</span></a>
       <a href="/en/industries/financial-institutions"><small>INDUSTRY</small>Financial institutions<span class="arrow">→</span></a>
       <a href="/en/industries/energy-utilities"><small>INDUSTRY</small>Energy &amp; utilities<span class="arrow">→</span></a>
+      <a href="/en/industries/healthcare"><small>INDUSTRY</small>Healthcare<span class="arrow">→</span></a>
+      <a href="/en/customers/energy-operators"><small>CASE STUDY</small>Ten operators. Systems that cannot stop.<span class="arrow">→</span></a>
+      <a href="/en/trust/data-protection"><small>GUIDE</small>Data protection<span class="arrow">→</span></a>
       <a href="/en/offers/ai-readiness-assessment"><small>START HERE</small>AI readiness assessment<span class="arrow">→</span></a>
     </div>
   </div>
@@ -151,7 +208,7 @@
   <div class="wrap">
     <div class="foot-cols">
       <div><b>What we do</b><a href="../../../en/what-we-do/consulting/index.html">Consulting</a><a href="../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/what-we-do/ai-lab">AI Lab</a><a href="../../../en/what-we-do/infrastructure/index.html">AI Infrastructure</a></div>
-      <div><b>Company</b><a href="../../../en/about/index.html">About Egzakta</a><a href="../../../en/trust/index.html">Trust centre</a><a href="/en/careers">Careers</a><a href="../../../en/contact/index.html">Contact</a></div>
+      <div><b>Company</b><a href="../../../en/about/index.html">About Egzakta</a><a href="/en/about/leadership">Leadership</a><a href="/en/customers">Clients</a><a href="../../../en/trust/index.html">Trust centre</a><a href="/en/careers">Careers</a><a href="/en/about/press">Press</a><a href="../../../en/contact/index.html">Contact</a></div>
       <div><b>Offices</b><span>Belgrade · Novi Sad · Ljubljana · Amsterdam · Dubai</span></div>
       <div><b>Egzakta d.o.o.</b><span>Concept design, December 2026. Console answers are written from the site's own content.</span></div>
     </div>
@@ -159,6 +216,7 @@
       <span class="mono">ISO certified</span>
       <span class="iso-chip">42001</span><span class="iso-chip">27001</span><span class="iso-chip">27701</span><span class="iso-chip">22301</span><span class="iso-chip">20000-1</span><span class="iso-chip">9001</span><a href="/en/trust/certifications">+6 more →</a>
     </div>
+    <div class="foot-legal"><a href="/en/legal/privacy">Privacy</a><a href="/en/legal/cookies">Cookies</a><a href="/en/legal/terms">Terms</a><a href="/en/legal/accessibility">Accessibility</a><a href="/en/legal/impressum">Impressum</a></div>
   </div>
 </footer>
 

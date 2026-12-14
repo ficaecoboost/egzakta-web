@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>cXML punchout: order from supplier catalogues without leaving Maximo | Egzakta</title>
+<meta name="description" content="cXML punchout connects Maximo/MAS and your purchasing system to supplier catalogues: the buyer picks items at contracted prices and the basket returns as requisition lines that follow your approvals.">
+<link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../assets/css/style.css">
+<link rel="stylesheet" href="../../../assets/css/pages.css">
+</head>
+<!-- Shared parts (menu, footer, console) are copied into every page; change them in all pages together.
+     Product template: docs/product-pages.md. Copy: egzakta.com/en/cxml-punchout/ (the promise, the problem, the Maximo/MAS text, the four steps,
+     who it is for, "Proven in practice" with P2Insight and the MaximoWorld 2024 recognition) plus the Lovable relaunch /en/products/cxml-punchout
+     (source rule of 14 Dec 2026: Lovable's extra text is added): the second problem paragraph, the step names, the extra "What you get" lines
+     (multi-supplier split, cXML orders and invoices), who it is for and not for, the demo call and the FAQ with its visible answers.
+     No contradictions found: egzakta.com speaks of Maximo, Lovable of "your purchasing system" and names the Maximo processes in its FAQ.
+     Left out: the egzakta.com walkthrough form and newsletter (no backend), Lovable's newsletter form.
+     Photos: scene/engineer-tablet.webp (stage) and scene/warehouse.webp (strip), both from the egzakta.com cXML page, stock, background only.
+     The screen is live HTML with illustrative requisition and part codes, not results. -->
+<body class="pg pg-product" data-home="../../../index.html">
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="../../../index.html" aria-label="Egzakta home">
+      <svg viewBox="0 0 425.24 83.51" fill="currentColor" aria-hidden="true"><polygon points="83.51 0 45.93 0 45.93 16.7 83.51 16.7 83.51 33.41 16.7 33.41 16.7 16.7 37.58 16.7 37.58 0 0 0 0 83.51 75.16 83.51 75.16 66.81 16.7 66.81 16.7 50.11 83.51 50.11 83.51 83.51 100.21 83.51 100.21 0 83.51 0"/><path d="M138.46,44.94v6.37h25.5v6.37h-31.880v-31.87h31.88v6.37h-25.5v6.37h25.5v6.38h-25.5Z"/><path d="M209.42,57.69h-25.5c-4.25,0-6.380-2.12-6.38-6.37v-19.13c0-4.25,2.12-6.37,6.38-6.37h25.5v6.37h-25.5v19.13h19.12v-6.37h-6.37v-6.38h12.75v19.13Z"/><path d="M254.06,57.69h-31.88l19.13-25.5h-19.13v-6.37h31.88l-19.13,25.5h19.13v6.37Z"/><path d="M275.29,54.51l-1.2,3.19h-7.27l12.75-31.87h6.37l12.75,31.87h-7.47l-1.2-3.19h-14.74ZM287.64,48.13l-4.88-12.75-4.98,12.75h9.86Z"/><path d="M311.46,57.69v-31.87h6.37v12.75l16.24-12.75h9.26l-19.13,16.34,19.13,15.54h-9.36l-16.14-12.75v12.75h-6.37Z"/><path d="M353.79,25.82h31.88v6.37h-12.75v25.5h-6.37v-25.5h-12.75v-6.37Z"/><path d="M401.83,54.51l-1.2,3.19h-7.27l12.75-31.87h6.37l12.75,31.87h-7.47l-1.2-3.19h-14.74ZM414.18,48.13l-4.88-12.75-4.98,12.75h9.86Z"/></svg>
+    </a>
+    <div class="links"><a href="../../../index.html#consulting">What we do</a><a href="../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/industries">Industries</a><a href="/en/insights">Insights</a><a href="/en/about">About</a></div>
+    <div class="nav-acts">
+      <button class="ask" data-open type="button" aria-label="Ask Egzakta"><span class="dot"></span><span class="t">Ask Egzakta</span><span class="kbd">Ctrl K</span></button>
+      <a class="btn btn-p btn-s" href="../../../en/contact/index.html">Book a conversation</a>
+    </div>
+    <button class="burger" id="burger" type="button" aria-label="Open menu">≡</button>
+  </div>
+</nav>
+
+<main id="top">
+<section class="band p-top" aria-labelledby="h1">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../../../index.html">Home</a>/<a href="/en/products">Products</a>/<span aria-current="page">cXML punchout</span></nav>
+    <div class="p-hero">
+      <div>
+        <h1 id="h1"><span class="p-name">cXML punchout</span>Order directly from supplier catalogues, without leaving Maximo.</h1>
+        <p class="lead">cXML punchout connects Maximo/MAS to supplier electronic catalogues through the industry cXML standard. The buyer picks items at contracted prices with live availability, and the basket returns to your system as requisition lines with the correct part numbers, descriptions and prices, ready for your approvals.</p>
+        <div class="acts"><a class="btn btn-p" href="../../../en/contact/index.html">Schedule a demo of cXML punchout <span class="arrow">→</span></a><a class="btn btn-g" href="#h-how">How it works</a></div>
+        <p class="note-src">We use an example from your own operations.</p>
+      </div>
+      <div class="p-stage" data-par><img class="pb-img" src="../../../assets/img/photos/scene/engineer-tablet.webp" alt="">
+      <div class="app" role="img" aria-label="cXML punchout: a Maximo purchase requisition with the lines that came back from a supplier catalogue, their match to Maximo items and their status, and the round trip of the selected requisition">
+        <div aria-hidden="true">
+          <div class="app-bar"><b>Maximo</b><span>Requisition PR-7724</span><span class="live"><span class="dot"></span>Punchout</span></div>
+          <div class="al-head"><span>LINE</span><span>SUPPLIER ITEM</span><span>SUPPLIER</span><span>STATUS</span></div>
+          <div class="al-row on"><b>PR-7724-1</b><span>SP-22817<i>Contracted price</i></span><span>Supplier A</span><span class="stage s1">Matched</span></div>
+          <div class="al-row"><b>PR-7724-2</b><span>SP-40562<i>In stock</i></span><span>Supplier A</span><span class="stage">Matched</span></div>
+          <div class="al-row"><b>PR-7724-3</b><span>TL-1190<i>Contracted price</i></span><span>Supplier B</span><span class="stage">Matched</span></div>
+          <div class="al-row"><b>PR-7724-4</b><span>OF-0381<i>New item</i></span><span>Supplier B</span><span class="stage">To review</span></div>
+          <div class="al-detail">
+            <b>PR-7724 · 4 lines from 2 suppliers</b>
+            <ol class="al-steps s5"><li>Open</li><li>Choose</li><li>Return</li><li class="now">Approve</li><li>PO</li></ol>
+            <ul class="al-log"><li><time>13:05</time>Supplier catalogue opened from the requisition</li><li><time>13:18</time>Basket returned through cXML: 4 lines</li><li><time>13:18</time>Lines matched to Maximo items, sent for approval</li></ul>
+          </div>
+        </div>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-typed">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-typed">Item codes and prices typed in by hand are wrong by the time they are approved.</h2>
+      <p class="lead">Procurement teams in asset-intensive companies order spare parts and MRO materials every day. The standard process: search the supplier catalogue in a browser, then re-enter part numbers, descriptions and prices into Maximo requisitions by hand. Slow, error-prone, and running on prices that may not reflect current contracts or availability.</p>
+      <p style="margin-top:16px">Some buyers give up and order directly on the supplier's site, outside your approvals and outside your records. Finance then learns about the purchase when the invoice arrives.</p></div>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-how" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-how">How it works</h2></div>
+    <ol class="pipeline stagger" style="margin-top:0">
+      <li><small>01</small><h3>Open</h3><p>The user starts procurement from the Maximo purchase requisition process and opens the supplier's catalogue from there, already signed in.</p></li>
+      <li><small>02</small><h3>Choose</h3><p>Punchout opens the supplier catalogue with contracted prices and real availability, and the buyer fills the basket as on any web shop.</p></li>
+      <li><small>03</small><h3>Return</h3><p>The selected items return automatically to Maximo through cXML as requisition lines, with accurate part codes, descriptions and prices.</p></li>
+      <li><small>04</small><h3>Approve and order</h3><p>The standard Maximo flow continues: approval, purchase order, receipt. No re-entry, and no mismatch between what was ordered and what was recorded.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-get">
+  <div class="wrap connect">
+    <div><h2 id="h-get">What you get</h2>
+      <p>Combined with the B2B procurement portal, cXML punchout closes the full digital procurement cycle around Maximo/MAS: catalogue ordering is handled by punchout, supplier collaboration and order tracking by the portal.</p></div>
+    <ul class="tick-list">
+      <li>A cXML punchout connection between your purchasing system and your suppliers' online catalogues</li>
+      <li>Requisitions that arrive with the supplier's own item codes, descriptions and prices</li>
+      <li>Orders that follow your approvals, even when the items come from a supplier's site</li>
+      <li>Supplier catalogues opened with contracted prices and current availability</li>
+      <li>The cart returned as requisition lines, with items matched to Maximo</li>
+      <li>On approval, a multi-supplier requisition split into purchase orders per supplier</li>
+      <li>Orders sent through cXML with supplier confirmation; cXML invoices imported, validated, matched and approved</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-fit">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-fit">Who cXML punchout is for</h2></div>
+    <div class="fit p-fit">
+      <div class="yes"><h3>Built for</h3><ul>
+        <li>procurement teams in asset-intensive organisations, such as manufacturing, energy, utilities and facilities management, where MRO procurement runs to thousands of line items per year</li>
+        <li>companies that buy regularly from suppliers with punchout catalogues, for example spare parts, tools and office supplies</li>
+        <li>procurement teams that want catalogue orders to go through their own approvals</li>
+        <li>suppliers whose catalogues should be ordered from directly</li></ul></div>
+      <div class="no"><h3>Not the right fit when</h3><ul>
+        <li>your key suppliers do not offer a punchout catalogue: the B2B procurement portal or e-Procurement is the better place to start</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" id="proof" aria-labelledby="h-proof">
+  <div class="wrap">
+    <div class="offer">
+      <div><span class="case-client">Proven in practice · North America · with P2Insight</span><h2 id="h-proof">Deployed in manufacturing, energy, facilities management and entertainment.</h2>
+        <p>cXML punchout is deployed in the North American market in partnership with P2Insight, across companies in manufacturing, energy, facilities management and entertainment. The MRO spare parts management solution built on this approach was recognised as Best Maximo MRO Spare Part Management Solution at MaximoWorld 2024 in Phoenix.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="band pstrip" aria-hidden="true">
+  <div class="wrap pb-frame" data-par><img class="pb-img" src="../../../assets/img/photos/scene/warehouse.webp" alt="" loading="lazy"></div>
+</div>
+
+<section class="band sec" aria-labelledby="h-faq">
+  <div class="wrap faq">
+    <div><h2 id="h-faq">Questions about cXML punchout</h2></div>
+    <div>
+      <details><summary>What is cXML punchout?</summary><p>Punchout lets a buyer open a supplier's online catalogue from inside their own purchasing system and bring the chosen items back as a requisition. cXML is the open, XML-based standard that many suppliers and purchasing systems use for that exchange.</p></details>
+      <details><summary>Which purchasing systems does it work with?</summary><p>It connects to the purchasing system you already run, so your buyers do not get a new place to work: Maximo Purchase Requisition, Self-Service Requisition and Work Order. Ordering and invoicing can remain in ERP and finance, or use cXML within Maximo.</p></details>
+      <details><summary>Do our suppliers need to do anything?</summary><p>Each supplier needs a punchout catalogue that supports cXML, which many larger suppliers already offer.</p></details>
+      <details><summary>Do punchout orders still go through our approvals?</summary><p>Yes. The basket comes back as a requisition in your system, so it follows the same approval rules as any other purchase.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-rel">
+  <div class="wrap connect">
+    <div><h2 id="h-rel">Related products and industries</h2>
+      <p>cXML punchout is part of the Solutions range for procurement and maintenance, alongside e-Procurement, the B2B procurement portal and IBM Maximo / MAS.</p></div>
+    <div class="layer-links">
+      <a href="../../../en/what-we-do/solutions/index.html"><small>LAYER 2</small>Solutions<span class="arrow">→</span></a>
+      <a href="/en/products/ibm-maximo"><small>PRODUCT</small>IBM Maximo / MAS<span class="arrow">→</span></a>
+      <a href="/en/products/b2b-procurement-portal"><small>PRODUCT</small>B2B procurement portal<span class="arrow">→</span></a>
+      <a href="/en/products/e-procurement"><small>PRODUCT</small>e-Procurement<span class="arrow">→</span></a>
+      <a href="/en/products/tubeiq-bpm"><small>PLATFORM</small>TubeIQ BPM<span class="arrow">→</span></a>
+      <a href="/en/industries/energy-utilities"><small>INDUSTRY</small>Energy &amp; utilities<span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="contact">
+  <div class="wrap close">
+    <div><h2>Name one supplier with a punchout catalogue. We will show you the round trip.</h2><p style="margin-top:16px;max-width:56ch">Tell us which supplier you buy from most and which purchasing system you use. We show you a basket going from the supplier's catalogue back into your system as a requisition. A 60-minute online demonstration on one of your own processes, with our consultant and the product lead.</p></div>
+    <div style="justify-self:end"><a class="btn btn-g" href="../../../en/contact/index.html">Schedule a demo <span class="arrow">→</span></a></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="band site-foot" style="padding-block:56px 40px">
+  <div class="wrap">
+    <div class="foot-cols">
+      <div><b>What we do</b><a href="../../../en/what-we-do/consulting/index.html">Consulting</a><a href="../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/what-we-do/ai-lab">AI Lab</a><a href="../../../en/what-we-do/infrastructure/index.html">AI Infrastructure</a></div>
+      <div><b>Company</b><a href="../../../en/about/index.html">About Egzakta</a><a href="/en/about/leadership">Leadership</a><a href="/en/customers">Clients</a><a href="../../../en/trust/index.html">Trust centre</a><a href="/en/careers">Careers</a><a href="/en/about/press">Press</a><a href="../../../en/contact/index.html">Contact</a></div>
+      <div><b>Offices</b><span>Belgrade · Novi Sad · Ljubljana · Amsterdam · Dubai</span></div>
+      <div><b>Egzakta d.o.o.</b><span>Concept design, December 2026. Console answers are written from the site's own content.</span></div>
+    </div>
+    <div class="foot-iso">
+      <span class="mono">ISO certified</span>
+      <span class="iso-chip">42001</span><span class="iso-chip">27001</span><span class="iso-chip">27701</span><span class="iso-chip">22301</span><span class="iso-chip">20000-1</span><span class="iso-chip">9001</span><a href="/en/trust/certifications">+6 more →</a>
+    </div>
+    <div class="foot-legal"><a href="/en/legal/privacy">Privacy</a><a href="/en/legal/cookies">Cookies</a><a href="/en/legal/terms">Terms</a><a href="/en/legal/accessibility">Accessibility</a><a href="/en/legal/impressum">Impressum</a></div>
+  </div>
+</footer>
+
+<div class="con" id="con" hidden role="dialog" aria-modal="true" aria-label="Ask Egzakta">
+  <div class="box">
+    <form id="qf"><span class="dot"></span><input id="qi" autocomplete="off" placeholder="Ask about Egzakta, KVARK, your data…" aria-label="Your question"><span class="kbd">Esc</span></form>
+    <div class="sug" id="sug"></div>
+    <div class="ans" id="ans" hidden></div>
+    <div class="note">Concept: answers come from egzakta.com content. A live version would run on KVARK.</div>
+  </div>
+</div>
+
+<div class="sheet" id="sheet" hidden>
+  <button class="burger" id="closeSheet" type="button" aria-label="Close menu" style="display:block">✕</button>
+  <a href="../../../index.html#consulting">What we do</a><a href="../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/industries">Industries</a><a href="/en/insights">Insights</a><a href="/en/about">About</a>
+  <a class="btn btn-p" href="../../../en/contact/index.html">Book a conversation <span class="arrow">→</span></a>
+</div>
+
+<script src="../../../assets/js/main.js" defer></script>
+</body>
+</html>

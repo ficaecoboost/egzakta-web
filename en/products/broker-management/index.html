@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Broker management platform: renewals, quotes and claims in one system | Egzakta</title>
+<meta name="description" content="The broker management platform holds client portfolios, coverage, documents and renewal dates in one system, prepares quotes and policies the same way every time, and tracks every claim through to settlement.">
+<link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../assets/css/style.css">
+<link rel="stylesheet" href="../../../assets/css/pages.css">
+</head>
+<!-- Shared parts (menu, footer, console) are copied into every page; change them in all pages together.
+     Product template: docs/product-pages.md. Copy: egzakta.com/en/insurance-broker/ (problem text, the three steps, the feature list,
+     who it is for, the KVARK connection) plus the Lovable relaunch /en/products/broker-management (source rule of 14 Dec 2026: Lovable's
+     extra text is added): the hero promise, who it is not for, the extra fit lines, the demo call and the FAQ with its visible answers.
+     Conflict: egzakta.com says the product runs on TubeIQ IBPMS, Lovable says it is built on eDocumentus; Lovable's is used (noted for Filip).
+     Lovable's "In production" line also calls eDocumentus "the platform behind EWS, PIFC (eFUK)", which the TubeIQ BPM page contradicts;
+     that clause is left out, only "runs on eDocumentus" is kept.
+     Left out: the egzakta.com demo form and newsletter (no backend), Lovable's newsletter form. Product name as on Lovable and the sitemap
+     (egzakta.com calls it Insurance Broker). Photos: office/pair-tablet-shelves.webp (from the egzakta.com broker page, Egzakta's office)
+     and office/table-notebook-pair.webp. The screen is live HTML with illustrative client and policy codes, not results. -->
+<body class="pg pg-product" data-home="../../../index.html">
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="../../../index.html" aria-label="Egzakta home">
+      <svg viewBox="0 0 425.24 83.51" fill="currentColor" aria-hidden="true"><polygon points="83.51 0 45.93 0 45.93 16.7 83.51 16.7 83.51 33.41 16.7 33.41 16.7 16.7 37.58 16.7 37.58 0 0 0 0 83.51 75.16 83.51 75.16 66.81 16.7 66.81 16.7 50.11 83.51 50.11 83.51 83.51 100.21 83.51 100.21 0 83.51 0"/><path d="M138.46,44.94v6.37h25.5v6.37h-31.880v-31.87h31.88v6.37h-25.5v6.37h25.5v6.38h-25.5Z"/><path d="M209.42,57.69h-25.5c-4.25,0-6.380-2.12-6.38-6.37v-19.13c0-4.25,2.12-6.37,6.38-6.37h25.5v6.37h-25.5v19.13h19.12v-6.37h-6.37v-6.38h12.75v19.13Z"/><path d="M254.06,57.69h-31.88l19.13-25.5h-19.13v-6.37h31.88l-19.13,25.5h19.13v6.37Z"/><path d="M275.29,54.51l-1.2,3.19h-7.27l12.75-31.87h6.37l12.75,31.87h-7.47l-1.2-3.19h-14.74ZM287.64,48.13l-4.88-12.75-4.98,12.75h9.86Z"/><path d="M311.46,57.69v-31.87h6.37v12.75l16.24-12.75h9.26l-19.13,16.34,19.13,15.54h-9.36l-16.14-12.75v12.75h-6.37Z"/><path d="M353.79,25.82h31.88v6.37h-12.75v25.5h-6.37v-25.5h-12.75v-6.37Z"/><path d="M401.83,54.51l-1.2,3.19h-7.27l12.75-31.87h6.37l12.75,31.87h-7.47l-1.2-3.19h-14.74ZM414.18,48.13l-4.88-12.75-4.98,12.75h9.86Z"/></svg>
+    </a>
+    <div class="links"><a href="../../../index.html#consulting">What we do</a><a href="../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/industries">Industries</a><a href="/en/insights">Insights</a><a href="/en/about">About</a></div>
+    <div class="nav-acts">
+      <button class="ask" data-open type="button" aria-label="Ask Egzakta"><span class="dot"></span><span class="t">Ask Egzakta</span><span class="kbd">Ctrl K</span></button>
+      <a class="btn btn-p btn-s" href="../../../en/contact/index.html">Book a conversation</a>
+    </div>
+    <button class="burger" id="burger" type="button" aria-label="Open menu">≡</button>
+  </div>
+</nav>
+
+<main id="top">
+<section class="band p-top" aria-labelledby="h1">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../../../index.html">Home</a>/<a href="/en/products">Products</a>/<span aria-current="page">Broker management platform</span></nav>
+    <div class="p-hero">
+      <div>
+        <h1 id="h1"><span class="p-name">Broker management platform</span>No renewal slips, whoever handles the account.</h1>
+        <p class="lead">The broker management platform from Solutions manages the full insurance lifecycle in a single connected system. Client portfolios, coverage details, documents and renewal schedules are held centrally, quotes and policies are prepared the same way every time, and every claim is tracked through to settlement.</p>
+        <div class="acts"><a class="btn btn-p" href="../../../en/contact/index.html">Schedule a demo of the broker platform <span class="arrow">→</span></a><a class="btn btn-g" href="#h-how">How it works</a></div>
+        <p class="note-src">We use an example from your own operations.</p>
+      </div>
+      <div class="p-stage" data-par><img class="pb-img" src="../../../assets/img/photos/office/pair-tablet-shelves.webp" alt="">
+      <div class="app" role="img" aria-label="Broker management platform: the portfolio with renewal dates, quotes and claims, who handles each and its stage, and the claim history of the selected client">
+        <div aria-hidden="true">
+          <div class="app-bar"><b>Broker platform</b><span>Portfolio · Renewals and claims</span><span class="live"><span class="dot"></span>Reminders on</span></div>
+          <div class="al-head"><span>CLIENT</span><span>POLICY</span><span>HANDLED BY</span><span>STAGE</span></div>
+          <div class="al-row on"><b>K-0412</b><span>P-30871<i>Claim registered</i></span><span>Claims handler</span><span class="stage s1">Assigned</span></div>
+          <div class="al-row"><b>K-0213</b><span>P-30544<i>Renewal in 14 days</i></span><span>Broker</span><span class="stage">Reminder</span></div>
+          <div class="al-row"><b>K-0877</b><span>P-31102<i>Premium calculated</i></span><span>Broker</span><span class="stage">Quote</span></div>
+          <div class="al-row"><b>K-0356</b><span>P-29960<i>Policy generated</i></span><span>Account manager</span><span class="stage">Renewed</span></div>
+          <div class="al-detail">
+            <b>K-0412 · P-30871 · Claim</b>
+            <ol class="al-steps"><li>Registered</li><li>Documented</li><li class="now">Assigned</li><li>Settlement</li></ol>
+            <ul class="al-log"><li><time>08:47</time>Claim registered against the policy</li><li><time>09:02</time>Documents attached to the claim</li><li><time>09:15</time>Assigned to the claims handler</li></ul>
+          </div>
+        </div>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-away">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-away">The brokerage runs well until a key person is away.</h2>
+      <p class="lead">Insurance brokerage means managing relationships, documentation, policies, renewals and claims across a large client portfolio with different coverage types and renewal dates. When that is handled through spreadsheets, email and individual workflows, the business becomes fragile. Client service depends on who is available. Renewals are missed. Claims go untracked. Compliance records stay incomplete. The operation runs, until a key person is unavailable, and then it doesn't.</p></div>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-how" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-how">How the platform works</h2></div>
+    <ol class="pipeline p3 stagger">
+      <li><small>01</small><h3>Client and policy management</h3><p>Client portfolios, coverage details, documentation and renewal schedules are managed centrally, with automatic reminders that prevent missed renewals.</p></li>
+      <li><small>02</small><h3>Quoting and contracting</h3><p>Premium calculation, quote preparation and policy generation happen within the system consistently, regardless of who is handling the client.</p></li>
+      <li><small>03</small><h3>Claims management</h3><p>Claims are registered, documented, assigned and tracked through to settlement. A complete claims history by client and by policy is maintained and auditable.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-get">
+  <div class="wrap connect">
+    <div><h2 id="h-get">What you get</h2>
+      <p>The output does not vary by person, and the claims history per client and per policy is verifiable at any point. The platform runs on eDocumentus and connects to KVARK for brokerages that want AI-assisted renewal risk scoring and claims pattern detection across their portfolio.</p></div>
+    <ul class="tick-list">
+      <li>Centralised client portfolio management with coverage details and documentation</li>
+      <li>Automatic renewal tracking and reminders, so no policy lapses on a missed deadline</li>
+      <li>Premium calculation, quote preparation and policy generation within the system</li>
+      <li>Claims registration, assignment and end-to-end tracking through to settlement</li>
+      <li>Complete claims and documentation history per client and per policy</li>
+      <li>Consistent operations across all teams and offices</li>
+      <li>AI-assisted renewal risk scoring and claims pattern detection through KVARK integration</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-fit">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-fit">Who the platform is for</h2></div>
+    <div class="fit p-fit">
+      <div class="yes"><h3>Built for</h3><ul>
+        <li>insurance brokerages managing large client portfolios with many coverage types and renewal dates</li>
+        <li>brokerages where operational consistency, renewal discipline and claims visibility directly affect client retention and regulatory standing</li>
+        <li>teams in several offices that need to work the same way</li></ul></div>
+      <div class="no"><h3>Not the right fit when</h3><ul>
+        <li>one person can keep your whole portfolio in view and no renewal has ever slipped: the platform will add little</li>
+        <li>you are looking for a replacement for the advice your brokers give: it keeps the records and deadlines that advice depends on</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<div class="band pstrip" aria-hidden="true">
+  <div class="wrap pb-frame" data-par><img class="pb-img" src="../../../assets/img/photos/office/table-notebook-pair.webp" alt="" loading="lazy"></div>
+</div>
+
+<section class="band sec" aria-labelledby="h-faq">
+  <div class="wrap faq">
+    <div><h2 id="h-faq">Questions about the broker platform</h2></div>
+    <div>
+      <details><summary>How does the platform handle renewals?</summary><p>It holds every renewal date centrally and sends automatic reminders, so no policy lapses because a deadline was missed, whichever broker handles the account.</p></details>
+      <details><summary>Can we see the full history of a claim?</summary><p>Yes. Each claim is registered, documented, assigned and tracked through to settlement, and the claims history is kept per client and per policy, so it can be verified at any point.</p></details>
+      <details><summary>Does the platform use AI?</summary><p>It can. The platform connects to KVARK for brokerages that want AI-assisted renewal risk scoring and claims pattern detection across their portfolio, and KVARK runs on your premises.</p></details>
+      <details><summary>Do we have to replace our current systems?</summary><p>No. The platform runs on eDocumentus, whose integration layer connects to legacy applications, modern systems and third-party services.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" aria-labelledby="h-rel">
+  <div class="wrap connect">
+    <div><h2 id="h-rel">Related products and industries</h2>
+      <p>The broker management platform is part of Solutions and runs on eDocumentus. KVARK adds AI-assisted renewal risk scoring and claims pattern detection.</p></div>
+    <div class="layer-links">
+      <a href="../../../en/what-we-do/solutions/index.html"><small>LAYER 2</small>Solutions<span class="arrow">→</span></a>
+      <a href="/en/products/edocumentus"><small>PLATFORM</small>eDocumentus<span class="arrow">→</span></a>
+      <a href="../../../en/what-we-do/kvark/index.html"><small>PLATFORM</small>KVARK platform<span class="arrow">→</span></a>
+      <a href="/en/products/tubeiq-bpm"><small>PLATFORM</small>TubeIQ BPM<span class="arrow">→</span></a>
+      <a href="/en/products/client-onboarding"><small>PRODUCT</small>Client onboarding and eSignature<span class="arrow">→</span></a>
+      <a href="/en/products/damage-control"><small>PRODUCT</small>Damage Control<span class="arrow">→</span></a>
+      <a href="/en/products/ews"><small>PRODUCT</small>EWS<span class="arrow">→</span></a>
+      <a href="/en/industries/financial-institutions"><small>INDUSTRY</small>Financial institutions<span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="contact">
+  <div class="wrap close">
+    <div><h2>Bring next quarter's renewals. We will show you how the platform tracks them.</h2><p style="margin-top:16px;max-width:56ch">Send us an anonymised extract of the renewals and open claims you manage today. We load them into the platform and show you what your brokers, your managers and your clients would see. A 60-minute online demonstration on one of your own processes, with our consultant and the product lead.</p></div>
+    <div style="justify-self:end"><a class="btn btn-g" href="../../../en/contact/index.html">Schedule a demo <span class="arrow">→</span></a></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="band site-foot" style="padding-block:56px 40px">
+  <div class="wrap">
+    <div class="foot-cols">
+      <div><b>What we do</b><a href="../../../en/what-we-do/consulting/index.html">Consulting</a><a href="../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/what-we-do/ai-lab">AI Lab</a><a href="../../../en/what-we-do/infrastructure/index.html">AI Infrastructure</a></div>
+      <div><b>Company</b><a href="../../../en/about/index.html">About Egzakta</a><a href="/en/about/leadership">Leadership</a><a href="/en/customers">Clients</a><a href="../../../en/trust/index.html">Trust centre</a><a href="/en/careers">Careers</a><a href="/en/about/press">Press</a><a href="../../../en/contact/index.html">Contact</a></div>
+      <div><b>Offices</b><span>Belgrade · Novi Sad · Ljubljana · Amsterdam · Dubai</span></div>
+      <div><b>Egzakta d.o.o.</b><span>Concept design, December 2026. Console answers are written from the site's own content.</span></div>
+    </div>
+    <div class="foot-iso">
+      <span class="mono">ISO certified</span>
+      <span class="iso-chip">42001</span><span class="iso-chip">27001</span><span class="iso-chip">27701</span><span class="iso-chip">22301</span><span class="iso-chip">20000-1</span><span class="iso-chip">9001</span><a href="/en/trust/certifications">+6 more →</a>
+    </div>
+    <div class="foot-legal"><a href="/en/legal/privacy">Privacy</a><a href="/en/legal/cookies">Cookies</a><a href="/en/legal/terms">Terms</a><a href="/en/legal/accessibility">Accessibility</a><a href="/en/legal/impressum">Impressum</a></div>
+  </div>
+</footer>
+
+<div class="con" id="con" hidden role="dialog" aria-modal="true" aria-label="Ask Egzakta">
+  <div class="box">
+    <form id="qf"><span class="dot"></span><input id="qi" autocomplete="off" placeholder="Ask about Egzakta, KVARK, your data…" aria-label="Your question"><span class="kbd">Esc</span></form>
+    <div class="sug" id="sug"></div>
+    <div class="ans" id="ans" hidden></div>
+    <div class="note">Concept: answers come from egzakta.com content. A live version would run on KVARK.</div>
+  </div>
+</div>
+
+<div class="sheet" id="sheet" hidden>
+  <button class="burger" id="closeSheet" type="button" aria-label="Close menu" style="display:block">✕</button>
+  <a href="../../../index.html#consulting">What we do</a><a href="../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/industries">Industries</a><a href="/en/insights">Insights</a><a href="/en/about">About</a>
+  <a class="btn btn-p" href="../../../en/contact/index.html">Book a conversation <span class="arrow">→</span></a>
+</div>
+
+<script src="../../../assets/js/main.js" defer></script>
+</body>
+</html>

@@ -15,7 +15,10 @@
 <!-- Shared parts (menu, footer, console) are copied into every page; change them in all pages together.
      No egzakta.com page: copy from the Lovable relaunch /en/products/lmtek-ai-server. No photographs, renders, thermal images or video:
      LM TEK imagery is not cleared for publication yet. The hero uses the spec numbers instead of a product screen (it is hardware).
-     Left out: the GTIN line, the FAQ (answers not visible), the AI sizing and TCO widgets, and links to guides and reports that do not exist yet.
+     Added 14 Dec 2026 (source rule: Lovable's extra text is added): the GTIN line, the FAQ (eight questions, answers now visible),
+     links to the on-premise versus cloud TCO guide and the liquid cooling report, and, instead of Lovable's sizing and TCO widgets,
+     links to /en/insights/lm-tek-sizing and /en/tools/ai-tco-calculator. Lovable's "AI TCO advisor" link is not used (the calculator
+     replaces it here). Left out: the widgets themselves, the LM TEK imagery above, Lovable's newsletter form.
      Visual pass 10 Dec 2026 (light bands removed later that day; photos now dissolve into the background): a photo strip after the hero (scene/tablets-dark, a server-room scene; no LM TEK imagery); "How it works" and "Is it right for you?" are light bands. -->
 <body class="pg pg-product" data-home="../../../index.html">
 <nav class="nav" aria-label="Main">
@@ -105,6 +108,7 @@
       <tr><th scope="row">Loop materials</th><td>Nickel-plated copper, stainless steel, POM acetal, EPDM and brass</td></tr>
       <tr><th scope="row">In the box</th><td>Chassis with rails and bezel, pre-filled cooling loop, PSU assembly, platform PDU, GPU and CPU water blocks for your configuration, mounting kit and manual. Not included: motherboard, CPUs, GPUs, memory, storage, network cards</td></tr>
       <tr><th scope="row">Origin</th><td>Engineered and assembled in Komenda, Slovenia</td></tr>
+      <tr><th scope="row">GTIN</th><td>3831129902367</td></tr>
     </table>
   </div>
 </section>
@@ -168,6 +172,22 @@
   </div>
 </section>
 
+<section class="band sec" aria-labelledby="h-faq">
+  <div class="wrap faq">
+    <div><h2 id="h-faq">Frequently asked questions</h2></div>
+    <div>
+      <details><summary>Do we need a new data centre?</summary><p>No. The 4U8GPU10KW is cooled by a closed liquid loop inside the chassis and fits a standard server room, with no facility plumbing and no external CDU.</p></details>
+      <details><summary>Does it come with GPUs?</summary><p>The platform is barebone. You complete it with off-the-shelf enterprise parts that you source and refresh yourself, or take a single delivery from Egzakta with an LM TEK server and KVARK pre-installed.</p></details>
+      <details><summary>How much power does it need?</summary><p>It has 10 kW installed, from five 2 kW power supplies, and runs 8 kW sustained with N+1 redundancy.</p></details>
+      <details><summary>Can we buy it without KVARK?</summary><p>Yes. LM TEK servers are sold through system integrator partners, never direct. Components and custom engineering can be ordered from LM TEK directly. See lmtek.com/partners.</p></details>
+      <details><summary>Where is it made?</summary><p>Engineered and assembled in Komenda, Slovenia. Main components are sourced separately from the open enterprise market, with second sources.</p></details>
+      <details><summary>Is liquid cooling safe in our server room?</summary><p>A closed, pre-filled, pre-tested loop. Shutdown at 60 °C coolant, hard shutdown on pump failure and a fan alarm protect operation. Dry-break quick disconnects are provided for service.</p></details>
+      <details><summary>What warranty comes with it?</summary><p>Two years worldwide from handover, plus three years of service and spare parts after that.</p></details>
+      <details><summary>Can we evaluate it first?</summary><p>An evaluation unit starts from the same platform. We agree the evaluation with LM TEK engineering and the supplying partner.</p></details>
+    </div>
+  </div>
+</section>
+
 <section class="band sec" aria-labelledby="h-rel">
   <div class="wrap connect">
     <div><h2 id="h-rel">Related</h2>
@@ -178,6 +198,10 @@
       <a href="../../../en/what-we-do/kvark/index.html"><small>PLATFORM</small>KVARK platform<span class="arrow">→</span></a>
       <a href="/en/what-we-do/ai-lab"><small>LAYER 3</small>AI Lab<span class="arrow">→</span></a>
       <a href="../../../en/offers/kvark-pilot-to-production/index.html"><small>OFFER</small>KVARK pilot to production<span class="arrow">→</span></a>
+      <a href="/en/insights/lm-tek-sizing"><small>TOOL</small>LM TEK sizing<span class="arrow">→</span></a>
+      <a href="/en/tools/ai-tco-calculator"><small>TOOL</small>AI TCO calculator<span class="arrow">→</span></a>
+      <a href="/en/insights/guides/on-prem-vs-cloud-ai-tco"><small>GUIDE</small>On-premise versus cloud AI: the five-year cost<span class="arrow">→</span></a>
+      <a href="/en/insights/reports/liquid-cooling-gpu-density-2026"><small>REPORT</small>Liquid cooling decides how much AI compute a room can actually run<span class="arrow">→</span></a>
       <a href="https://cdn.sanity.io/files/5gtqpiph/production/0bc2e86f34215074fab64c95ec639b1d526364bc.pdf?dl=LM-TEK_4U8GPU10KW_Datasheet_v2.1.pdf" target="_blank" rel="noopener"><small>DATASHEET</small>4U8GPU10KW, PDF, Rev 2.1<span class="arrow">↗</span></a>
     </div>
   </div>
@@ -196,7 +220,7 @@
   <div class="wrap">
     <div class="foot-cols">
       <div><b>What we do</b><a href="../../../en/what-we-do/consulting/index.html">Consulting</a><a href="../../../en/what-we-do/solutions/index.html">Solutions</a><a href="/en/what-we-do/ai-lab">AI Lab</a><a href="../../../en/what-we-do/infrastructure/index.html">AI Infrastructure</a></div>
-      <div><b>Company</b><a href="../../../en/about/index.html">About Egzakta</a><a href="../../../en/trust/index.html">Trust centre</a><a href="/en/careers">Careers</a><a href="../../../en/contact/index.html">Contact</a></div>
+      <div><b>Company</b><a href="../../../en/about/index.html">About Egzakta</a><a href="/en/about/leadership">Leadership</a><a href="/en/customers">Clients</a><a href="../../../en/trust/index.html">Trust centre</a><a href="/en/careers">Careers</a><a href="/en/about/press">Press</a><a href="../../../en/contact/index.html">Contact</a></div>
       <div><b>Offices</b><span>Belgrade · Novi Sad · Ljubljana · Amsterdam · Dubai</span></div>
       <div><b>Egzakta d.o.o.</b><span>Concept design, December 2026. Console answers are written from the site's own content.</span></div>
     </div>
@@ -204,6 +228,7 @@
       <span class="mono">ISO certified</span>
       <span class="iso-chip">42001</span><span class="iso-chip">27001</span><span class="iso-chip">27701</span><span class="iso-chip">22301</span><span class="iso-chip">20000-1</span><span class="iso-chip">9001</span><a href="/en/trust/certifications">+6 more →</a>
     </div>
+    <div class="foot-legal"><a href="/en/legal/privacy">Privacy</a><a href="/en/legal/cookies">Cookies</a><a href="/en/legal/terms">Terms</a><a href="/en/legal/accessibility">Accessibility</a><a href="/en/legal/impressum">Impressum</a></div>
   </div>
 </footer>
 
