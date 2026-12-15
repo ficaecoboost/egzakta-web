@@ -121,6 +121,12 @@ Read this first, then `CLAUDE.md` and `docs/roadmap.md`. Full handoff with paths
 - Generator: article slugs follow the sitemap; 23 AI Weekly issue pages (en/insights/ai-weekly/<end date>); Insights hub has Lovable's Guides, Reports, Who writes here, Five themes, Resources.
 - Footer on all pages: Leadership, Clients, Press in Company; legal links row. Group CSS merged into pages.css; tool CSS in assets/css/tools.css, tool JS in assets/js/tools/.
 - Many content questions for Filip (ISO 27701/22301 status, legal texts, stock photos in case heroes, former colleagues, figures to confirm): full list in `C:\Users\FilipNikolic\.claude\handbook\handoffs\2026-12-14-egzakta-web-page-wave.md`.
+- Pushed by Filip on 14 Dec (commit "14.12.", GitHub Pages built OK). Sent to the owners as a working version, both home pages linked.
+
+## Home page server render (2026-12-15)
+- The white workstation photo in the 04 AI Infrastructure scene is replaced by LM TEK's top-down 4U8GPU10KW render (Filip's file "4U8G Top down 1 - FINAL V1.png"). Cut out with a transparent background (body rectangle plus the black handles and knob) to `assets/img/lmtek/4u8g/top-down-cut.webp`, 1600 x 914, 103 KB.
+- `rack()` in `assets/js/home-scenes.js`: new pieces (radiator and fans, motherboard, GPUs, power supply, drive bay, drive cage, manifold, liquid loop), then the whole render closes over them (`.whole`, was `.armour`); mouse-reactive parts are rectangles in render pixels; caption "4U8GPU10KW liquid-cooled AI server". The glow (`.pool`) now sits inside `.ws`, behind the render. Below 900px the server is 80% wide so the finale (scaled 16%) stays on screen.
+- Checked in headless Chrome at 1440 and 390 (build stages, finale, hover) and index.html at 4 widths: 0 errors, no sideways scroll. `assets/img/workstation-cut.webp` is no longer used (kept).
 
 ## Open for Filip
 - Mark Pro font files are in the PUBLIC repo with a Preview & Print licence: web licence or remove (Outfit fallback).

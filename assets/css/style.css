@@ -313,26 +313,30 @@ footer a:hover{color:var(--ink)}
 .r-led{opacity:0;transition:opacity .5s}
 .viz-tag{position:absolute;left:16px;bottom:14px;font:500 11px/1 var(--mono);color:var(--dim)}
 
-/* 04 workstation build from Filip's photo (background removed), see rack() in home-scenes.js */
+/* 04 LM TEK 4U8GPU10KW server build from the top-down render (backdrop removed), see rack() in home-scenes.js */
 .viz-rack{perspective:1600px}
-.viz-rack .ws{position:absolute;left:50%;top:50%;height:102%;aspect-ratio:3/4;transform:translate(-50%,-54%);transform-style:preserve-3d;will-change:transform}
+.viz-rack .ws{position:absolute;left:50%;top:50%;width:96%;aspect-ratio:1600/914;transform:translate(-50%,-54%);transform-style:preserve-3d;will-change:transform}
 .rack-pause{position:static;display:block;margin-top:18px}
 .viz-rack img{position:absolute;inset:0;width:100%;height:100%;display:block;user-select:none;-webkit-user-drag:none}
 .viz-rack .ws-in{position:absolute;inset:0}
 .viz-rack .pc{position:absolute;inset:0;opacity:0;will-change:transform,opacity}
 .viz-rack .clip{position:absolute;inset:0}
 .viz-rack .op{position:absolute;inset:0;opacity:0;will-change:transform,filter} /* outer parts that react to the mouse */
-.viz-rack .armour{position:absolute;inset:0;opacity:0;transform-origin:55% 55%;
+.viz-rack .whole{position:absolute;inset:0;opacity:0;
   -webkit-mask-image:linear-gradient(225deg,#000 42%,transparent 58%);mask-image:linear-gradient(225deg,#000 42%,transparent 58%);
   -webkit-mask-size:260% 260%;mask-size:260% 260%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:100% 0;mask-position:100% 0}
-/* light inside the case (limited to the open interior) and a sheen: a brighter copy of the photo seen through a moving band */
-.viz-rack .rgb{position:absolute;inset:0;opacity:0;pointer-events:none;mix-blend-mode:screen;clip-path:polygon(33% 32%,74% 30%,80% 62%,80% 80%,35% 80%);background:
-  radial-gradient(16% 9% at 54% 44%,rgba(49,196,191,.7),transparent 70%),radial-gradient(14% 8% at 47% 55%,rgba(58,93,174,.8),transparent 70%),
-  radial-gradient(12% 6% at 72% 74%,rgba(49,196,191,.7),transparent 70%),radial-gradient(10% 14% at 62% 48%,rgba(255,255,255,.35),transparent 70%)}
+/* light inside the chassis (limited to its interior): on the coolant connectors, the GPUs and the CPU block;
+   and a sheen: a brighter copy of the render seen through a moving band */
+.viz-rack .rgb{position:absolute;inset:0;opacity:0;pointer-events:none;mix-blend-mode:screen;clip-path:polygon(1% 5%,96% 5%,96% 95%,1% 95%);background:
+  radial-gradient(6% 34% at 34% 52%,rgba(49,196,191,.6),transparent 70%),radial-gradient(20% 18% at 80% 42%,rgba(58,93,174,.75),transparent 70%),
+  radial-gradient(9% 12% at 71% 75%,rgba(49,196,191,.6),transparent 70%),radial-gradient(14% 22% at 52% 50%,rgba(255,255,255,.22),transparent 70%)}
 .viz-rack .sheen{position:absolute;inset:0;opacity:0;pointer-events:none;filter:brightness(2.4) saturate(.4);
   -webkit-mask-image:linear-gradient(115deg,transparent 44%,#000 50%,transparent 56%);mask-image:linear-gradient(115deg,transparent 44%,#000 50%,transparent 56%);
-  -webkit-mask-size:250% 100%;mask-size:250% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}.viz-rack .pool{position:absolute;left:22%;right:18%;bottom:6%;height:12%;border-radius:50%;opacity:0;pointer-events:none;filter:blur(10px);
-  background:radial-gradient(closest-side,rgba(49,196,191,.55),rgba(58,93,174,.25) 55%,transparent)}.rack-cap{position:absolute;left:50%;bottom:-7%;transform:translateX(-50%);text-align:center;opacity:0;white-space:nowrap}
+  -webkit-mask-size:250% 100%;mask-size:250% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
+/* glow under the chassis: first child of .ws, so it sits behind the render and keeps to it at every width */
+.viz-rack .pool{position:absolute;left:8%;right:8%;bottom:-14%;height:24%;border-radius:50%;opacity:0;pointer-events:none;filter:blur(10px);
+  background:radial-gradient(closest-side,rgba(49,196,191,.55),rgba(58,93,174,.25) 55%,transparent)}.rack-cap{position:absolute;left:50%;bottom:6%;transform:translateX(-50%);text-align:center;opacity:0;white-space:nowrap}
+@media(max-width:900px){.viz-rack .ws{width:80%}.rack-cap{bottom:12%}} /* the finale grows the server by 16%: keep it, handles included, inside a phone screen */
 .rack-cap b{display:block;font:600 13px/1 var(--mono);letter-spacing:.12em;color:var(--cyan)}
 .rack-cap span{display:block;margin-top:8px;font-size:15px;color:var(--mute)}
 

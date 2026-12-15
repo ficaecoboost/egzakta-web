@@ -12,7 +12,7 @@ Simpler page: what we do, in four layers, and nothing more. Everything else live
 1. 01 Consulting: scroll scene, scattered topics settle into an Assess / Decide / Change plan. Case: AOFI.
 2. 02 Solutions: scroll scene, process code is typed and becomes a running flow. Case: Ministry of Finance.
 3. 03 AI Lab: scroll scene, a question travels through KVARK inside the perimeter; public cloud not connected.
-4. 04 AI Infrastructure: the LM TEK workstation assembles from cut-outs of LM TEK's own interior photo (motherboard, eight GPUs, cooling, power supply, liquid loop, chassis, glass side panel). After the text, an empty stretch (`#finale`) moves it to the middle of the screen, switches to the outside shot and powers it on; that ends the section. LM TEK photo rights must be cleared before launch.
+4. 04 AI Infrastructure (changed 15 Dec 2026): the LM TEK 4U8GPU10KW server, seen from above, assembles from cut-outs of LM TEK's top-down render (`assets/img/lmtek/4u8g/top-down-cut.webp`, from "4U8G Top down 1 - FINAL V1.png", backdrop removed): radiator and fans, motherboard, eight GPUs, power supply, drive bay and cage, coolant manifold, liquid loop. After the text, an empty stretch (`#finale`) moves it to the middle of the screen and powers it on; that ends the section. LM TEK image rights must be cleared before launch. The earlier workstation photo (`assets/img/workstation-cut.webp`) is no longer used.
 
 Navigation aid: a full-height glass progress rail on the left with four stops (consulting, software, ai, hardware); the line fills as you scroll through the layers, the current stop glows (hidden below 1000 px). Section border lines were removed to keep the page calm; the backdrop animations run at reduced strength (VIZ_O in home-scenes.js).
 

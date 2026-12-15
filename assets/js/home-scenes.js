@@ -89,47 +89,49 @@ function kvark(el){
  };
 }
 
-/* ---------- 04 infrastructure: the workstation from Filip's photo assembles, then powers on ----------
-   assets/img/workstation-cut.webp is the photo with the wall and table removed (transparent background).
-   PIECES are cut from it (clip rectangles in % of the photo) and fly to their exact place; then the armour wraps
-   around everything (a diagonal reveal of the full photo). p from .86 to 1 is the finale: the machine sits in the
-   middle of the screen and powers on (inner RGB light, cyan rim glow, light on the floor, a sheen over the armour).
+/* ---------- 04 infrastructure: the LM TEK 4U8GPU10KW server, seen from above, assembles, then powers on ----------
+   assets/img/lmtek/4u8g/top-down-cut.webp is the top-down render with the backdrop removed (transparent background),
+   1600 x 914. PIECES are cut from it (clip rectangles in % of the render; together they cover the whole chassis) and fly
+   to their exact place; then the whole render closes over them (a diagonal reveal that hides the seams).
+   p from .86 to 1 is the finale: the server sits in the middle of the screen and powers on (light inside the chassis,
+   cyan rim glow, a glow underneath, a sheen over the top).
    The build follows the scroll; only the slow turn runs on time (with a pause button). */
 function rack(el){
- const IMG='assets/img/workstation-cut.webp';
+ const IMG='assets/img/lmtek/4u8g/top-down-cut.webp',PW=1600,PH=914;
  const R=(x0,y0,x1,y1)=>`${x0}% ${y0}%,${x1}% ${y0}%,${x1}% ${y1}%,${x0}% ${y1}%`;
  const PIECES=[
-  {n:'frame',clip:R(30.8,30,39.2,80),T:[0,.1],F:[-40,0,0,1]},
-  {n:'frame top',clip:R(39.2,30,75,38.1),T:[.03,.13],F:[0,-35,0,1]},
-  {n:'motherboard',clip:R(39.2,38.1,67.9,50),T:[.1,.22],F:[-60,-6,-4,1.05]},
-  {n:'GPU',clip:R(39.2,50,60,60),T:[.2,.31],F:[-70,4,3,1]},
-  {n:'cooling',clip:R(60,40,73.3,62.5),T:[.28,.39],F:[60,-4,3,1]},
-  {n:'power supply',clip:R(35,60,54.2,71.3),T:[.36,.46],F:[-20,45,0,1]},
-  {n:'liquid loop',clip:R(54.2,61.9,80,78.8),T:[.44,.55],F:[45,35,-3,1]}];
- const ARMOUR=[.58,.82];
- /* outer parts that react to the mouse once the machine is assembled: armour in 3 blades, chassis in 4 pieces.
-    Outlines in photo pixels (1200 x 1600). Near the cursor a part lifts, moves away from it and glows; then it settles back. */
+  {n:'radiator and fans',clip:R(0,0,27.5,100),T:[0,.1],F:[-35,0,0,1]},
+  {n:'motherboard',clip:R(64.7,59.6,100,100),T:[.05,.16],F:[30,40,-3,1.04]},
+  {n:'GPUs',clip:R(64.7,24.4,100,59.6),T:[.13,.24],F:[45,0,2,1]},
+  {n:'power supply',clip:R(69.1,0,100,24.4),T:[.2,.3],F:[20,-45,0,1]},
+  {n:'drive bay',clip:R(39.1,0,69.1,24.4),T:[.26,.36],F:[0,-50,0,1]},
+  {n:'drive cage',clip:R(39.1,76.6,64.7,100),T:[.32,.42],F:[0,50,0,1]},
+  {n:'manifold',clip:R(27.5,0,39.1,100),T:[.38,.48],F:[0,-60,0,1]},
+  {n:'liquid loop',clip:R(39.1,24.4,64.7,76.6),T:[.45,.55],F:[-40,10,-3,1.03]}];
+ const WHOLE=[.58,.82];
+ /* parts that react to the mouse once the server is assembled. Rectangles in render pixels (PW x PH).
+    Near the cursor a part lifts, moves away from it and glows; then it settles back. */
  const OUTER=[
-  {n:'armour top',pts:[[420,380],[560,330],[760,300],[1010,255],[1040,300],[1020,450],[985,600],[965,720],[990,860],[1050,1000],[1065,1060],[1000,1040],[900,930],[800,820],[700,720],[600,630],[500,560],[430,430]]},
-  {n:'armour strips',pts:[[300,400],[360,420],[470,500],[600,610],[760,760],[900,880],[1040,1010],[1190,1180],[1170,1250],[1020,1330],[960,1250],[830,1100],[680,960],[520,820],[400,700],[320,560],[300,470]]},
-  {n:'armour base',pts:[[330,760],[380,800],[400,1000],[450,1150],[520,1230],[640,1300],[800,1330],[900,1350],[990,1390],[960,1400],[800,1390],[600,1340],[420,1290],[340,1250],[320,1100],[330,900]]},
-  {n:'side panel',pts:[[950,240],[1050,240],[1045,560],[990,610],[950,560]]},
-  {n:'top tray',pts:[[395,470],[560,470],[560,555],[395,555]]},
-  {n:'front post',pts:[[395,600],[465,600],[465,960],[395,960]]},
-  {n:'base tray',pts:[[440,1140],[640,1140],[640,1215],[440,1215]]}];
+  {n:'radiator',r:[77,67,332,796]},
+  {n:'manifold',r:[457,177,510,784]},
+  {n:'drive cage top',r:[770,55,955,210]},
+  {n:'drive cage bottom',r:[760,700,945,855]},
+  {n:'power supply',r:[1106,51,1501,154]},
+  {n:'GPUs',r:[1030,242,1516,542]},
+  {n:'CPU block',r:[1030,598,1239,773]}];
  /* soft-edged mask for a part outline (a small blurred image drawn once), so a lifted part has no hard cut lines */
- const softMask=pts=>{const c=document.createElement('canvas'),S=.25;c.width=1200*S;c.height=1600*S;const g=c.getContext('2d');g.filter='blur(2.5px)';g.fillStyle='#000';g.beginPath();pts.forEach(([x,y],i)=>i?g.lineTo(x*S,y*S):g.moveTo(x*S,y*S));g.closePath();g.fill();const u=`url(${c.toDataURL()})`;return `-webkit-mask-image:${u};mask-image:${u};-webkit-mask-size:100% 100%;mask-size:100% 100%`};
- OUTER.forEach(o=>{o.cx=o.pts.reduce((a,p)=>a+p[0],0)/o.pts.length/1200;o.cy=o.pts.reduce((a,p)=>a+p[1],0)/o.pts.length/1600;o.f=0;o.to=0});
- el.innerHTML=`<div class="ws">
+ const softMask=pts=>{const c=document.createElement('canvas'),S=.25;c.width=Math.round(PW*S);c.height=Math.round(PH*S);const g=c.getContext('2d');g.filter='blur(2.5px)';g.fillStyle='#000';g.beginPath();pts.forEach(([x,y],i)=>i?g.lineTo(x*S,y*S):g.moveTo(x*S,y*S));g.closePath();g.fill();const u=`url(${c.toDataURL()})`;return `-webkit-mask-image:${u};mask-image:${u};-webkit-mask-size:100% 100%;mask-size:100% 100%`};
+ OUTER.forEach(o=>{const[x0,y0,x1,y1]=o.r;o.pts=[[x0,y0],[x1,y0],[x1,y1],[x0,y1]];o.cx=(x0+x1)/2/PW;o.cy=(y0+y1)/2/PH;o.f=0;o.to=0});
+ el.innerHTML=`<div class="ws"><i class="pool"></i>
    <div class="ws-in">
     ${PIECES.map(pc=>`<div class="pc"><div class="clip" style="clip-path:polygon(${pc.clip})"><img src="${IMG}" alt="" decoding="async"></div></div>`).join('')}
-    <div class="armour"><img src="${IMG}" alt="" decoding="async"></div>
+    <div class="whole"><img src="${IMG}" alt="" decoding="async"></div>
     ${OUTER.map(o=>`<div class="op"><div class="clip" style="${softMask(o.pts)}"><img src="${IMG}" alt="" decoding="async"></div></div>`).join('')}
    </div>
    <i class="rgb"></i><div class="sheen"><img src="${IMG}" alt="" decoding="async"></div>
-  </div><i class="pool"></i><div class="rack-cap"><b>Liquid-cooled AI workstation</b></div>`;
+  </div><div class="rack-cap"><b>4U8GPU10KW liquid-cooled AI server</b></div>`;
  const els=[...el.querySelectorAll('.pc')];PIECES.forEach((pc,i)=>pc.el=els[i]);
- const inner=el.querySelector('.ws-in'),armour=el.querySelector('.armour'),rgb=el.querySelector('.rgb'),sheen=el.querySelector('.sheen'),pool=el.querySelector('.pool'),cap=el.querySelector('.rack-cap');
+ const inner=el.querySelector('.ws-in'),whole=el.querySelector('.whole'),rgb=el.querySelector('.rgb'),sheen=el.querySelector('.sheen'),pool=el.querySelector('.pool'),cap=el.querySelector('.rack-cap');
  /* the machine turns slowly left and right like the hero logo, from the moment the build starts.
     It runs on time, so it has a pause button (#rackPause) and rests while off screen. SWAY = max angle in degrees. */
  const ws=el.querySelector('.ws'),SWAY=16,pb=document.getElementById('rackPause');let started=false,paused=RM,vis=false,t=0,last=0,raf=0;
@@ -160,11 +162,10 @@ function rack(el){
    pc.el.style.transform=`translate(${(pc.F[0]*r).toFixed(1)}%,${(pc.F[1]*r).toFixed(1)}%) rotate(${(pc.F[2]*r).toFixed(2)}deg) scale(${(1+(pc.F[3]-1)*r).toFixed(3)})`;
    /* in the air: a deep shadow; landing: a short flash of light */
    pc.el.style.filter=raw>0&&raw<1?`drop-shadow(0 ${(22*r).toFixed(0)}px ${(28*r).toFixed(0)}px rgba(0,0,0,${(.75*r).toFixed(2)})) brightness(${(1+Math.sin(Math.PI*raw)*.45).toFixed(2)})`:'none'}
-  /* armour: wraps around from the top right corner to the bottom left */
-  const ar=ease(seg(p,ARMOUR[0],ARMOUR[1])),m=`${(100*ar).toFixed(1)}% ${(100-100*ar).toFixed(1)}%`;
-  armour.style.maskPosition=m;armour.style.webkitMaskPosition=m;armour.style.opacity=ar>0?1:0;
-  armour.style.transform=`scale(${(1.06-.06*ar).toFixed(3)})`;
-  /* the outer parts become interactive once the armour has closed */
+  /* the whole render closes over the pieces, from the top right corner to the bottom left */
+  const ar=ease(seg(p,WHOLE[0],WHOLE[1])),m=`${(100*ar).toFixed(1)}% ${(100-100*ar).toFixed(1)}%`;
+  whole.style.maskPosition=m;whole.style.webkitMaskPosition=m;whole.style.opacity=ar>0?1:0;
+  /* the parts become interactive once the whole render has closed */
   const rd=ar>=.999;if(rd!==ready){ready=rd;if(!hraf)hraf=requestAnimationFrame(hover)}
   const pw=ease(seg(p,.9,.98));
   inner.style.filter=`drop-shadow(var(--sx,0px) 40px 46px rgba(0,0,0,.7)) drop-shadow(0 0 ${(4+22*pw).toFixed(0)}px rgba(49,196,191,${(.12+.5*pw).toFixed(2)}))`;
