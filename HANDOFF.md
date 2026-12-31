@@ -8,6 +8,12 @@ Read this first, then `CLAUDE.md` and `docs/roadmap.md`. Full handoff with paths
 - Mega menu opens on hover from the `MENU` array in `assets/js/main.js`.
 - Opens from disk (no server needed). Browser check done 2026-12-04 at 1440-390 px: no errors, no sideways scroll. Still open: progress rail covers text at 1001-1150 px (tight at 1280/1366), phone animations clutter the text, footer "Concept design" note. Details: `C:\Users\FilipNikolic\.claude\handbook\handoffs\2026-12-04-egzakta-web-visual-check.md`.
 
+## Recommended home page: index-preporuka.html (2026-12-31)
+- Filip asked for my own recommendation with free hands ("totally different, not AI-looking"). The page is a cut through the client's building: Consulting on floor 3, Solutions 2, AI Lab 1, LM TEK server in the basement, izohipse as the ground. Headline "AI in your building, on servers you own." Plain navigation, normal scrolling.
+- Light theme on purpose: the Brand Book 2026 sets light for web (C3). Violet and gold only in the closing section, turquoise only underground. Izohipse only over navy.
+- Files: `index-preporuka.html`, `assets/css/preporuka.css` (style.css is NOT loaded); menu, Ask Egzakta and moving photos from the shared `main.js`. Other pages stay dark, so a decision for this direction means restyling them.
+- ISO 27701 and 22301 are left out of its list until Filip confirms them. `noindex` while it is a proposal. Not in the Ask index.
+- Checked at 1920/1440/1024/390.
 ## Home page version 3: Lovable direction (2026-12-31)
 - Feedback on version 2 (scroll-driven layers): the new look and the new way of getting around did not sit well. Filip: go in the direction of the Lovable relaunch home page (preview--egzakta-relaunch.lovable.app/en), keep our colours and elements. `index-vrata.html` stays exactly as it is (not touched, nor vrata.css/js, style.css).
 - `index.html` is now version 3; the version before it is `index-v2.html`. Order as on Lovable: top link row, hero, numbers, four layers as tabs, products (accordion), industries, results (3 cases), client logos, Where do you start?, five first steps, people statement (photo band), ISO, insights + reports, FAQ, partners, contact.

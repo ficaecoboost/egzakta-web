@@ -10,7 +10,7 @@ import {fileURLToPath} from 'node:url';
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const OUT=path.join(ROOT,'assets','js','ask-index.js');
 const SKIP_DIRS=new Set(['prototypes','tools','assets','node_modules','.git']);
-const SKIP_FILES=/(^|[\\/])(index-vrata\.html|[^\\/]*-v\d\.html)$/;
+const SKIP_FILES=/(^|[\\/])(index-(?:vrata|preporuka)\.html|[^\\/]*-v\d\.html)$/;
 
 function walk(dir,out=[]){
   for(const e of fs.readdirSync(dir,{withFileTypes:true})){
