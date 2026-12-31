@@ -163,6 +163,27 @@
   </div>
 </section>
 
+<!-- KVARK at work: the player of the KVARK page (main.js, .demo) with the same six English clips. A click changes the step; nothing changes on its own. -->
+<section class="band night join" id="demo" aria-labelledby="h-demo">
+  <div class="wrap">
+    <div class="head"><h2 id="h-demo">See KVARK at work in a bank.</h2><p class="lead">From a list of companies to an offer in the bank's template: internal bank data, public registers and AI agents, with no data leaving the bank's infrastructure.</p></div>
+    <div class="demo">
+      <div class="demo-steps" role="tablist" aria-label="Steps of the demo" aria-orientation="vertical">
+        <button type="button" role="tab" id="dt1" aria-controls="demoPanel" aria-selected="true" data-src="assets/video/kvark/01-lead-list.mp4" data-poster="assets/video/kvark/01-lead-list.webp"><small>01</small><b>Lead list</b><span>KVARK searches 12,480 companies from the business register, financial statements and public registers, and ranks them by the criteria for an investment loan.</span></button>
+        <button type="button" role="tab" id="dt2" aria-controls="demoPanel" aria-selected="false" tabindex="-1" data-src="assets/video/kvark/02-company-profile.mp4" data-poster="assets/video/kvark/02-company-profile.webp"><small>02</small><b>Company profile</b><span>A profile of the company from internal and public sources. The bank's own data shows a former client from 2016 to 2021 and a 2020 alert that was closed.</span></button>
+        <button type="button" role="tab" id="dt3" aria-controls="demoPanel" aria-selected="false" tabindex="-1" data-src="assets/video/kvark/03-aml-check.mp4" data-poster="assets/video/kvark/03-aml-check.webp"><small>03</small><b>AML check</b><span>KVARK checks sanctions lists, PEP lists, public registers and adverse media for the company and its related persons. The report stays in the check history, available to compliance.</span></button>
+        <button type="button" role="tab" id="dt4" aria-controls="demoPanel" aria-selected="false" tabindex="-1" data-src="assets/video/kvark/04-first-email.mp4" data-poster="assets/video/kvark/04-first-email.webp"><small>04</small><b>First email</b><span>A personalised first contact built on the company's own facts: growth, exports, expanded production. The user reviews it and sends it from their own mail client.</span></button>
+        <button type="button" role="tab" id="dt5" aria-controls="demoPanel" aria-selected="false" tabindex="-1" data-src="assets/video/kvark/05-offer-draft.mp4" data-poster="assets/video/kvark/05-offer-draft.webp"><small>05</small><b>Offer in the bank's template</b><span>KVARK reads the bank's template, finds the company's data and fills it in section by section. The user enters the loan terms: amount, term, interest and collateral.</span></button>
+        <button type="button" role="tab" id="dt6" aria-controls="demoPanel" aria-selected="false" tabindex="-1" data-src="assets/video/kvark/06-offer-email.mp4" data-poster="assets/video/kvark/06-offer-email.webp"><small>06</small><b>Email with the offer</b><span>The offer goes to the client with a personalised cover email and the PDF attached. The whole exchange stays recorded in the client's history.</span></button>
+      </div>
+      <div class="demo-screen" id="demoPanel" role="tabpanel" aria-labelledby="dt1">
+        <video muted playsinline loop preload="none" poster="assets/video/kvark/01-lead-list.webp" aria-label="KVARK demo: Lead list"></video>
+        <div class="demo-ctrl"><button class="pause demo-full" type="button" aria-label="Open the demo full screen">Full screen</button><button class="pause demo-pause" type="button" aria-pressed="false">Pause</button></div>
+      </div>
+    </div>
+    <div class="demo-foot"><p class="who">Demo recording. All companies, people and figures in it are fictional.</p><a class="btn btn-g" href="/en/what-we-do/kvark">Explore KVARK <span class="arrow">→</span></a></div>
+  </div>
+</section>
 <section class="band" id="industries" aria-labelledby="h-industries">
   <div class="bgp r" data-par aria-hidden="true"><img class="pb-img" src="assets/img/industries/fi-meeting.webp" alt="" loading="lazy"></div>
   <div class="wrap">

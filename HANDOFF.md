@@ -8,6 +8,10 @@ Read this first, then `CLAUDE.md` and `docs/roadmap.md`. Full handoff with paths
 - Mega menu opens on hover from the `MENU` array in `assets/js/main.js`.
 - Opens from disk (no server needed). Browser check done 2026-12-04 at 1440-390 px: no errors, no sideways scroll. Still open: progress rail covers text at 1001-1150 px (tight at 1280/1366), phone animations clutter the text, footer "Concept design" note. Details: `C:\Users\FilipNikolic\.claude\handbook\handoffs\2026-12-04-egzakta-web-visual-check.md`.
 
+## KVARK demo in English, also on the home page (2026-12-31)
+- Filip's `Downloads\kvark-bank-sales-demo-v11-en.zip` is the English recording of the same demo. The six clips and posters in `assets/video/kvark/` are replaced (same names, KVARK page `#demo`), cut from the 1440p file at 52.2-72.8, 95-118.4, 145.2-172.8, 185.8-208.6, 230.4-262.2, 274.2-302.8 s (its timing differs from the Serbian one). "Recorded in Serbian" removed from the note.
+- `index.html` has the same player as section `#demo` ("See KVARK at work in a bank.") after the products; player CSS copied into home.css (change together with pages.css). Not on index-preporuka.html (Filip).
+- Checked at 1440/1024/390: all six clips play, Pause works, no errors.
 ## Recommended home page: index-preporuka.html (2026-12-31)
 - Filip asked for my own recommendation with free hands ("totally different, not AI-looking"). The page is a cut through the client's building: Consulting on floor 3, Solutions 2, AI Lab 1, LM TEK server in the basement, izohipse as the ground. Headline "AI in your building, on servers you own." Plain navigation, normal scrolling.
 - Light theme on purpose: the Brand Book 2026 sets light for web (C3). Violet and gold only in the closing section, turquoise only underground. Izohipse only over navy.
