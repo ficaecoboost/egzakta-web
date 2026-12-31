@@ -182,6 +182,27 @@ function rack(el){
    DRIFT = upward drift in px. maxO = strongest backdrop opacity (lower on phones, where it sits behind the text). */
 const SCENES=[['#consulting','#vizConsult',consulting],['#solutions','#vizCode',solutions],['#kvark','#vizKvark',kvark],['#infrastructure','#vizRack',rack]]
  .map(([s,v,make])=>{const sec=$(s),viz=$(v);return sec&&viz?{sec,viz,render:make(viz),cur:-1,target:0}:null}).filter(Boolean);
+/* ---------- tab driver (index.html, 31 Dec 2026) ----------
+   The layers are tabs: opening one plays its animation once, from start to finished (PLAY = seconds, all under 5).
+   #consulting, #solutions, #kvark, #infrastructure in the address or in a link open their tab.
+   index-v2.html has no tabs and keeps the scroll driver below. */
+const layers=$('#layers');
+if(layers){
+ const PLAY=[3.2,3.8,4.4,4.8],tabs=[...layers.querySelectorAll('[role=tab]')];
+ let now=0,raf=0,seen=false;
+ const play=()=>{cancelAnimationFrame(raf);const sc=SCENES[now],t0=performance.now();
+  const step=t=>{sc.cur=RM?1:clamp((t-t0)/1000/PLAY[now]);sc.render(sc.cur);if(sc.cur<1)raf=requestAnimationFrame(step)};raf=requestAnimationFrame(step)};
+ const pick=(i,focus)=>{now=i;tabs.forEach((t,k)=>{t.setAttribute('aria-selected',k===i);t.tabIndex=k===i?0:-1;SCENES[k].sec.hidden=k!==i});
+  if(focus)tabs[i].focus();if(seen)play();else SCENES[i].render(RM?1:0)};
+ const fromHash=h=>{const i=SCENES.findIndex(s=>'#'+s.sec.id===h);if(i<0)return false;pick(i);layers.scrollIntoView();return true};
+ tabs.forEach((t,i)=>{t.addEventListener('click',()=>pick(i));
+  t.addEventListener('keydown',e=>{const k={ArrowRight:i+1,ArrowLeft:i-1,Home:0,End:tabs.length-1}[e.key];if(k===undefined)return;e.preventDefault();pick((k+tabs.length)%tabs.length,true)})});
+ document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&fromHash(a.hash)){e.preventDefault();history.replaceState(null,'',a.hash)}});
+ addEventListener('hashchange',()=>fromHash(location.hash));
+ addEventListener('resize',()=>{if(SCENES[now].cur>=0)SCENES[now].render(SCENES[now].cur)});
+ pick(0);fromHash(location.hash);
+ const io=new IntersectionObserver(es=>{if(es[0].isIntersecting){io.disconnect();seen=true;play()}},{threshold:.35});io.observe(layers.querySelector('.lt-tabs'));
+}else{
 const finale=$('#finale'),infra=SCENES.find(s=>s.sec.id==='infrastructure');
 /* the backdrop is kept quiet (VIZ_O) so it never fights the text; the finished server in the finale comes up to FINALE_O */
 const DRIFT=90,BUILD=.86,MOVE_AT=.3,VIZ_O=.55,FINALE_O=.92,maxO=()=>innerWidth<=900?.2:VIZ_O;
@@ -236,4 +257,5 @@ const AT=new URLSearchParams(location.search).get('at');if(AT&&$('#'+AT))$('#'+A
 for(const sc of SCENES){sc.target=targetOf(sc);sc.cur=sc.target;sc.render(sc.cur);place(sc)}
 sidebar();
 addEventListener('scroll',update,{passive:true});addEventListener('resize',update);
+}
 }
