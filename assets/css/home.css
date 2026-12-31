@@ -16,7 +16,7 @@
 .util .wrap{display:flex;gap:28px;height:40px;align-items:center;overflow-x:auto;scrollbar-width:none}
 .util a{flex:none;font-size:14px;color:var(--mute);text-decoration:none;padding:9px 0;transition:color .2s}
 .util a:hover{color:var(--ink)}
-@media(min-width:900px){.home .hero{min-height:min(calc(100svh - 112px),860px);padding-block:clamp(32px,5vh,72px)}}
+@media(min-width:900px){.home .hero-text{max-width:min(620px,49vw)}.home .hero{min-height:min(calc(100svh - 112px),860px);padding-block:clamp(32px,5vh,72px)}}
 
 .home .nums-band{padding-block:clamp(24px,3vw,40px) clamp(56px,7vw,96px)}
 .home .nums b{font-size:clamp(32px,3.6vw,52px)}

@@ -21,6 +21,9 @@ const BG=[2,12,28],WHITE=[255,255,255],RAYS=.28,LINE_COL=[49,196,191],LOGO_SCALE
    its own (Filip tried rays and a glow behind the mark and chose none); the E is the neon outline mark from the doors above the
    headline (.hero-mark in index-vrata.html, vrata.css), which leans toward the pointer (--rx/--ry, below).
    K holds the brightness for each look: shade of the faces, rays behind the E, charging wave, halo. */
+/* the home page (canvas data-e="cubes", Filip, 31 Dec 2026): the E is built of small cubes on a straight grid, four to a stroke, as on the Lovable
+   relaunch, instead of lines. CUBE = grid step in logo units (every corner of the mark falls on it), CUBE_W = a cube's side. index-v2.html keeps the lines. */
+const CUBES=cv.dataset.e==='cubes',CUBE=16.7/4,CUBE_W=CUBE*.86,CUBE_SCALE=.78;
 const MARK=cv.dataset.e==='mark',K=MARK?{shade:0,rays:0,glow:0,halo:0}:{shade:1,rays:RAYS,glow:GLOW,halo:1};
 /* the Egzakta mark's outline in logo units (100.21 x 83.51) */
 const E_PTS=[[83.51,0],[45.93,0],[45.93,16.7],[83.51,16.7],[83.51,33.41],[16.7,33.41],[16.7,16.7],[37.58,16.7],[37.58,0],[0,0],[0,83.51],[75.16,83.51],[75.16,66.81],[16.7,66.81],[16.7,50.11],[83.51,50.11],[83.51,83.51],[100.21,83.51],[100.21,0]];
@@ -34,7 +37,7 @@ function build(){
   /* desktop: the E spans from SPAN_L to SPAN_R of the screen width (left part runs under the text), limited by the hero height */
   /* mark: the soft light sits behind the outline mark above the headline (.hero-mark), a little wider than it, measured on the page */
   const hd=MARK&&cv.parentElement.querySelector('.hero-mark'),hb=hd&&hd.getBoundingClientRect(),cb=cv.getBoundingClientRect(),hmid=hb?hb.top-cb.top+hb.height/2:H*.3;
-  const size=MARK?(hb?hb.width*1.5:W*.2):(narrow?Math.min(W*.9,420):Math.min(W*(SPAN_R-SPAN_L),H*.9/.833))*LOGO_SCALE;
+  const size=MARK?(hb?hb.width*1.5:W*.2):(narrow?Math.min(W*.9,420):Math.min(W*(SPAN_R-SPAN_L),H*.9/.833))*(CUBES&&!narrow?CUBE_SCALE:LOGO_SCALE);
   /* LIFT raises the E above the vertical middle of the hero (share of the hero height), so it lines up with the headline */
   const LIFT=.07,ox=MARK||narrow?(W-size)/2:W*SPAN_L+(W*(SPAN_R-SPAN_L)-size)/2,oy=MARK?hmid-size*.833/2:narrow?28:(H-size*.833)/2-H*LIFT;
   const off=document.createElement('canvas'),g=off.getContext('2d'),S=200;off.width=S;off.height=Math.round(S*.833);
@@ -48,7 +51,11 @@ function build(){
   const STROKES=[[0,0,37.58,16.7,0],[45.93,0,100.21,16.7,0],[16.7,33.41,83.51,50.11,0],[0,66.81,75.16,83.51,0],[0,16.7,16.7,66.81,1],[83.51,16.7,100.21,83.51,1]];
   const HU=8.35,SIZES=[2,3,4],GAP=.9,sc=size/100.21,FAR=Math.max(W,H)*.75;
   /* mark: no lines on the canvas (the E is the outline mark in the page) */
-  if(!MARK)for(const[x0,y0,x1,y1,v]of STROKES){
+  if(CUBES)for(let r=0;r<20;r++)for(let q=0;q<24;q++){
+   const X=(q+.5)*CUBE,Y=(r+.5)*CUBE;if(!STROKES.some(([x0,y0,x1,y1])=>X>x0&&X<x1&&Y>y0&&Y<y1))continue;
+   const tx=ox+X*sc,ty=oy+Y*sc,c=rnd(),sx0=ox+size/2+(rnd()-.5)*size*CLOUD,sy0=oy+size*.833/2+(rnd()-.5)*size*CLOUD*.75;
+   P.push({tx,ty,v:0,hl:CUBE_W*sc/2,spin:RM?0:(rnd()-.5)*Math.PI*2.4,dz:RM?0:(rnd()-.35)*size*1.1,d0:Math.hypot(sx0-tx,sy0-ty)||1,x:RM?tx:sx0,y:RM?ty:sy0,vx:0,vy:0,c,born:RM?-9:0,k:RM?1:0,land:0,u:(X/100.21)*.65+(1-Y/83.51)*.35,col:LINE_COL})}
+  else if(!MARK)for(const[x0,y0,x1,y1,v]of STROKES){
    const L=v?y1-y0:x1-x0,T=v?x1-x0:y1-y0;
    for(let q=0;q<LINES;q++){
     const segs=[];let rem=L/HU;
@@ -64,7 +71,7 @@ function build(){
   }
   /* ambient dust */
   const n=MARK?(narrow?110:260):narrow?60:140;for(let i=0;i<n;i++){P.push({dust:1,x:rnd()*W,y:rnd()*H,tx:0,ty:0,vx:(rnd()-.5)*.15,vy:(rnd()-.5)*.15,c:rnd(),z:rnd()})}
-  cell=Math.max(2,size*LINE_W/100.21);narrowF=narrow;ccx=ox+size/2;ccy=oy+size*.833/2;eSize=size;
+  cell=Math.max(2,size*(CUBES?CUBE_W:LINE_W)/100.21);narrowF=narrow;ccx=ox+size/2;ccy=oy+size*.833/2;eSize=size;
 }
 let cell=4,narrowF=false;
 function frame(now){
